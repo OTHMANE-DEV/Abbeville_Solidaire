@@ -1,0 +1,52 @@
+{
+  "kind": "collectionType",
+  "collectionName": "documentations",
+  "info": {
+    "singularName": "documentation",
+    "pluralName": "documentations",
+    "displayName": "Documentation"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "titre": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "url": {
+      "type": "string"
+    },
+    "fichier": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images", "files"]
+    },
+    "url_video": {
+      "type": "string"
+    },
+    "categorie": {
+      "type": "enumeration",
+      "required": true,
+      "enum": ["general", "themes", "document", "video"]
+    },
+    "theme": {
+      "type": "enumeration",
+      "enum": ["ada", "cada", "ceseda", "cra", "demande_asile", "sante", "titre_sejour", "regul_travail", "mineurs", "angleterre", "expulsions"]
+    },
+    "ordre": {
+      "type": "integer",
+      "default": 0
+    },
+    "actif": {
+      "type": "boolean",
+      "default": true,
+      "required": true
+    }
+  }
+}

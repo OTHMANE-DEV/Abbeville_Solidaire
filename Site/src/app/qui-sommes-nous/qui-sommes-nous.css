@@ -1,0 +1,736 @@
+/* Styles pour la page Qui sommes-nous */
+
+/* Container principal pour éviter les débordements */
+.qui-sommes-nous-container {
+  max-width: 100%;
+  overflow-x: hidden;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Titre principal responsive */
+.qui-sommes-nous-title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+  color: var(--primary-color);
+  line-height: 1.2;
+}
+
+/* Sections principales */
+.qui-sommes-nous-section {
+  margin-bottom: clamp(2rem, 4vw, 4rem);
+}
+
+.section-title {
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  font-weight: 700;
+  margin-bottom: clamp(1rem, 2vw, 2rem);
+  color: var(--primary-color);
+}
+
+/* Conteneur d'images responsive */
+.image-container {
+  position: relative;
+  max-width: 100%;
+  width: 100%;
+  margin: 0 auto;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+}
+
+.image-container img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Navigation du carrousel */
+.carousel-nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 3rem;
+  height: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  z-index: 10;
+}
+
+.carousel-nav-btn:hover {
+  background: rgba(0, 0, 0, 0.7);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.carousel-nav-btn.prev {
+  left: 1rem;
+}
+
+.carousel-nav-btn.next {
+  right: 1rem;
+}
+
+.carousel-indicators {
+  position: absolute;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 0.5rem;
+  z-index: 10;
+}
+
+.carousel-indicator {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.carousel-indicator.active {
+  background: white;
+}
+
+.carousel-indicator:not(.active) {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* Grille des bénévoles responsive */
+.benevolat-container {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  padding: 1rem 0;
+  box-sizing: border-box;
+}
+
+.benevolat-grid {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.5s ease;
+  width: 100%;
+  flex-wrap: nowrap;
+}
+
+.benevolat-card {
+  background: rgba(255, 247, 237, 0.95);
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 133, 51, 0.2);
+  padding: 1.5rem 1rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  flex-shrink: 0;
+  width: 200px;
+  min-width: 200px;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.benevolat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  border-color: rgba(255, 133, 51, 0.4);
+}
+
+.benevolat-photo {
+  width: 8rem;
+  height: 8rem;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid rgba(255, 133, 51, 0.3);
+  background: white;
+  margin: 0 auto 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  flex-shrink: 0;
+}
+
+.benevolat-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.benevolat-name {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text-color);
+  margin: 0;
+  line-height: 1.3;
+}
+
+/* Boutons de navigation des bénévoles */
+.benevoles-nav-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.benevoles-nav-btn {
+  background: var(--orange-color);
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.benevoles-nav-btn:hover {
+  background: var(--orange-dark);
+  transform: translateY(-2px);
+}
+
+/* Indicateurs de pagination */
+.pagination-indicators {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.pagination-dot {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pagination-dot.active {
+  background: var(--orange-color);
+}
+
+.pagination-dot:not(.active) {
+  background: rgba(255, 133, 51, 0.3);
+}
+
+.pagination-dot:hover:not(.active) {
+  background: rgba(255, 133, 51, 0.6);
+}
+
+.pagination-counter {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-left: 1rem;
+}
+
+/* Section d'appel à l'action */
+.cta-section {
+  text-align: center;
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: rgba(255, 133, 51, 0.05);
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 133, 51, 0.2);
+}
+
+.cta-text {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+  color: var(--text-color);
+}
+
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--orange-color);
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(255, 133, 51, 0.3);
+}
+
+.cta-button:hover {
+  background: var(--orange-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 133, 51, 0.4);
+  text-decoration: none;
+  color: white;
+}
+
+.carousel-container {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 1rem;
+  background: #f8f9fa;
+}
+
+.carousel-nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 3rem;
+  height: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  z-index: 10;
+}
+
+.carousel-nav-btn:hover {
+  background: rgba(0, 0, 0, 0.7);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.carousel-nav-btn.prev {
+  left: 1rem;
+}
+
+.carousel-nav-btn.next {
+  right: 1rem;
+}
+
+.carousel-indicators {
+  position: absolute;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 0.5rem;
+  z-index: 10;
+}
+
+.carousel-indicator {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.carousel-indicator.active {
+  background: white;
+}
+
+.carousel-indicator:not(.active) {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* ====================================
+   RESPONSIVE DESIGN RÉORGANISÉ
+   ==================================== */
+
+/* Très grands écrans (1600px+) */
+@media (min-width: 1600px) {
+  .benevolat-grid {
+    gap: 2.5rem;
+  }
+  
+  .benevolat-card {
+    width: 240px;
+    min-width: 240px;
+  }
+  
+  .benevolat-photo {
+    width: 10rem;
+    height: 10rem;
+  }
+  
+  .image-container img {
+    height: 450px;
+  }
+}
+
+/* Grands écrans (1400px - 1599px) */
+@media (max-width: 1599px) and (min-width: 1400px) {
+  .benevolat-grid {
+    gap: 2.2rem;
+  }
+  
+  .benevolat-card {
+    width: 220px;
+    min-width: 220px;
+  }
+  
+  .benevolat-photo {
+    width: 9.5rem;
+    height: 9.5rem;
+  }
+  
+  .image-container img {
+    height: 420px;
+  }
+}
+
+/* Desktop standard (1200px - 1399px) */
+@media (max-width: 1399px) and (min-width: 1200px) {
+  .benevolat-grid {
+    gap: 2rem;
+  }
+  
+  .benevolat-card {
+    width: 200px;
+    min-width: 200px;
+  }
+  
+  .benevolat-photo {
+    width: 9rem;
+    height: 9rem;
+  }
+  
+  .image-container img {
+    height: 380px;
+  }
+}
+
+/* Desktop moyens avec sidebar (1025px - 1199px) */
+@media (max-width: 1199px) and (min-width: 1025px) {
+  .qui-sommes-nous-container {
+    padding: 0 1rem;
+    max-width: 100%;
+  }
+  
+  .benevolat-grid {
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .benevolat-card {
+    width: 180px;
+    min-width: 180px;
+  }
+  
+  .benevolat-photo {
+    width: 8rem;
+    height: 8rem;
+  }
+  
+  .image-container img {
+    height: 320px;
+  }
+  
+  .section-title {
+    font-size: clamp(1.4rem, 3.5vw, 2.2rem);
+  }
+}
+
+/* Tablettes et petits laptops - SIDEBAR CACHÉE (≤1024px) */
+@media (max-width: 1024px) and (min-width: 768px) {
+  .qui-sommes-nous-container {
+    padding: 0 1.5rem;
+    max-width: 100vw;
+  }
+  
+  .benevolat-grid {
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .benevolat-card {
+    width: 200px;
+    min-width: 200px;
+  }
+  
+  .benevolat-photo {
+    width: 7.5rem;
+    height: 7.5rem;
+  }
+  
+  .image-container img {
+    height: 300px;
+  }
+  
+  .carousel-nav-btn {
+    width: 2.8rem;
+    height: 2.8rem;
+  }
+  
+  .section-title {
+    text-align: center;
+  }
+}
+
+/* Tablettes portrait (576px - 767px) */
+@media (max-width: 767px) and (min-width: 576px) {
+  .qui-sommes-nous-container {
+    padding: 0 1rem;
+  }
+  
+  .qui-sommes-nous-section {
+    margin-bottom: 2rem;
+  }
+  
+  .benevolat-grid {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+  
+  .benevolat-card {
+    width: 250px;
+    max-width: 280px;
+    min-width: 250px;
+  }
+  
+  .benevolat-photo {
+    width: 6.5rem;
+    height: 6.5rem;
+  }
+  
+  .image-container img {
+    height: 250px;
+  }
+  
+  .carousel-nav-btn {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+}
+
+/* Mobile (≤575px) */
+@media (max-width: 575px) {
+  .qui-sommes-nous-container {
+    padding: 0 0.5rem;
+  }
+  
+  .qui-sommes-nous-section {
+    margin-bottom: 1.5rem;
+  }
+  
+  .benevolat-grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+  
+  .benevolat-card {
+    width: 100%;
+    max-width: 280px;
+    min-width: auto;
+  }
+  
+  .benevolat-photo {
+    width: 6rem;
+    height: 6rem;
+  }
+  
+  .image-container img {
+    height: 200px;
+  }
+  
+  .carousel-nav-btn {
+    width: 2rem;
+    height: 2rem;
+  }
+  
+  .benevoles-nav-buttons {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .benevoles-nav-btn {
+    padding: 0.6rem 1rem;
+    font-size: 0.85rem;
+    width: 100%;
+    max-width: 200px;
+  }
+}
+
+
+
+/* Corrections pour les styles inline existants */
+@media (max-width: 768px) {
+  /* Remplace les styles inline pour mobile */
+  .card.hover-lift.text-center {
+    margin: 0 auto !important;
+    max-width: 320px !important;
+    width: 100% !important;
+    min-width: auto !important;
+  }
+  
+  /* Correction pour les conteneurs flex avec styles inline */
+  [style*="display: flex"] {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+  }
+  
+  [style*="width: 200px"] {
+    width: 100% !important;
+    max-width: 300px !important;
+    min-width: auto !important;
+  }
+}
+
+/* Optimisations pour les écrans tactiles */
+@media (hover: none) and (pointer: coarse) {
+  .benevolat-card:hover {
+    transform: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    border-color: rgba(255, 133, 51, 0.2);
+  }
+  
+  .carousel-nav-btn {
+    width: 3rem;
+    height: 3rem;
+  }
+  
+  .benevoles-nav-btn {
+    padding: 1rem 1.5rem;
+    font-size: 1rem;
+  }
+}
+
+/* ====================================
+   FIXES ANTI-DÉBORDEMENT UNIVERSELS
+   ==================================== */
+
+/* Base box-sizing pour tout */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Container principal - prévention débordement */
+.qui-sommes-nous-container {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  position: relative;
+}
+
+.qui-sommes-nous-container *,
+.qui-sommes-nous-container *::before,
+.qui-sommes-nous-container *::after {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Cards et sections */
+.card,
+.qui-sommes-nous-section {
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+/* Images - forcer responsivité */
+.image-container {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.image-container img {
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+/* Grilles - empêcher débordement */
+.benevolat-grid {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.benevolat-card {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+/* Animations et transitions fluides */
+.benevolat-grid {
+  scroll-behavior: smooth;
+}
+
+.benevolat-card {
+  will-change: transform;
+}
+
+.image-container {
+  will-change: transform;
+}
+
+/* Mode paysage mobile */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+  .qui-sommes-nous-title {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    margin-bottom: 1rem;
+  }
+  
+  .section-title {
+    font-size: clamp(1.25rem, 3vw, 1.8rem);
+    margin-bottom: 1rem;
+  }
+  
+  .benevolat-photo {
+    width: 4rem;
+    height: 4rem;
+  }
+  
+  .image-container img {
+    height: 150px;
+  }
+  
+  .qui-sommes-nous-section {
+    margin-bottom: 1rem;
+  }
+}
+
+/* Impression - styles pour l'impression */
+@media print {
+  .carousel-nav-btn,
+  .carousel-indicators,
+  .benevoles-nav-buttons,
+  .pagination-indicators {
+    display: none;
+  }
+  
+  .benevolat-grid {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  
+  .benevolat-card {
+    width: 300px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  
+  .image-container img {
+    height: 200px;
+  }
+}

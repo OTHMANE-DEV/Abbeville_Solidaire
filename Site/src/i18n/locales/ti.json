@@ -1,0 +1,163 @@
+{
+  "lang": "ti",
+  "langName": "ትግርኛ",
+  "dir": "ltr",
+
+  "nav": {
+    "about": "ብዛዕባና",
+    "activities": "ንጥፈታትና",
+    "welcome": "ናብ ኣብቪል እንቋዕ ብደሓን መጻእኩም",
+    "resources": "ሰነዳት",
+    "partners": "መሻርኽትና",
+    "contact": "ርኸቡና",
+    "membership": "ኣባል ኩኑ",
+    "openMenu": "ሜኑ ክፈት",
+    "closeMenu": "ሜኑ ዕጾ"
+  },
+
+  "home": {
+    "hero": {
+      "title": "Abbeville Solidaire",
+      "quote": "\"ንስዕቦ ምኽንያት ዘይብሉ ሰብ ሃገሩ ሓዲጉ ህይወቱ ዘስጋ ጉዕዞ ኣይገብርን\"",
+      "image_alt": "ቀዳማይ ገጽ ኣብቪል ሶሊደር"
+    },
+    "values": {
+      "section_title": "ክብሪታትና",
+      "solidarity": {
+        "title": "ምትሕሳሳብ",
+        "description": "ካብ ዝኾነ ቦታ ዝመጸ ሰብ ኣብ ጎደና ከይተርፍ ንደልይ።"
+      },
+      "humanity": {
+        "title": "ናይ ሰብ ስምዒት",
+        "description": "ናይ ሰብ ፍጥረት ዘሎና ስምዒት ናይ ኻልኦት ጸገም ይስምዓና።"
+      },
+      "dignity": {
+        "title": "ክብርታት ምኽባር",
+        "description": "ኩሉ ሰብ ናይ ክብሩ ምኽባር መሰል ኣሎዎ ኢልና ንኣምን።"
+      }
+    },
+    "news": {
+      "section_title": "ዜናታትና",
+      "loading": "ዜናታት ይጽዓን ኣሎ..."
+    }
+  },
+
+  "about": {
+    "title": "ብዛዕባና",
+    "volunteersTitle": "ወለንተኛታትና",
+    "activitiesTitle": "ንጥፈታትና",
+    "teamTitle": "ጋንታና"
+  },
+
+  "activities": {
+    "title": "ንጥፈታትና",
+    "regularTab": "ስሩዕ ንጥፈታት",
+    "upcomingTab": "ዝመጽእ",
+    "pastTab": "ዝሓለፈ ንጥፈታት",
+    "permanences": "ናይ ቀረባ ኣገልግሎት",
+    "frenchCourses": "ናይ ፈረንሳ ትምህርቲ",
+    "workshops": "ዓውደ-መጽናዕቲ",
+    "schedule": "መደብ ሰዓታት",
+    "location": "ቦታ",
+    "noUpcoming": "ኣብዚ እዋን ዝመጽእ ንጥፈት የለን",
+    "alertCours": "ሓበሬታ ትምህርቲ",
+    "alertPermanence": "ሓበሬታ ኣገልግሎት"
+  },
+
+  "welcome": {
+    "title": "ናብ ኣብቪል እንቋዕ ብደሓን መጻእኩም",
+    "subtitle": "ንሓደስቲ መጻእተኛታት ግብራዊ መምርሒ",
+    "foodAssistance": "ናይ ምግቢ ሓገዝን ናይ በጎ ግብሪ ማሕበራትን",
+    "medical": "ሕክምናዊ ክንክን",
+    "education": "ትምህርትን ስልጠናን",
+    "housing": "ኣባይትን ኣገልግሎትን",
+    "legal": "ሕጋዊ ሓገዝ",
+    "transport": "መጓዓዝያ",
+    "mapTitle": "ካርታ ጠቐምቲ ቦታታት",
+    "phone": "ስልኪ",
+    "address": "ኣድራሻ",
+    "hours": "ሰዓታት",
+    "email": "ኢመይል",
+    "details": "ዝርዝር",
+    "showOnMap": "ኣብ ካርታ ርአ"
+  },
+
+  "resources": {
+    "title": "ሰነዳት",
+    "generalTab": "ሓፈሻዊ ሓበሬታ",
+    "themesTab": "ብኣርእስቲ",
+    "documentsTab": "ጽሑፍ ሰነዳት",
+    "videosTab": "ቪድዮታት",
+    "download": "ኣውርድ",
+    "watchVideo": "ቪድዮ ርአ",
+    "visitLink": "ሊንክ ብጻሕ",
+    "noDocuments": "ዝርከብ ሰነድ የለን"
+  },
+
+  "partners": {
+    "title": "መሻርኽትና",
+    "institutional": "ትካላዊ",
+    "associative": "ማሕበራዊ",
+    "cultural": "ባህላዊ",
+    "business": "ንግዲ"
+  },
+
+  "contact": {
+    "title": "ርኸቡና",
+    "nameLabel": "ሽምኩም",
+    "emailLabel": "ኢመይልኩም",
+    "subjectLabel": "ኣርእስቲ",
+    "messageLabel": "መልእኽትኹም",
+    "sendButton": "ስደዱ",
+    "sending": "ይስደድ ኣሎ...",
+    "successMessage": "መልእኽትኹም ተሰዲዱ!",
+    "errorMessage": "ጌጋ ተፈጢሩ። በጃኹም ደጊምኩም ፈትኑ።",
+    "addressTitle": "ኣድራሻና",
+    "hoursTitle": "ሰዓታት ስራሕ",
+    "send_message": "ናብና መልእኽቲ ስደዱ",
+    "first_name": "ቀዳማይ ሽም",
+    "last_name": "ኣቦሓጎ ሽም",
+    "message": "መልእኽቲ",
+    "message_placeholder": "ሕቶኹም ወይ ሓገዝ ዘድልዩኹም ዘሎ ነገር ኣብዚ ጽሓፉ...",
+    "send": "መልእኽቲ ስደዱ",
+    "success": "መልእኽትኹም ብዓወት ተሰዲዱ! ብዝቐልጠፈ ክንርእዮ ኢና።",
+    "error": "ጌጋ ንምስዳድ። በጃኹም ደጊምኩም ፈትኑ ወይ ቀጥታ ርኸቡና።",
+    "phone_note": "(ድሕሪ ሰዓት 6 ምሸት፣ ኣብ ሰሙናዊ መዓልታት)",
+    "help": {
+      "title": "ሓገዝ ትደልዩ?",
+      "description": "ዘደልዩኹም ሓበሬታ ዘይረኸብኩም? ፈቃደኛታትና ክሕግዙኹም ቀሪቦም ኣለዉ።"
+    }
+  },
+
+  "membership": {
+    "title": "ናብ ማሕበር ተጸምበሩ",
+    "whyJoin": "ስለምንታይ ትጽንበሩ?",
+    "downloadForm": "ቅጥዒ ኣባልነት ኣውርዱ",
+    "benefits": "ጥቕሚታት",
+    "headline": "ናይ ኣብቪል ሶሊደር ክብርታት ትካፈሉ? ምሳና ተጸምበሩ:",
+    "download_form": "ቅጥዒ ኣባልነት",
+    "why_join": "ስለምንታይ ትጽንበሩ?",
+    "benefit1_title": "ስደተኛታት ምሕጋዝ",
+    "benefit1_desc": "ኣባልነትኩም ብቐጥታ ን ምሕጋዝ ስደተኛታት ይሕግዝ።",
+    "benefit2_title": "ንንጥፈታትና ምሕጋዝ",
+    "benefit2_desc": "ኣባልነትኩም ን ናይ ሓጋዝ ስራሕ ምቕጻሉ ይሕግዝ።",
+    "benefit3_title": "ኣብ ናይ ማሕበር ህይወት ምስታፍ",
+    "benefit3_desc": "ከም ኣባል፣ ኣብ ኣዳለዋ ዘለዉ ዓበይቲ ውሳኔታት ክትሳተፉ ትኽእሉ።",
+    "benefit4_title": "ናብ ናይ ምትሕስሳስ ማሕበረሰብ ምጽምባር",
+    "benefit4_desc": "ካልኦት ናይ ምትሕስሳስ ክብርታት ዘካፍሉ ሰባት ተሓደሰ።"
+  },
+
+  "common": {
+    "loading": "ይጽዓን ኣሎ...",
+    "error": "ጌጋ ተፈጢሩ",
+    "retry": "ደጊምካ ፈትን",
+    "close": "ዕጸው",
+    "back": "ተመለስ",
+    "next": "ዝቕጽል",
+    "previous": "ዝሓለፈ",
+    "search": "ድለ",
+    "copyright": "ኣብቪል ሶሊደር",
+    "language": "ቋንቋ",
+    "selectLanguage": "ቋንቋ ምረጽ"
+  }
+}

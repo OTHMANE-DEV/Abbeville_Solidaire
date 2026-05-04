@@ -1,0 +1,1270 @@
+﻿{
+  "lang": "fr",
+  "langName": "Français",
+  "langNativeName": "Français",
+  "dir": "ltr",
+  "dateFormat": "DD/MM/YYYY",
+  "timeFormat": "HH:mm",
+  "nav": {
+    "home": "Accueil",
+    "about": "Qui sommes-nous",
+    "activities": "Nos activités",
+    "welcome": "Bienvenue",
+    "contact": "Nous Contacter",
+    "membership": "Adhésion",
+    "partners": "Nos partenaires",
+    "resources": "Ressources"
+  },
+  "common": {
+    "address": "5, rue aux Pareurs, 80100 Abbeville",
+    "email": "abbevillesolidaire@hotmail.com",
+    "phone": "Téléphone",
+    "schedule": "Horaires",
+    "location": "Lieu",
+    "description": "Description",
+    "title": "Titre",
+    "more_info": "Plus d'informations",
+    "contact_us": "Nous contacter",
+    "read_more": "Lire la suite",
+    "download": "Télécharger",
+    "submit": "Envoyer",
+    "all": "Tous",
+    "selectLanguage": "Sélectionnez la langue",
+    "copyright": "Abbeville Solidaire. Tous droits réservés.",
+    "loading": "Chargement...",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu"
+  },
+  "home": {
+    "hero": {
+      "title": "Abbeville Solidaire",
+      "quote": "« Personne ne quitte son pays au péril de sa vie sans raisons extrêmement graves »",
+      "image_alt": "Page d'accueil Abbeville Solidaire"
+    },
+    "values": {
+      "section_title": "Nos valeurs",
+      "solidarity": {
+        "title": "Solidarité",
+        "description": "Nous ne voulons laisser personne, d'où qu'il soit, sur le bord de la route."
+      },
+      "humanity": {
+        "title": "Sensibilité humaine",
+        "description": "Notre conception de l'humanité nous rend sensibles à la détresse de nos semblables."
+      },
+      "dignity": {
+        "title": "Respect de la dignité",
+        "description": "Nous sommes convaincus que tout être humain a droit au respect de sa dignité."
+      }
+    },
+    "news": {
+      "section_title": "Notre actualité",
+      "loading": "Chargement des actualités..."
+    }
+  },
+  "about": {
+    "page_title": "Qui sommes-nous ?",
+    "origin": {
+      "title": "Notre origine",
+      "content": "Abbeville Solidaire est une association qui a pour origine un collectif, créé le 10 novembre 2016, sous l'impulsion de la Ligue des Droits de l'Homme (LDH) au moment du démantèlement de la jungle de Calais. L'Association est née grâce à la volonté de femmes et d'hommes qui se réclament de philosophies différentes, qui viennent d'horizons divers, diversité qui constitue une véritable richesse.",
+      "additional": "Ces femmes et ces hommes partagent tous des valeurs humanistes et d'abord celle de l'hospitalité."
+    },
+    "mission": {
+      "title": "Notre mission",
+      "content": "Notre Association s'est fixée pour objet de venir en aide aux personnes exilées qui fuient la guerre, la persécution et la misère et qui sont très souvent en situation de grande précarité sociale et sanitaire. Abbeville Solidaire œuvre à leur intégration dans la ville et ses environs, et ce en dehors de toute considération partisane ou religieuse."
+    },
+    "values": {
+      "title": "Nos valeurs",
+      "hospitality": {
+        "title": "L'hospitalité comme droit naturel",
+        "description": "Nous nous réclamons de la valeur de l'hospitalité qui fait partie du droit naturel."
+      },
+      "sensitivity": {
+        "title": "Sensibilité à la détresse humaine",
+        "description": "Notre conception de l'humanité nous rend sensibles à la détresse de nos semblables."
+      },
+      "respect": {
+        "title": "Respect de la dignité",
+        "description": "Nous sommes convaincus que tout être humain a droit au respect de sa dignité."
+      },
+      "diversity": {
+        "title": "Diversité comme richesse",
+        "description": "Notre association rassemble des personnes d'horizons divers, diversité qui constitue une véritable richesse."
+      }
+    },
+    "activities_images": {
+      "title": "Nos activités en images",
+      "description": "Découvrez nos différentes activités : cours de français, ateliers cuisine, permanences, événements festifs et actions de solidarité."
+    },
+    "actions": {
+      "title": "Nos actions",
+      "intro": "Nous nous efforçons de donner aux personnes exilées les moyens de s'insérer dans la société française, par :",
+      "french_learning": {
+        "title": "Apprentissage du français",
+        "description": "des cours ont lieu plusieurs fois par semaine"
+      },
+      "social_link": {
+        "title": "Création du lien social",
+        "description": "Découvertes et échanges au travers d'événements conviviaux ou culturels réunissant exilés et citoyens"
+      },
+      "material_help": {
+        "title": "Aide matérielle",
+        "description": "Amélioration du confort par des dons en nature ou financiers"
+      },
+      "admin_support": {
+        "title": "Accompagnement administratif",
+        "description": "Soutien dans les démarches auprès de l'OFPRA, OFFI, CNDA et Préfecture"
+      },
+      "children": {
+        "title": "Épanouissement des enfants",
+        "description": "Accompagnement dans la scolarité, activités sportives, culturelles et recherche de stages"
+      },
+      "awareness": {
+        "title": "Sensibilisation",
+        "description": "Connaître et faire connaître la situation des exilés"
+      }
+    },
+    "governance": {
+      "title": "Notre fonctionnement",
+      "ca": "Nous disposons d'un CA qui se réunit chaque mois et qui a élu un collège agissant de manière collégiale afin de partager les missions et les responsabilités.",
+      "volunteers": "Une vingtaine de bénévoles réguliers encadrent les actions organisées.",
+      "funding": "Nous vivons essentiellement des dons de nos adhérents et de l'aide des Collectivités.",
+      "statutes_download": "Télécharger nos statuts (PDF)"
+    },
+    "partnership": {
+      "title": "Nos partenaires",
+      "content": "Dans l'intérêt des personnes exilées, nos bénévoles entretiennent des relations aussi fréquentes que possible avec les travailleurs sociaux des associations dépendant de l'État qui les hébergent et les encadrent (Coallia-Apremis-Udaus...).",
+      "partners_list": "Nous travaillons avec nos partenaires : La LDH, La Croix Rouge, les restos du coeur, le Secours Populaire, les Syndicats et des Citoyens solidaires..."
+    },
+    "team": {
+      "title": "Notre équipe",
+      "some_volunteers": "Quelques-uns de nos bénévoles",
+      "description": "Notre association fonctionne grâce à nos bénévoles. Leur engagement varie selon la disponibilité en temps et les compétences de chacun.",
+      "cta": "Tout le monde peut participer à sa mesure. N'hésitez pas, rejoignez-nous !",
+      "join": "Rejoindre l'association",
+      "previous": "← Précédent",
+      "next": "Suivant →"
+    },
+    "actions_list": {
+      "french_bold": "l'apprentissage du français",
+      "french_rest": " : des cours ont lieu plusieurs fois par semaine,",
+      "social_bold": "la création du lien social",
+      "social_rest": ", par des découvertes et des échanges au travers d'événements conviviaux ou culturels réunissant exilés et citoyens,",
+      "material_bold": "l'aide matérielle",
+      "material_rest": " en tentant d'améliorer leur confort (dons en nature ou financiers),",
+      "support_bold": "le soutien et l'accompagnement des familles",
+      "support_rest": " dans leurs démarches du quotidien et administratives auprès de l'OFPRA, de l'OFFI, de la CNDA, et de la Préfecture, sans jamais vouloir se substituer aux associations chargées par l'État de ces missions,",
+      "children_bold": "la contribution à l'épanouissement des enfants",
+      "children_rest": ", en veillant au bon déroulement de leur scolarité, en les accompagnant dans la pratique d'activités sportives ou culturelles, dans la recherche de stage pour les adolescents,",
+      "awareness_bold": "la connaissance de la situation des exilés et sa diffusion",
+      "awareness_rest": "."
+    }
+  },
+  "activities": {
+    "page_title": "Nos activités",
+    "hero_description": "Découvrez l'ensemble de nos activités, nos actions réalisées et nos prochaines actualités. Abbeville Solidaire propose un accompagnement diversifié pour répondre aux besoins de chacun dans un esprit de solidarité et d'entraide.",
+    "planning_title": "Planning de la semaine",
+    "closed": "Fermé",
+    "locate": "Localiser",
+    "see_pdf": "📄 Voir le PDF",
+    "click_enlarge": "Cliquer pour agrandir",
+    "loading": "Chargement des actualités...",
+    "error_prefix": "Erreur",
+    "no_items": "Aucune actualité dans cette catégorie pour le moment.",
+    "upcoming_intro": "Découvrez nos prochains événements et activités à venir.",
+    "no_upcoming": "Aucun événement à venir pour le moment.",
+    "captions": {
+      "french_courses": "Cours de français",
+      "espace_1901": "Espace 1901",
+      "kiosque": "Kiosque",
+      "interior_view": "Vue intérieur",
+      "exterior_view": "Vue extérieur",
+      "espace_interior": "Espace 1901 - Intérieur",
+      "kiosque_exterior": "Kiosque - Extérieur"
+    },
+    "days": {
+      "monday": "Lundi",
+      "tuesday": "Mardi",
+      "wednesday": "Mercredi",
+      "thursday": "Jeudi",
+      "friday": "Vendredi",
+      "saturday": "Samedi",
+      "sunday": "Dimanche"
+    },
+    "tabs": {
+      "permanences": "Permanences",
+      "francais": "Ateliers de français",
+      "main_regulieres": "Activités régulières",
+      "main_realisations": "Nos actions réalisées",
+      "main_actualites": "Nos prochaines actualités",
+      "festives": "Journées festives",
+      "sorties": "Sorties",
+      "ateliers": "Ateliers",
+      "divers": "Divers"
+    },
+    "permanences_desc": "Nos bénévoles vous accueillent pour vous accompagner dans vos démarches administratives et vous orienter vers les services compétents. Un accompagnement personnalisé et bienveillant dans un cadre convivial.",
+    "french_desc": "Apprentissage du français langue étrangère pour débutants et niveaux intermédiaires. Méthode adaptée aux adultes avec une approche pédagogique bienveillante.",
+    "realisations": {
+      "festives_intro": "Plusieurs fois par an, Abbeville Solidaire organise des fêtes. Ces évènements permettent à chacun de se retrouver, d'exprimer ses talents de cuisinier, de danseur, ou de chanteur.",
+      "sorties_intro": "Des sorties variées sont organisées occasionnellement, notamment au moment des vacances scolaires.",
+      "militantes_intro": "Il arrive qu'Abbeville Solidaire soutienne des migrants dont la situation est particulièrement critique, généralement par des entrevues avec les autorités. Parfois par des manifestations de soutien.",
+      "ateliers_intro": "Des ateliers de cuisine ont pu voir le jour avec l'APAP. Des ateliers de Relaxation par la musique ont été organisés par Myriam Oger."
+    },
+    "permanences": {
+      "title": "Permanences",
+      "description": "Permanences d'accueil",
+      "long_description": "Nos bénévoles vous accueillent pour vous accompagner dans vos démarches administratives et vous orienter vers les services compétents. Un accompagnement personnalisé et bienveillant dans un cadre convivial.",
+      "location": "1 rue de la République, 80100 Abbeville",
+      "monday": "14h00-17h00",
+      "wednesday": "14h00-17h00",
+      "friday": "9h00-12h00"
+    },
+    "french_courses": {
+      "title": "Cours de français",
+      "description": "Apprentissage du français langue étrangère",
+      "long_description": "Apprentissage du français langue étrangère pour débutants et niveaux intermédiaires. Méthode adaptée aux adultes avec une approche pédagogique bienveillante."
+    }
+  },
+  "contact": {
+    "title": "Nous Contacter",
+    "description": "Contactez Abbeville Solidaire",
+    "send_message": "Envoyez-nous un message",
+    "first_name": "Prénom",
+    "last_name": "Nom",
+    "message": "Message",
+    "message_placeholder": "Décrivez votre demande, vos questions, ou comment nous pouvons vous aider...",
+    "sending": "Envoi en cours...",
+    "send": "Envoyer le message",
+    "success": "Message envoyé avec succès ! Nous vous répondrons dans les plus brefs délais.",
+    "error": "Erreur lors de l'envoi. Veuillez réessayer ou nous contacter directement.",
+    "phone_note": "(après 18h, en semaine)",
+    "help": {
+      "title": "Besoin d'aide ?",
+      "description": "Vous ne trouvez pas l'information que vous cherchez ? Nos bénévoles sont là pour vous aider à naviguer dans ces ressources et vous accompagner dans vos démarches."
+    }
+  },
+  "membership": {
+    "headline": "Vous aimez les valeurs d'Abbeville Solidaire et ses actions ? Rejoignez-nous :",
+    "download_form": "Bulletin d'adhésion",
+    "why_join": "Pourquoi adhérer ?",
+    "benefit1_title": "Soutenir les exilés",
+    "benefit1_desc": "Votre adhésion contribue directement à l'accompagnement et au soutien des personnes migrantes dans leurs démarches et leur intégration.",
+    "benefit2_title": "Soutenir nos actions",
+    "benefit2_desc": "Votre adhésion nous permet de continuer à accompagner les personnes en situation de précarité.",
+    "benefit3_title": "Participer à la vie associative",
+    "benefit3_desc": "En tant qu'adhérent, vous pouvez participer aux décisions importantes de l'association.",
+    "benefit4_title": "Rejoindre une communauté solidaire",
+    "benefit4_desc": "Rencontrez d'autres personnes qui partagent vos valeurs de solidarité et d'entraide."
+  },
+  "partners": {
+    "subtitle": "Nos actions ne seraient pas possibles sans l'appui ou le soutien financier de différents partenaires institutionnels ou associatifs :",
+    "names": {
+      "mairie": "La Mairie d'Abbeville",
+      "ldh": "La LDH d'Abbeville et du Crotoy",
+      "ludotheque": "La Ludothèque Prélude",
+      "apap": "L'APAP",
+      "afnic": "La fondation afnic",
+      "apprentis": "Les apprentis d'Auteuil",
+      "secours_populaire": "Le Secours populaire",
+      "restos": "Les Restos du cœur",
+      "secours_catholique": "Le Secours catholique",
+      "seconde_chance": "Seconde Chance",
+      "beaux_arts": "Les Beaux-Arts de la CABS",
+      "triopaline": "Triopaline"
+    }
+  },
+  "resources": {
+    "page_title": "Documentation et Sites",
+    "subtitle": "Guides pratiques, documents administratifs et informations utiles pour les bénévoles et les personnes accompagnées par Abbeville Solidaire.",
+    "select_theme": "Sélectionnez un thème:",
+    "no_themes": "Aucun thème disponible pour le moment.",
+    "need_help": "Besoin d'aide ?",
+    "no_resources": "Aucune ressource disponible dans cette catégorie pour le moment.",
+    "loading": "Chargement des ressources...",
+    "retry": "Réessayer",
+    "error_loading": "Erreur lors du chargement des ressources",
+    "tab_general": "Informations généralistes",
+    "tab_themes": "Informations par thèmes",
+    "tab_document": "Documents écrits de référence",
+    "tab_video": "Documents vidéos",
+    "view": "Visionner",
+    "consult": "Consulter",
+    "help": {
+      "title": "Besoin d'aide ?",
+      "description": "Vous ne trouvez pas l'information que vous cherchez ? Nos bénévoles sont là pour vous aider à naviguer dans ces ressources et vous accompagner dans vos démarches.",
+      "cta": "Contactez-nous"
+    }
+  },
+  "bienvenue": {
+    "title": "Bienvenue à Abbeville",
+    "subtitle": "Découvrez tous les services, associations et établissements qui peuvent vous accompagner dans votre quotidien.",
+    "map_location": "Localisation des lieux",
+    "map_click": "Cliquez sur un lieu pour zoomer sur la carte :",
+    "cta": {
+      "title": "Besoin d'aide ?",
+      "text": "N'hésitez pas à nous contacter ou à vous rendre à nos permanences. Nous sommes là pour vous accompagner dans toutes vos démarches.",
+      "contact": "Nous contacter",
+      "see_activities": "Voir nos activités"
+    },
+    "sections": {
+      "shopping": {
+        "titre": "Achats, dons et associations caritatives",
+        "food": {
+          "titre": "Distribution alimentaire",
+          "description": "Associations proposant une aide alimentaire aux personnes en difficulté.",
+          "details": [
+            "LA CROIX ROUGE - Distribution de colis vendredi 14h-16h, Vêtements samedi 9h30-13h",
+            "LES RESTOS DU COEUR - Distribution hebdomadaire, mardi et vendredi 13h-17h",
+            "LE SECOURS CATHOLIQUE - Distribution jeudi 14h-16h, samedi 10h-12h, Du lundi au vendredi 9h-17h30",
+            "LE SECOURS POPULAIRE - Distribution mensuelle, participation 3€ par famille"
+          ],
+          "contacts": [
+            {
+              "nom": "La Croix Rouge",
+              "telephone": "03 22 20 27 27",
+              "adresse": "19 Avenue Aristide Briand",
+              "horaires": "Distribution colis : Ven 14h-16h, Vêtements : Sam 9h30-13h. Pour 16€/an (8€ enfants), aide alimentaire tous les quinze jours"
+            },
+            {
+              "nom": "Les Restos du Coeur",
+              "telephone": "03 22 19 12 00",
+              "adresse": "24 Place Philéas Lebesgue",
+              "horaires": "Mar et Ven 13h-17h. Distribution d'un colis alimentaire par semaine, vestiaire possible"
+            },
+            {
+              "nom": "Secours Catholique",
+              "telephone": "03 22 28 27 52",
+              "adresse": "30 rue du Lillier",
+              "horaires": "Distribution : Jeu 14h-16h, Sam 10h-12h. Du lundi au vendredi : 9h-17h30"
+            },
+            {
+              "nom": "Secours Populaire",
+              "telephone": "03 22 20 41 79",
+              "adresse": "92 Place Chantal Leblanc",
+              "horaires": "Distribution d'un colis par mois. Participation de 3€ par famille et par mois"
+            }
+          ]
+        },
+        "support": {
+          "titre": "Accompagnement et cours",
+          "description": "Services d'accompagnement et de formation.",
+          "details": [
+            "ABBEVILLE SOLIDAIRE - Permanence mercredi 15h30-17h30",
+            "Cours de français lundi, mardi, mercredi, jeudi 10h-12h",
+            "AREP - Accompagnement social"
+          ],
+          "contacts": [
+            {
+              "nom": "Abbeville Solidaire",
+              "telephone": "",
+              "email": "abbevillesolidaire@hotmail.com",
+              "adresse": "Espace 1901, 5 rue aux Pareurs",
+              "horaires": "Permanence : Mer 15h30-17h30, Cours français : Lun, Mar, Mer, Jeu 10h-12h"
+            },
+            {
+              "nom": "AREP",
+              "telephone": "03 22 24 19 63",
+              "horaires": "Sur rendez-vous"
+            }
+          ]
+        },
+        "secondhand": {
+          "titre": "Magasins d'occasion",
+          "description": "Boutiques de vêtements et articles d'occasion à prix réduits.",
+          "details": [
+            "ASSOCIATION 2E CHANCE - Mercredi/jeudi 14h-17h30, vendredi/samedi 10h-12h et 14h-17h30",
+            "DING-FRING - Lundi à samedi 10h-18h45",
+            "RÉCUP'73 - Mardi et vendredi 14h-17h, Association de récupération pour l'entraide et le partage"
+          ],
+          "contacts": [
+            {
+              "nom": "Association 2e Chance",
+              "telephone": "03 22 25 77 84",
+              "adresse": "213 Boulevard Voltaire",
+              "email": "association2emechance@orange.fr",
+              "horaires": "Mer-Jeu 14h-17h30, Ven-Sam 10h-12h et 14h-17h30"
+            },
+            {
+              "nom": "Ding-Fring",
+              "telephone": "03 22 20 13 37",
+              "adresse": "66 Rue du Maréchal Foch",
+              "horaires": "Lun-Sam 10h-18h45"
+            },
+            {
+              "nom": "Récup'73",
+              "telephone": "",
+              "adresse": "181 côte de la Justice",
+              "horaires": "Mar et Ven 14h-17h. Association de récupération pour l'entraide et le partage"
+            }
+          ]
+        }
+      },
+      "medical": {
+        "titre": "Aides et soins médicaux gratuits",
+        "free_care": {
+          "titre": "Soins médicaux gratuits",
+          "description": "Consultations médicales gratuites et services d'urgence.",
+          "details": [
+            "HÔPITAL D'ABBEVILLE - Services d'urgence",
+            "SOMEDE - Consultation médicale gratuite et sans rendez-vous le mercredi matin",
+            "URGENCES DENTAIRES - Uniquement le weekend"
+          ],
+          "contacts": [
+            {
+              "nom": "Hôpital d'Abbeville",
+              "telephone": "03 22 25 52 00",
+              "adresse": "43 rue de l'Isle",
+              "horaires": "Urgences 24h/24"
+            },
+            {
+              "nom": "SOMEDE",
+              "telephone": "03 22 71 31 61",
+              "adresse": "3 Rue Jules Lardière Amiens (Locaux du Secours Catholique)",
+              "horaires": "Consultation médicale gratuite et sans rendez-vous le mercredi matin"
+            },
+            {
+              "nom": "Urgences Dentaires",
+              "telephone": "15",
+              "horaires": "Uniquement le weekend"
+            }
+          ]
+        },
+        "sexual_health": {
+          "titre": "Centre de santé sexuelle",
+          "description": "Consultations gynécologiques et planning familial.",
+          "details": [
+            "Informations, prescriptions, dépistages, suivis gynécologiques, tests de grossesse",
+            "Pose de stérilet, frottis, implants, aide concernant les difficultés conjugales",
+            "Consultation pré-IVG sur rendez-vous",
+            "Confidentialité des entretiens et examens. Gratuit pour les mineurs"
+          ],
+          "contacts": [
+            {
+              "nom": "Centre de santé sexuelle",
+              "telephone": "03 22 25 52 86",
+              "adresse": "Centre Hospitalier",
+              "horaires": "Toute l'année avec ou sans rdv. Lun 8h-16h, Mar 9h-17h (sur rdv), Mer 8h-17h, Jeu 8h-17h, Ven 8h-13h. Sans rdv et gratuit pour mineurs"
+            }
+          ]
+        },
+        "pmi": {
+          "titre": "PMI et autres aides",
+          "description": "Protection maternelle et infantile, soutien aux familles.",
+          "details": [
+            "PMI - Protection Maternelle et Infantile",
+            "CIDFF - Information droits des femmes, aide aux victimes de violences",
+            "MAISON DES ADOS - Accompagnement jeunes 11-21 ans"
+          ],
+          "contacts": [
+            {
+              "nom": "PMI Centre Hôtel-Dieu",
+              "telephone": "03 60 03 41 60",
+              "adresse": "1, rue de l'Hôtel-Dieu",
+              "horaires": "Protection maternelle et infantile"
+            },
+            {
+              "nom": "PMI Centre Jean Moulin",
+              "telephone": "03 60 03 41 40",
+              "adresse": "107 rue Jean Moulin",
+              "horaires": "Protection maternelle et infantile"
+            },
+            {
+              "nom": "CIDFF",
+              "telephone": "03 22 25 52 86",
+              "adresse": "6 rue du Chevalier de la Barre",
+              "email": "contact@cidff-somme.fr",
+              "horaires": "Mer, Jeu, Ven 9h-12h30 et 13h30-16h30. Information gratuite, aide juridique, soutien victimes violences"
+            },
+            {
+              "nom": "Maison des Ados",
+              "telephone": "03 60 03 41 40",
+              "adresse": "9 avenue du Général Leclerc",
+              "email": "mda-abbeville@somme.fr",
+              "horaires": "Mar-Ven 12h45-17h30. Accompagnement jeunes 11-21 ans et parents"
+            }
+          ]
+        },
+        "mdsi": {
+          "titre": "MDSI - Maison Départementale des Solidarités",
+          "description": "Insertion, accompagnement social et aides diverses.",
+          "details": [
+            "Insertion et retour à l'emploi",
+            "Accompagnement parents/enfants",
+            "Aides handicap et personnes âgées",
+            "Démarches informatiques"
+          ],
+          "contacts": [
+            {
+              "nom": "MDSI Abbeville Centre",
+              "telephone": "03 22 22 01 94",
+              "adresse": "17 Rue Charlet",
+              "horaires": "Lun-Ven 9h-12h30 et 13h30-16h30"
+            },
+            {
+              "nom": "MDSI Les Provinces",
+              "telephone": "03 60 03 90 50",
+              "adresse": "107 Rue Jean Moulin",
+              "horaires": "Lun-Ven 9h-12h30 et 13h30-16h30"
+            }
+          ]
+        }
+      },
+      "transport": {
+        "titre": "Transports",
+        "train": {
+          "titre": "Transport ferroviaire",
+          "description": "Gare SNCF et liaisons ferroviaires.",
+          "details": [
+            "GARE SNCF - Liaisons régionales et nationales",
+            "Guichet ouvert selon horaires variables"
+          ],
+          "contacts": [
+            {
+              "nom": "Gare SNCF Abbeville",
+              "telephone": "36 35",
+              "adresse": "Place de la Gare",
+              "horaires": "Guichet : Lun-Ven 6h-19h45, Sam 6h-18h20, Dim 7h50-18h20 (hors jours fériés)"
+            }
+          ]
+        },
+        "bus": {
+          "titre": "Transport en commun",
+          "description": "Réseau de transport urbain et interurbain.",
+          "details": [
+            "TRANS80 - Transport vers Amiens pour 1€",
+            "BUS D'ABBEVILLE (BAAG) - Transport urbain local",
+            "Abonnements scolaires disponibles"
+          ],
+          "contacts": [
+            {
+              "nom": "Trans80 vers Amiens",
+              "telephone": "",
+              "adresse": "Gare SNCF Abbeville 7h25 → Cité scolaire 7h40 → Gare Amiens 9h00",
+              "horaires": "ALLER : Départ Abbeville 7h25, RETOUR : Départ Amiens 16h25, Arrivée Abbeville 17h50. Tarif 1€, infos sur www.trans80.hautsdefrance.fr"
+            },
+            {
+              "nom": "Boutique BAAG",
+              "telephone": "03 22 24 84 84",
+              "adresse": "16, Chaussée Du Bois",
+              "horaires": "Abonnements scolaires 10€ avec pièce d'identité et justificatif de domicile à Abbeville"
+            }
+          ]
+        }
+      },
+      "schools": {
+        "titre": "Établissements scolaires",
+        "maternelle": {
+          "titre": "Écoles maternelles",
+          "description": "Établissements d'enseignement maternel publics.",
+          "details": [
+            "THUISON, CHAUSSÉE D'HOQUET, BEFFROI",
+            "JEAN ZAY NATTIERS, CHAMP DE MARS, SOLEIL LEVANT",
+            "PICARDIE, LES PLATANES, JEAN MOULIN"
+          ],
+          "contacts": [
+            {
+              "nom": "Inscriptions scolaires",
+              "telephone": "03 22 20 26 80",
+              "adresse": "Communauté d'agglomération Baie de Somme - Service Affaires Scolaires, 10 Rue de l'Isle",
+              "horaires": "Pour inscriptions maternelle/élémentaire, cantine, accueil matin/soir"
+            }
+          ]
+        },
+        "elementaire": {
+          "titre": "Écoles élémentaires",
+          "description": "Établissements d'enseignement primaire publics.",
+          "details": [
+            "DANY PRUVOT, POULIES, PILORI, JEAN ZAY",
+            "CHAMP DE MARS, ALAIN DÉTRÉ, PICARDIE",
+            "LES PLATANES, CARDAMINES",
+            "École Jean Zay accueille une classe UPE2A pour apprendre le français (CP au CM2)"
+          ],
+          "contacts": []
+        },
+        "secondaire": {
+          "titre": "Collèges et lycées",
+          "description": "Établissements d'enseignement secondaire et formation.",
+          "details": [
+            "COLLÈGE DE PONTHIEU - Enseignement secondaire public",
+            "COLLÈGE MILLEVOYE - Enseignement secondaire",
+            "LYCÉE BOUCHER DE PERTHES + GRETA - Enseignement général et formations adultes",
+            "LYCÉE PROFESSIONNEL AGRICOLE DE LA BAIE DE SOMME",
+            "IFSI - Institut de Formation en Soins Infirmiers"
+          ],
+          "contacts": [
+            {
+              "nom": "Collège de Ponthieu",
+              "telephone": "03 22 24 34 41",
+              "adresse": "1 Avenue du Président René Coty",
+              "horaires": "Enseignement secondaire public"
+            },
+            {
+              "nom": "Collège Millevoye",
+              "telephone": "03 22 53 14 80",
+              "adresse": "38 Boulevard Vauban",
+              "horaires": "Enseignement secondaire"
+            },
+            {
+              "nom": "Lycée Boucher de Perthes",
+              "telephone": "03 22 25 41 00",
+              "adresse": " 1 Rue Paul Delique",
+              "horaires": "Enseignement général, technologique et formations adultes (GRETA)"
+            },
+            {
+              "nom": "LP Agricole Baie de Somme",
+              "telephone": "03 22 40 30 93",
+              "adresse": "1 rue du lieutenant Caron",
+              "horaires": "Lycée professionnel agricole"
+            },
+            {
+              "nom": "IFSI",
+              "telephone": "03 22 25 64 90",
+              "adresse": "25 rue Victor Hugo",
+              "horaires": "Institut de Formation en Soins Infirmiers"
+            }
+          ]
+        }
+      },
+      "public_services": {
+        "titre": "Services publics",
+        "mairie": {
+          "titre": "Mairie et services municipaux",
+          "description": "Administration municipale et services aux citoyens.",
+          "details": [
+            "MAIRIE D'ABBEVILLE - Services administratifs",
+            "POLICE MUNICIPALE - Sécurité et ordre public",
+            "CCAS - Centre Communal d'Action Sociale"
+          ],
+          "contacts": [
+            {
+              "nom": "Mairie d'Abbeville",
+              "telephone": "03 22 25 43 43",
+              "adresse": "1 Place Max Lejeune",
+              "horaires": "Lun-Jeu 8h30-12h, Ven 13h30-17h"
+            },
+            {
+              "nom": "Police Municipale",
+              "telephone": "03 22 20 24 00",
+              "adresse": "1 Place Max Lejeune",
+              "horaires": "Lun-Ven 8h-12h et 13h30-17h15, Sam permanence téléphonique 8h30-18h"
+            },
+            {
+              "nom": "CCAS d'Abbeville",
+              "telephone": "03 22 24 29 90",
+              "adresse": "6 Rue du Champ de Mars",
+              "horaires": "Lun et Mer 10h-12h et 13h30-17h, Mar/Jeu/Ven 9h-12h et 13h30-17h. Douches gratuites, kits d'hygiène, tarifs cantine solidaires"
+            }
+          ]
+        },
+        "prefecture": {
+          "titre": "Préfecture et forces de l'ordre",
+          "description": "Services de l'État et sécurité publique.",
+          "details": [
+            "SOUS-PRÉFECTURE D'ABBEVILLE - Titre de séjour, naturalisation",
+            "COMMISSARIAT DE POLICE - Sécurité publique",
+            "GENDARMERIE NATIONALE - Forces de l'ordre"
+          ],
+          "contacts": [
+            {
+              "nom": "Sous-préfecture d'Abbeville",
+              "telephone": "03 22 20 14 14",
+              "adresse": "19 rue des Minimes",
+              "horaires": "Lun-Mer 8h30-11h45 et 13h30-16h30, Jeu 13h30-16h30, Ven 8h30-11h45"
+            },
+            {
+              "nom": "Commissariat de Police",
+              "telephone": "03 22 25 43 38",
+              "adresse": "36, rue Boucher de Perthes",
+              "horaires": "Services de police"
+            },
+            {
+              "nom": "Gendarmerie Nationale",
+              "telephone": "03 22 25 28 20",
+              "adresse": "31, avenue du général Leclerc",
+              "horaires": "Services de gendarmerie"
+            }
+          ]
+        },
+        "emploi": {
+          "titre": "Emploi et prestations sociales",
+          "description": "Services pour l'emploi et aides sociales.",
+          "details": [
+            "FRANCE TRAVAIL - Recherche d'emploi, allocations chômage",
+            "CAF - Caisses d'Allocations Familiales",
+            "MISSION LOCALE - Accompagnement jeunes 16-25 ans"
+          ],
+          "contacts": [
+            {
+              "nom": "France Travail",
+              "telephone": "39 49",
+              "adresse": "11 Rue Paul Vimereu",
+              "horaires": "Lun-Ven 8h30-12h30 sans rdv, Lun-Jeu 12h30-16h15 sur rdv"
+            },
+            {
+              "nom": "CAF",
+              "telephone": "36 46",
+              "adresse": "5 rue Jean de Ponthieu",
+              "horaires": "Lun, Mar, Jeu, Ven 9h-12h30 et 13h30-16h30"
+            },
+            {
+              "nom": "Mission Locale",
+              "telephone": "03 22 25 43 43",
+              "adresse": "82 rue saint Gilles",
+              "email": "mlpm@mlpm.org",
+              "horaires": "Lun-Ven 8h30-12h15 et 13h30-16h45. Accompagnement jeunes 16-25 ans insertion professionnelle et sociale"
+            }
+          ]
+        },
+        "autres": {
+          "titre": "Autres services publics",
+          "description": "Services postaux, santé et collectivités.",
+          "details": [
+            "POSTE - Services postaux et bancaires",
+            "CPAM - Assurance maladie",
+            "COMMUNAUTÉ D'AGGLOMÉRATION - Services intercommunaux"
+          ],
+          "contacts": [
+            {
+              "nom": "La Poste",
+              "telephone": "36 31",
+              "adresse": "29 Place Clemenceau",
+              "horaires": "Lun-Ven 9h-12h et 14h-16h30, Sam 9h-12h"
+            },
+            {
+              "nom": "CPAM",
+              "telephone": "36 46",
+              "adresse": "25 rue Notre-Dame et 5 rue Jean de Ponthieu",
+              "horaires": "Tous les après-midis sur rendez-vous 13h30-17h"
+            },
+            {
+              "nom": "Communauté d'Agglomération",
+              "telephone": "03 22 20 26 80",
+              "adresse": "Garopole, Place de la Gare",
+              "horaires": "Lun-Ven 8h30-18h, Sam 8h30-12h"
+            }
+          ]
+        }
+      },
+      "leisure": {
+        "titre": "Loisirs - centres sociaux",
+        "quartier": {
+          "titre": "Maisons de quartier",
+          "description": "Espaces de vie sociale et d'animation de proximité.",
+          "details": [
+            "MAISON DE QUARTIER SOLEIL LEVANT BOULEAUX PLATANES - Accès libre 6-99 ans",
+            "MAISON DE QUARTIER DES PROVINCES",
+            "MAISON DE QUARTIER ROUVROY, ESPÉRANCE, ARGILIÈRES",
+            "Activités non payantes (sauf cas exceptionnels)"
+          ],
+          "contacts": [
+            {
+              "nom": "MQ Soleil Levant Bouleaux-Platanes",
+              "telephone": "06 82 87 48 77",
+              "adresse": "Route de Doullens",
+              "horaires": "Lun, Mar, Jeu, Ven 14h-18h, Mer 9h-12h et 14h-18h. Accès libre 6-99 ans"
+            },
+            {
+              "nom": "MQ des Provinces",
+              "telephone": "06 75 01 12 70",
+              "adresse": "rue de Picardie",
+              "horaires": "Activités de quartier"
+            },
+            {
+              "nom": "MQ Rouvroy",
+              "telephone": "03 22 19 10 67",
+              "adresse": "306 Chaussée de Rouvroy",
+              "horaires": "Activités de quartier"
+            },
+            {
+              "nom": "MQ Espérance",
+              "telephone": "03 22 31 05 10",
+              "adresse": "1 rue Honoré d'Estienne d'Orves",
+              "horaires": "Activités de quartier"
+            },
+            {
+              "nom": "MQ des Argilières",
+              "telephone": "03 22 24 25 18",
+              "adresse": "1 rue des Argilières",
+              "horaires": "Activités de quartier"
+            }
+          ]
+        },
+        "loisirs": {
+          "titre": "Accueils de loisirs et espaces jeunes",
+          "description": "Centres de loisirs et activités pour enfants et jeunes.",
+          "details": [
+            "ACCUEILS DE LOISIRS (ex-Centres aérés) 3-10 ans et 11-17 ans",
+            "ESPACE JEUNES SAINT GILLES",
+            "Inscriptions et informations à la Communauté d'Agglomération"
+          ],
+          "contacts": [
+            {
+              "nom": "Accueil Loisirs Menchecourt",
+              "telephone": "03 22 20 41 56",
+              "adresse": "Stade Jean Barsol – 88 Rue du Haut",
+              "horaires": "3-10 ans, inscriptions 10 rue de l'Isle 1er étage"
+            },
+            {
+              "nom": "Accueil Loisirs Provinces",
+              "telephone": "03 22 24 35 02",
+              "adresse": "rue de Picardie",
+              "horaires": "3-10 ans, inscriptions 10 rue de l'Isle 1er étage"
+            },
+            {
+              "nom": "Espace jeunes Saint Gilles",
+              "telephone": "03 75 62 00 60",
+              "adresse": "82 Rue Saint Gilles",
+              "email": "mathilde.dovergne@ca-baiedesomme.fr",
+              "horaires": "11-17 ans"
+            },
+            {
+              "nom": "Inscriptions Loisirs",
+              "telephone": "03 22 19 10 67",
+              "adresse": "10 rue de l'Isle 1er étage",
+              "email": "karen.schneider@ca-baiedesomme.fr",
+              "horaires": "Lun-Ven 8h30-12h et 13h30-18h"
+            }
+          ]
+        },
+        "ludotheque": {
+          "titre": "Ludothèque et centres sociaux",
+          "description": "Espaces de jeux, accompagnement social et culturel.",
+          "details": [
+            "LUDOTHÈQUE PRÉLUDE - Prêt de jeux, activités parents-enfants",
+            "APAP - Accompagnement social et familial",
+            "MAISON POUR TOUS - Centre social"
+          ],
+          "contacts": [
+            {
+              "nom": "Ludothèque Prélude",
+              "telephone": "03 22 24 04 69",
+              "adresse": "19 rue de Picardie",
+              "horaires": "Mar, Jeu, Ven 9h-12h et 14h-19h, Mer et Sam 9h-12h et 14h-18h. Prêt jeux, activités parents-enfants, accompagnement scolaire"
+            },
+            {
+              "nom": "APAP",
+              "telephone": "03 22 24 08 49",
+              "adresse": "147 route de Doullens",
+              "horaires": "Lun-Jeu 9h-17h. Accompagnement démarches, actions collectives, parentalité"
+            },
+            {
+              "nom": "Maison pour Tous",
+              "telephone": "03 22 20 26 80",
+              "adresse": "1 Place Saint-Jacques (Pôle socio-culturel route de Doullens dès 2025)",
+              "horaires": "Mar, Jeu, Ven, Sam 14h-18h, Mer 10h-12h et 13h-18h"
+            }
+          ]
+        },
+        "bibliotheques": {
+          "titre": "Bibliothèques et culture",
+          "description": "Espaces culturels, lecture et cinéma.",
+          "details": [
+            "MÉDIATHÈQUE ROBERT MALLET - Prêt gratuit livres, CD, DVD",
+            "MÉDIATHÈQUE JACQUES DARRAS - Dans galerie Hyper U",
+            "CINÉMA LE REX - Places 3-5€",
+            "BOÎTE À LIVRES - Échange libre de livres"
+          ],
+          "contacts": [
+            {
+              "nom": "Médiathèque Robert Mallet",
+              "telephone": "",
+              "adresse": "6 rue des Capucins",
+              "horaires": "Lun-Sam 9h-12h et 14h-18h. Prêt gratuit livres, CD, DVD"
+            },
+            {
+              "nom": "Médiathèque Jacques Darras",
+              "telephone": "",
+              "adresse": "Galerie commerciale Hyper U",
+              "horaires": "Mer, Ven 14h-18h, Sam 10h-12h"
+            },
+            {
+              "nom": "Cinéma Le Rex",
+              "telephone": "08 90 40 12 78",
+              "adresse": "21 place Georges Clémenceau",
+              "horaires": "Places 3-5€. https://cinerex-abbeville.fr/"
+            },
+            {
+              "nom": "Boîte à livres",
+              "telephone": "",
+              "adresse": "1 Place Max Lejeune (devant la mairie)",
+              "horaires": "24h/24 - Échange libre de livres"
+            }
+          ]
+        },
+        "asso": {
+          "titre": "Associations culturelles et loisirs",
+          "description": "Clubs et associations pour activités créatives et ludiques.",
+          "details": [
+            "LES MAINS GOCH' - Arts du cirque et de la rue",
+            "ÉCHIQUIER DE PICARDIE MARITIME - Jeu d'échecs tous âges",
+            "CHE VADROUILLEUX D'ADVILLE - Randonnée pédestre",
+            "LE DAMIER ABBEVILLOIS - Jeux de société, bridge, échecs"
+          ],
+          "contacts": [
+            {
+              "nom": "Les Mains Goch'",
+              "telephone": "06 70 81 78 21",
+              "adresse": "305 chaussée de Rouvroy",
+              "email": "mains.goch@gmail.com",
+              "horaires": "École de Thuison. Arts du cirque et de la rue. Facebook : Mains Goch' Abbeville"
+            },
+            {
+              "nom": "Échiquier Picardie Maritime",
+              "telephone": "06 95 37 62 20",
+              "adresse": "École de Thuison",
+              "horaires": "Initiation à compétition échecs tous âges. https://abbeville-echecs-epm.sportsregions.fr"
+            },
+            {
+              "nom": "Che Vadrouilleux d'Adville",
+              "telephone": "06 31 70 02 16",
+              "adresse": "Randonnée pédestre",
+              "email": "randoabbevillecva@laposte.net",
+              "horaires": "Facebook : ché vadrouilleux d'Adville"
+            },
+            {
+              "nom": "Le Damier Abbevillois",
+              "telephone": "",
+              "adresse": "À préciser",
+              "horaires": "Jeux de société, bridge, échecs"
+            }
+          ]
+        }
+      },
+      "sports": {
+        "titre": "Sports",
+        "equipements": {
+          "titre": "Équipements sportifs",
+          "description": "Installations sportives publiques et loisirs.",
+          "details": [
+            "PISCINE L'AQU'ABB - Natation, horaires variables",
+            "JARDIN PARTAGÉ DES PLATANES - Jardinage avec Christine",
+            "PARC D'ÉMONVILLE et PARC DE LA BOUVAQUE - Espaces verts",
+            "CHORUS GAME - Bowling, Billard"
+          ],
+          "contacts": [
+            {
+              "nom": "Piscine L'Aqu'Abb",
+              "telephone": "03 22 20 24 24",
+              "adresse": "1 allée du 8 mai 1945",
+              "horaires": "Tarifs : -3 ans gratuit, -16 ans 2,70€, +16 ans 4,10€. Horaires variables selon périodes scolaires/vacances"
+            },
+            {
+              "nom": "Jardin Partagé Platanes",
+              "telephone": "03 22 24 05 69",
+              "adresse": "Quartier des Platanes",
+              "horaires": "Lun et Jeu à partir de 14h30. Initiation jardinage avec Christine"
+            },
+            {
+              "nom": "Parc d'Émonville",
+              "telephone": "",
+              "adresse": "26 place Georges Clémenceau",
+              "horaires": "Espace vert public"
+            },
+            {
+              "nom": "Parc de la Bouvaque",
+              "telephone": "",
+              "adresse": "Boulevard de la République entre n°68 et 74",
+              "horaires": "7h30-20h (01/03 au 31/10), 8h-18h (01/11 à fin février)"
+            },
+            {
+              "nom": "Chorus Game",
+              "telephone": "",
+              "adresse": "ZAC des 2 vallées, Rue Macqueron",
+              "horaires": "Bowling, Billard. https://abbeville.chorus-game.fr"
+            }
+          ]
+        },
+        "collectifs": {
+          "titre": "Sports collectifs et clubs principaux",
+          "description": "Clubs de sports collectifs et associations sportives.",
+          "details": [
+            "SPORTING CLUB ABBEVILLOIS - Football jeunes et adultes",
+            "EAL ABBEVILLE HAND BALL - Handball",
+            "EAL BASKETBALL ABBEVILLE - Basketball",
+            "ABBEVILLE BADMINTON (LES PLUMARDS) - Badminton",
+            "VOLLEY BALL CLUB ABBEVILLOIS - Volleyball"
+          ],
+          "contacts": [
+            {
+              "nom": "SC Abbeville Football",
+              "telephone": "03 22 31 73 99",
+              "adresse": "Rue Paul Delique",
+              "email": "secrétariat.sca@orange.fr",
+              "horaires": "Football jeunes (dès 5 ans) et adultes, loisir et compétition"
+            },
+            {
+              "nom": "EAL Abbeville Hand Ball",
+              "telephone": "06 27 33 20 34",
+              "adresse": "Centre omnisport, 19 rue Josse Van Robais",
+              "horaires": "Handball"
+            },
+            {
+              "nom": "EAL Basketball",
+              "telephone": "06 89 20 06 47",
+              "adresse": "Gymnases : Robert Viarre, collège Ponthieu, Champ de Mars",
+              "horaires": "Compétition départementale et régionale. eal-abbeville-basketball.fr"
+            },
+            {
+              "nom": "Abbeville Badminton",
+              "telephone": "07 67 96 52 46",
+              "adresse": "Centre sportif Robert Viarre",
+              "email": "clubbadabbeville@gmail.com",
+              "horaires": "Badminton"
+            },
+            {
+              "nom": "Volley Ball Club",
+              "telephone": "03 22 24 48 59",
+              "adresse": "Gymnase du Ponthieu, Avenue du Président René Coty",
+              "email": "vbcabbeville@gmail.com",
+              "horaires": "Volleyball"
+            }
+          ]
+        },
+        "combat": {
+          "titre": "Sports de combat et arts martiaux",
+          "description": "Clubs de sports de combat, arts martiaux et self-défense.",
+          "details": [
+            "ÉCOLE DE JUDO ABBEVILLOISE et JUDO CLUB ABBEVILLOIS",
+            "IPPON KARATÉ ABBEVILLE - Karaté enfants et adultes",
+            "ASSOCIATION ABBEVILLOISE D'ESCRIME - Centre de préformation",
+            "CLUB DE BOXE ABBEVILLOISE"
+          ],
+          "contacts": [
+            {
+              "nom": "École de Judo Abbevilloise",
+              "telephone": "06 80 33 09 09",
+              "adresse": "37 rue Ledien",
+              "horaires": "Judo"
+            },
+            {
+              "nom": "Judo Club Abbevillois",
+              "telephone": "03 22 24 97 96",
+              "adresse": "Centre omnisports, 19 rue Josse Van Robais",
+              "email": "judoclubabbevillois80100@gmail.com",
+              "horaires": "Judo"
+            },
+            {
+              "nom": "Ippon Karaté Abbeville",
+              "telephone": "06 20 19 85 04",
+              "adresse": "Avenue du président René Coty",
+              "horaires": "Karaté enfants et adultes, self-défense. ipponkarateabbeville.sportsregions.fr"
+            },
+            {
+              "nom": "Assoc. Abbevilloise Escrime",
+              "telephone": "03 22 31 77 36",
+              "adresse": "Salle du rivage, 131 avenue du Rivage",
+              "email": "aaescrime@gmail.com",
+              "horaires": "Centre de préformation fédéral. Facebook/Instagram : Escrime Abbeville"
+            },
+            {
+              "nom": "Club de Boxe Abbevilloise",
+              "telephone": "06 32 40 48 23",
+              "adresse": "Pont rue du Champ de Mars",
+              "horaires": "Boxe"
+            }
+          ]
+        },
+        "nautiques": {
+          "titre": "Sports nautiques et cyclisme",
+          "description": "Sports aquatiques, cyclisme et activités de plein air.",
+          "details": [
+            "SC ABBEVILLE NATATION TRIATHLON - Natation, water polo, triathlon",
+            "SPORT NAUTIQUE ABBEVILLOIS - Aviron",
+            "CYCLO SPORT ABBEVILLOIS et ÉTOILE CYCLISTE - Cyclisme",
+            "VÉLO CLUB PONTHIEU VIMEU - Cyclisme sur route"
+          ],
+          "contacts": [
+            {
+              "nom": "SC Natation Triathlon",
+              "telephone": "03 22 24 42 26",
+              "adresse": "Allée du 8 mai 1945",
+              "email": "scanat@wanadoo.fr",
+              "horaires": "Natation artistique, water polo, triathlon. www.abbevilletriathlon.fr"
+            },
+            {
+              "nom": "Sport Nautique Abbevillois",
+              "telephone": "06 83 31 80 66",
+              "adresse": "85 chemin des canotiers",
+              "email": "snabbeville@free.fr",
+              "horaires": "Aviron. https://sites.google.com/view/abbeville-aviron"
+            },
+            {
+              "nom": "Cyclo Sport Abbevillois",
+              "telephone": "06 87 44 89 25",
+              "adresse": "Centre sportif Robert Viarre",
+              "email": "csa.velo@orange.fr",
+              "horaires": "Cyclisme compétition, route, VTT, cyclocross. Facebook : Cyclo Abbevillois"
+            },
+            {
+              "nom": "Étoile Cycliste",
+              "telephone": "06 40 93 12 98",
+              "adresse": "82 rue St Gilles",
+              "email": "eca.80100abbeville@gmail.com",
+              "horaires": "Cyclisme route adultes/jeunes, débutants/confirmés"
+            },
+            {
+              "nom": "Vélo Club Ponthieu Vimeu",
+              "telephone": "06 16 35 07 68",
+              "adresse": "14 rue Jean Jaurès",
+              "email": "dany.roussel@neuf.fr",
+              "horaires": "Cyclisme sur route"
+            }
+          ]
+        },
+        "tir": {
+          "titre": "Sports de tir et de précision",
+          "description": "Clubs de tir sportif, tir à l'arc et sports de précision.",
+          "details": [
+            "COMPAGNIE D'ARC D'ABBEVILLE - Tir à l'arc dès 7 ans",
+            "ENTENTE DE TIR ABBEVILLOISE - Tir sportif, sarbacane",
+            "LA PÉTANQUE ABBEVILLOISE - Pétanque",
+            "LA BOULE ABBEVILLOISE - Boules lyonnaises",
+            "SPORTING CLUB BILLARD - Billard français"
+          ],
+          "contacts": [
+            {
+              "nom": "Compagnie d'Arc",
+              "telephone": "06 19 32 00 53",
+              "adresse": "182 chemin des postes",
+              "horaires": "Tir à l'arc dès 7 ans, salle/extérieur/parcours. https://sites.google.com/site/compagniearcabbeville"
+            },
+            {
+              "nom": "Entente Tir Abbevilloise",
+              "telephone": "03 22 31 42 74",
+              "adresse": "310 chaussée de Rouvroy",
+              "horaires": "Tir sportif, sarbacane dès 3 ans, carabine, pistolet, laser, arbalète. abbevilletir.sportsregions.fr"
+            },
+            {
+              "nom": "La Pétanque Abbevilloise",
+              "telephone": "07 86 54 83 21",
+              "adresse": "ZAC 50 rue de Thermidor",
+              "horaires": "Pétanque"
+            },
+            {
+              "nom": "La Boule Abbevilloise",
+              "telephone": "03 22 24 24 46",
+              "adresse": "Cité des cheminots – rue Pierre Semard",
+              "email": "bthorel@wanadoo.fr",
+              "horaires": "Boules lyonnaises"
+            },
+            {
+              "nom": "SC Billard Abbevillois",
+              "telephone": "03 22 31 74 00",
+              "adresse": "135 avenue du rivage",
+              "email": "scbillard.abbeville@wanadoo.fr",
+              "horaires": "Billard français (carambole), loisir et compétition"
+            }
+          ]
+        },
+        "raquette": {
+          "titre": "Sports de raquette et fitness",
+          "description": "Tennis, tennis de table et remise en forme.",
+          "details": [
+            "TCCABS TENNIS - Tennis loisir et compétition",
+            "AC ABBEVILLE TENNIS DE TABLE - Tennis de table",
+            "PUNCH'FIT ACADEMY - CrossFit, boxe, musculation, fitness",
+            "Activités pour tous âges et niveaux"
+          ],
+          "contacts": [
+            {
+              "nom": "TCCABS Tennis",
+              "telephone": "03 22 24 28 28",
+              "adresse": "46 chemin des postes",
+              "email": "tcabs@fft.fr",
+              "horaires": "Tennis loisir et compétition, jeunes et adultes, cours collectifs/individuels"
+            },
+            {
+              "nom": "AC Tennis de Table",
+              "telephone": "03 22 25 84 55",
+              "adresse": "133 avenue du Rivage",
+              "horaires": "Tennis de table"
+            },
+            {
+              "nom": "Punch'Fit Academy",
+              "telephone": "06 01 43 00 42",
+              "adresse": "46 rue Ventôse",
+              "horaires": "CrossFit, boxe, musculation, cardio, fitness"
+            }
+          ]
+        },
+        "seniors": {
+          "titre": "Sports pour seniors et activités adaptées",
+          "description": "Clubs et activités spécialement adaptés aux seniors et handisport.",
+          "details": [
+            "ASPIRAL - Club +50 ans : randonnée, marche nordique, gym, danse",
+            "COURIR À ABBEVILLE - Course à pied, marche nordique",
+            "RUNNING CLUB ABBEVILLOIS - Course, marche nordique",
+            "HANDISPORT ABBEVILLE - Sport et handisport",
+            "CŒUR ET SANTÉ - Gym, marche pour la santé"
+          ],
+          "contacts": [
+            {
+              "nom": "ASPIRAL",
+              "telephone": "06 31 08 12 80",
+              "adresse": "42 rue Ringois",
+              "email": "clubaspiral80@gmail.com",
+              "horaires": "Club +50 ans : randonnée, marche nordique, gym, danse"
+            },
+            {
+              "nom": "Courir à Abbeville",
+              "telephone": "06 76 63 56 61",
+              "adresse": "Maison des associations, place du général de Gaulle",
+              "email": "couriraabbeville@orange.fr",
+              "horaires": "Course à pied, marche, marche nordique"
+            },
+            {
+              "nom": "Running Club Abbevillois",
+              "telephone": "06 62 45 24 85",
+              "adresse": "49 rue du haut",
+              "email": "rcabbeville@gmail.com",
+              "horaires": "Course à pied : Mar, Jeu, Dim. Marche nordique : Sam matin"
+            },
+            {
+              "nom": "Handisport Abbeville",
+              "telephone": "06 09 83 67 14",
+              "adresse": "85 chemin des canotiers",
+              "email": "handisportabbeville@gmail.com",
+              "horaires": "Sport et handisport"
+            },
+            {
+              "nom": "Cœur et Santé",
+              "telephone": "03 22 20 24 27",
+              "adresse": "76 Boulevard Vauban",
+              "email": "coeursanteabbeville@gmail.com",
+              "horaires": "Gym, marche pour la santé"
+            },
+            {
+              "nom": "GEA Gym Entretien Adulte",
+              "telephone": "06 35 45 00 52",
+              "adresse": "5, rue aux pareurs, bureau n°8",
+              "email": "gea@gym-abbeville.com",
+              "horaires": "Gymnastique entretien pour adultes"
+            }
+          ]
+        },
+        "equestres": {
+          "titre": "Sports équestres et autres",
+          "description": "Équitation et autres sports spécialisés.",
+          "details": [
+            "SOCIÉTÉ HIPPIQUE D'ABBEVILLE - Équitation baby au galop 7",
+            "AS MENCHECOURT THUISON - Football club 5 ans à senior"
+          ],
+          "contacts": [
+            {
+              "nom": "Société Hippique",
+              "telephone": "06 77 67 28 22",
+              "adresse": "82 rue St Gilles",
+              "email": "sh.abbeville@wanadoo.fr",
+              "horaires": "Sam 10h30-11h45 (débutants), 11h30-13h (confirmés). Équitation baby au galop 7, loisir et compétition"
+            },
+            {
+              "nom": "AS Menchecourt Thuison",
+              "telephone": "06 86 56 16 80",
+              "adresse": "88 rue du Haut",
+              "horaires": "Football 5 ans à senior"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

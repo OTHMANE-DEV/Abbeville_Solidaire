@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "alertes",
+  "info": {
+    "singularName": "alerte",
+    "pluralName": "alertes",
+    "displayName": "Alerte"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Message": {
+      "type": "text"
+    },
+    "categorie": {
+      "type": "enumeration",
+      "enum": [
+        "cours",
+        "permanence"
+      ]
+    },
+    "Message_en": { "type": "text" },
+    "Message_es": { "type": "text" },
+    "Message_ar": { "type": "text" },
+    "Message_pt": { "type": "text" },
+    "Message_ti": { "type": "text" },
+    "Message_ps": { "type": "text" }
+  }
+}

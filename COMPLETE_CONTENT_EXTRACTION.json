@@ -1,0 +1,1114 @@
+{
+  "meta": {
+    "extracted_date": "2026-04-21",
+    "source": "Complete Abbeville Solidaire website content extraction",
+    "pages_extracted": [
+      "home",
+      "qui-sommes-nous",
+      "activites",
+      "bienvenue",
+      "contact",
+      "adhesion",
+      "partenaires",
+      "ressources"
+    ],
+    "markdown_files_extracted": 18,
+    "content_sections": 8,
+    "organization_members": 13,
+    "partners_listed": 12
+  },
+  "home": {
+    "title": "Abbeville Solidaire",
+    "hero": {
+      "main_title": "Abbeville Solidaire",
+      "subtitle_quote": "« Personne ne quitte son pays au péril de sa vie sans raisons extrêmement graves »",
+      "hero_image": "/1- Accueil/Page d'accueil.jpg"
+    },
+    "values_section": {
+      "section_title": "Nos valeurs",
+      "cards": [
+        {
+          "title": "Solidarité",
+          "description": "Nous ne voulons laisser personne, d'où qu'il soit, sur le bord de la route."
+        },
+        {
+          "title": "Sensibilité humaine",
+          "description": "Notre conception de l'humanité nous rend sensibles à la détresse de nos semblables."
+        },
+        {
+          "title": "Respect de la dignité",
+          "description": "Nous sommes convaincus que tout être humain a droit au respect de sa dignité."
+        }
+      ]
+    },
+    "news_section": {
+      "section_title": "Notre actualité",
+      "source": "Strapi - fetched dynamically"
+    }
+  },
+  "qui-sommes-nous": {
+    "page_title": "Qui sommes-nous ?",
+    "origin_section": {
+      "title": "Notre origine",
+      "content": "Abbeville Solidaire est une association qui a pour origine un collectif, créé le 10 novembre 2016, sous l'impulsion de la Ligue des Droits de l'Homme (LDH) au moment du démantèlement de la jungle de Calais. L'Association est née grâce à la volonté de femmes et d'hommes qui se réclament de philosophies différentes, qui viennent d'horizons divers, diversité qui constitue une véritable richesse.",
+      "additional_content": "Ces femmes et ces hommes partagent tous des valeurs humanistes et d'abord celle de l'hospitalité."
+    },
+    "mission_section": {
+      "title": "Notre mission",
+      "content": "Notre Association s'est fixée pour objet de venir en aide aux personnes exilées qui fuient la guerre, la persécution et la misère et qui sont très souvent en situation de grande précarité sociale et sanitaire. Abbeville Solidaire œuvre à leur intégration dans la ville et ses environs, et ce en dehors de toute considération partisane ou religieuse."
+    },
+    "values_section": {
+      "title": "Nos valeurs",
+      "values": [
+        {
+          "titre": "L'hospitalité comme droit naturel",
+          "description": "Nous nous réclamons de la valeur de l'hospitalité qui fait partie du droit naturel."
+        },
+        {
+          "titre": "Sensibilité à la détresse humaine",
+          "description": "Notre conception de l'humanité nous rend sensibles à la détresse de nos semblables."
+        },
+        {
+          "titre": "Respect de la dignité",
+          "description": "Nous sommes convaincus que tout être humain a droit au respect de sa dignité."
+        },
+        {
+          "titre": "Diversité comme richesse",
+          "description": "Notre association rassemble des personnes d'horizons divers, diversité qui constitue une véritable richesse."
+        }
+      ]
+    },
+    "activities_images_section": {
+      "title": "Nos activités en images",
+      "description": "Découvrez nos différentes activités : cours de français, ateliers cuisine, permanences, événements festifs et actions de solidarité.",
+      "images": [
+        "/3- Nos activités/Cours de français.jpg",
+        "/3- Nos activités/Cuisine (1).JPG",
+        "/3- Nos activités/Cuisine (5).JPG",
+        "/3- Nos activités/Atelier musique et relaxation.jpeg",
+        "/3- Nos activités/Activités régulières - Permanences intérieur.jpg",
+        "/3- Nos activités/Journées festives - Maracaju (1).jpg",
+        "/3- Nos activités/Manifestation en soutien à Margarida.jpg"
+      ]
+    },
+    "actions_section": {
+      "title": "Nos actions",
+      "intro": "Nous nous efforçons de donner aux personnes exilées les moyens de s'insérer dans la société française, par :",
+      "actions": [
+        {
+          "titre": "Apprentissage du français",
+          "description": "des cours ont lieu plusieurs fois par semaine"
+        },
+        {
+          "titre": "Création du lien social",
+          "description": "Découvertes et échanges au travers d'événements conviviaux ou culturels réunissant exilés et citoyens"
+        },
+        {
+          "titre": "Aide matérielle",
+          "description": "Amélioration du confort par des dons en nature ou financiers"
+        },
+        {
+          "titre": "Accompagnement administratif",
+          "description": "Soutien dans les démarches auprès de l'OFPRA, OFFI, CNDA et Préfecture"
+        },
+        {
+          "titre": "Épanouissement des enfants",
+          "description": "Accompagnement dans la scolarité, activités sportives, culturelles et recherche de stages"
+        },
+        {
+          "titre": "Sensibilisation",
+          "description": "Connaître et faire connaître la situation des exilés"
+        }
+      ]
+    },
+    "governance_section": {
+      "title": "Notre fonctionnement",
+      "ca_info": "Nous disposons d'un CA qui se réunit chaque mois et qui a élu un collège agissant de manière collégiale afin de partager les missions et les responsabilités.",
+      "volunteers_info": "Une vingtaine de bénévoles réguliers encadrent les actions organisées.",
+      "funding_info": "Nous vivons essentiellement des dons de nos adhérents et de l'aide des Collectivités.",
+      "documents": [
+        {
+          "title": "Télécharger nos statuts (PDF)",
+          "url": "/2- Qui sommes-nous/statuts-abbeville-solidaire.pdf"
+        }
+      ]
+    },
+    "partnership_section": {
+      "title": "Nos partenaires",
+      "content": "Dans l'intérêt des personnes exilées, nos bénévoles entretiennent des relations aussi fréquentes que possible avec les travailleurs sociaux des associations dépendant de l'État qui les hébergent et les encadrent (Coallia-Apremis-Udaus...).",
+      "partners_list": [
+        "Réseau Education Sans Frontières",
+        "Secours Catholique",
+        "Secours Populaire",
+        "Coallia",
+        "Apremis",
+        "Udaus",
+        "Syndicats",
+        "Citoyens solidaires"
+      ]
+    },
+    "team_section": {
+      "title": "Notre équipe",
+      "team_members": [
+        {
+          "name": "Brigitte",
+          "role": "Coordinatrice",
+          "photo": "/2- Qui sommes-nous/Brigitte.JPG"
+        },
+        {
+          "name": "Emmanuel",
+          "role": "Trésorier",
+          "photo": "/2- Qui sommes-nous/Emmanuel.jpg"
+        },
+        {
+          "name": "Stéphane",
+          "role": "Secrétaire",
+          "photo": "/2- Qui sommes-nous/Stéphane.JPG"
+        },
+        {
+          "name": "Huberte",
+          "role": "Membre actif",
+          "photo": "/2- Qui sommes-nous/huberte.jpg"
+        },
+        {
+          "name": "Valérie",
+          "role": "Membre actif",
+          "photo": "/2- Qui sommes-nous/valeriee.jpg"
+        },
+        {
+          "name": "Francis",
+          "role": "Bénévole",
+          "photo": "/2- Qui sommes-nous/francis.jpg"
+        },
+        {
+          "name": "Marie-Joe",
+          "role": "Bénévole",
+          "photo": "/2- Qui sommes-nous/marie-joe.jpg"
+        },
+        {
+          "name": "Christophe",
+          "role": "Formateur",
+          "photo": "/2- Qui sommes-nous/Christophe et.jpg"
+        },
+        {
+          "name": "Xavier",
+          "role": "Responsable communication",
+          "photo": "/2- Qui sommes-nous/Xavier.jpg"
+        },
+        {
+          "name": "David",
+          "role": "Bénévole",
+          "photo": "/2- Qui sommes-nous/David.JPG"
+        },
+        {
+          "name": "Sylvaine",
+          "role": "Bénévole",
+          "photo": "/2- Qui sommes-nous/Sylvaine.jpg"
+        },
+        {
+          "name": "Blandine",
+          "role": "Bénévole",
+          "photo": "/2- Qui sommes-nous/Blandine.JPG"
+        },
+        {
+          "name": "Fanfan",
+          "role": "Bénévole",
+          "photo": "/2- Qui sommes-nous/Fanfan.jpg"
+        }
+      ]
+    }
+  },
+  "activites": {
+    "page_title": "Nos activités",
+    "source": "ActivitesWithStrapi (fetches from Strapi)",
+    "activities_from_markdown": {
+      "regular_activities": {
+        "permanences": {
+          "title": "Permanences",
+          "description": "Permanences d'accueil",
+          "long_description": "Nos bénévoles vous accueillent pour vous accompagner dans vos démarches administratives et vous orienter vers les services compétents. Un accompagnement personnalisé et bienveillant dans un cadre convivial.",
+          "location": "1 rue de la République, 80100 Abbeville",
+          "schedule": {
+            "monday": "14h00-17h00",
+            "wednesday": "14h00-17h00",
+            "friday": "09h00-12h00"
+          },
+          "order": 1,
+          "active": true
+        },
+        "cours_francais": {
+          "title": "Cours de français",
+          "description": "Apprentissage du français langue étrangère",
+          "long_description": "Apprentissage du français langue étrangère pour débutants et niveaux intermédiaires. Méthode adaptée aux adultes avec une approche pédagogique bienveillante.",
+          "location": "1 rue de la République, 80100 Abbeville",
+          "schedule": {
+            "tuesday": "09h00-11h00",
+            "thursday": "09h00-11h00",
+            "saturday": "10h00-12h00"
+          },
+          "order": 2,
+          "active": true
+        },
+        "ateliers_cuisine": {
+          "title": "Ateliers cuisine interculturelle",
+          "description": "Partage de recettes et culture culinaire du monde",
+          "long_description": "Venez découvrir et partager les saveurs du monde lors de nos ateliers cuisine interculturelle. Un moment convivial d'échange et de découverte.",
+          "location": "Cuisine municipale",
+          "address": "Centre social, Place du marché, Abbeville",
+          "schedule": {
+            "saturday": "16h00-19h00"
+          },
+          "special_dates": "Premier samedi du mois",
+          "alert": "Inscription obligatoire - Places limitées à 12 personnes",
+          "timetable": [
+            "16h00-16h30 : Accueil et présentation des recettes",
+            "16h30-18h30 : Préparation collective",
+            "18h30-19h00 : Dégustation et échanges"
+          ],
+          "upcoming_recipes": [
+            "Février : Spécialités du Maghreb",
+            "Mars : Cuisine d'Afrique de l'Ouest",
+            "Avril : Plats traditionnels d'Europe de l'Est"
+          ],
+          "note": "Chaque participant repart avec les recettes du jour !",
+          "order": 3,
+          "active": true
+        },
+        "accompagnement_individuel": {
+          "title": "Accompagnement individuel",
+          "description": "Rendez-vous personnalisés pour un accompagnement sur mesure",
+          "long_description": "Un accompagnement personnalisé pour vous aider dans vos démarches les plus complexes et vous apporter un soutien adapté à votre situation.",
+          "location": "Espace 1901",
+          "address": "Rue de la République, 80100 Abbeville",
+          "schedule": {
+            "monday": "14h00-17h00",
+            "tuesday": "09h00-12h00",
+            "thursday": "14h00-17h00",
+            "friday": "09h00-12h00"
+          },
+          "special_dates": "Sur rendez-vous uniquement",
+          "alert": "Appeler 48h à l'avance pour prendre rendez-vous",
+          "accompaniment_types": [
+            "Préparation aux entretiens administratifs",
+            "Constitution de dossiers complexes",
+            "Médiation avec les institutions",
+            "Soutien psychologique et social",
+            "Orientation vers les services spécialisés"
+          ],
+          "contact_methods": [
+            "Téléphone : 03 22 XX XX XX",
+            "Email : contact@abbeville-solidaire.org",
+            "Sur place : Lors des permanences"
+          ],
+          "note": "L'accompagnement individuel est gratuit et confidentiel.",
+          "order": 4,
+          "active": true
+        },
+        "ateliers_numeriques": {
+          "title": "Ateliers numériques",
+          "description": "Formation et accompagnement aux outils numériques",
+          "long_description": "Ateliers pratiques d'initiation et de perfectionnement aux outils numériques essentiels pour l'autonomie dans les démarches administratives.",
+          "location": "Médiathèque municipale",
+          "address": "Place de la République, 80100 Abbeville",
+          "schedule": {
+            "tuesday": "09h00-11h00",
+            "thursday": "14h00-16h00",
+            "friday": "18h00-20h00",
+            "saturday": "10h00-12h00"
+          },
+          "special_dates": "Inscription obligatoire - Maximum 8 personnes par session",
+          "alert": "Matériel fourni - Apporter une pièce d'identité pour l'inscription",
+          "programs": {
+            "beginner": {
+              "level": "Niveau débutant (Mardi matin)",
+              "topics": [
+                "Utilisation de base d'un ordinateur",
+                "Navigation internet",
+                "Création et utilisation d'une adresse email",
+                "Téléchargement et impression de documents"
+              ]
+            },
+            "intermediate": {
+              "level": "Niveau intermédiaire (Jeudi après-midi)",
+              "topics": [
+                "Démarches CAF en ligne",
+                "Pôle emploi et recherche d'emploi",
+                "Services de la préfecture",
+                "Déclarations d'impôts"
+              ]
+            },
+            "advanced": {
+              "level": "Niveau avancé (Vendredi soir)",
+              "topics": [
+                "Bureautique (Word, Excel)",
+                "Création de CV numérique",
+                "Réseaux sociaux professionnels",
+                "Sécurité informatique"
+              ]
+            },
+            "family": {
+              "level": "Session familiale (Samedi matin)",
+              "topics": [
+                "Ateliers parents-enfants",
+                "Aide aux devoirs numériques",
+                "Découverte ludique des outils",
+                "Jeux éducatifs"
+              ]
+            }
+          },
+          "practical_info": [
+            "Gratuit pour tous les participants",
+            "Ordinateurs fournis (possibilité de venir avec son matériel)",
+            "Supports pédagogiques remis à chaque session",
+            "Suivi personnalisé possible entre les sessions"
+          ],
+          "registration_contacts": [
+            "Téléphone : 03 22 XX XX XX",
+            "Email : numerique@abbeville-solidaire.org",
+            "Sur place : Médiathèque ou lors des permanences"
+          ],
+          "order": 5,
+          "active": true
+        }
+      },
+      "events_and_news": {
+        "formation_benevoles": {
+          "title": "Formation juridique pour bénévoles",
+          "publication_date": "2025-01-15",
+          "event_date": "2025-02-22",
+          "type": "formation",
+          "location": "Salle municipale",
+          "image": "/images/formation-benevoles.jpg",
+          "published": true,
+          "archived": false,
+          "description": "Formation spécialisée destinée à nos bénévoles pour mieux accompagner les personnes dans leurs démarches juridiques.",
+          "program": {
+            "module_1": {
+              "title": "Bases du droit des étrangers (14h00-15h30)",
+              "topics": [
+                "Statuts et procédures",
+                "Documents administratifs essentiels",
+                "Évolutions récentes de la législation"
+              ]
+            },
+            "module_2": {
+              "title": "Techniques d'accompagnement (15h45-17h00)",
+              "topics": [
+                "Conduite d'entretien",
+                "Gestion des situations difficiles",
+                "Orientation et référencement"
+              ]
+            }
+          },
+          "speakers": [
+            {
+              "name": "Maître Dubois",
+              "role": "Avocat spécialisé en droit des étrangers"
+            },
+            {
+              "name": "Sarah Lecomte",
+              "role": "Assistante sociale référente"
+            }
+          ],
+          "note": "Formation gratuite pour les bénévoles de l'association."
+        },
+        "portes_ouvertes": {
+          "title": "Journée Portes Ouvertes",
+          "publication_date": "2025-02-20",
+          "event_date": "2025-03-29",
+          "type": "evenement",
+          "location": "Espace 1901",
+          "image": "/images/portes-ouvertes.jpg",
+          "published": true,
+          "archived": false,
+          "description": "Venez découvrir nos activités et rencontrer notre équipe lors de notre journée portes ouvertes !",
+          "program": {
+            "morning": {
+              "time": "10h00 - 12h00 : Matinée découverte",
+              "activities": [
+                "Présentation de l'association",
+                "Visite des locaux",
+                "Rencontre avec les bénévoles",
+                "Démonstration d'atelier français"
+              ]
+            },
+            "afternoon": {
+              "time": "14h00 - 16h00 : Après-midi convivial",
+              "activities": [
+                "Atelier cuisine interculturelle",
+                "Témoignages de bénéficiaires",
+                "Exposition photos de nos actions",
+                "Moment de partage autour d'un café"
+              ]
+            }
+          },
+          "practical_info": [
+            "Entrée libre - Pas d'inscription nécessaire",
+            "Tout public - Familles bienvenues",
+            "Parking gratuit disponible",
+            "Accessibilité : locaux accessibles PMR"
+          ],
+          "conclusion": "Une belle occasion de nous connaître et de découvrir comment vous pouvez contribuer !"
+        },
+        "reprise_rentree": {
+          "title": "Reprise des activités de rentrée",
+          "publication_date": "2025-08-15",
+          "event_date": "2025-09-02",
+          "type": "evenement",
+          "image": "/images/reprise-activites.jpg",
+          "published": true,
+          "archived": false,
+          "description": "Nous sommes heureux de vous annoncer la reprise de toutes nos activités pour la rentrée 2025.",
+          "schedule": [
+            "Permanences : Reprise le lundi 2 septembre",
+            "Cours de français : Reprise le mercredi 4 septembre",
+            "Ateliers cuisine : Reprise le samedi 7 septembre"
+          ],
+          "closing": "Venez nombreux nous retrouver pour cette nouvelle année associative !"
+        }
+      },
+      "team_profiles": {
+        "christophe_vandenbergh": {
+          "first_name": "Christophe",
+          "last_name": "Vandenbergh",
+          "role": "Responsable communication",
+          "description": "Gestion du site web et de la communication de l'association",
+          "public_display": true,
+          "order": 2
+        },
+        "lylia_belloul": {
+          "first_name": "Lylia",
+          "last_name": "Belloul",
+          "role": "Coordinatrice",
+          "description": "Coordinatrice des activités et référente pédagogique pour les cours de français",
+          "public_display": true,
+          "order": 1
+        },
+        "xavier": {
+          "first_name": "Xavier",
+          "role": "Trésorier",
+          "description": "Gestion financière et administrative de l'association",
+          "public_display": true,
+          "order": 3
+        }
+      }
+    }
+  },
+  "bienvenue": {
+    "page_title": "Bienvenue à Abbeville",
+    "description": "Guide complet d'orientation pour les personnes nouvellement arrivées",
+    "sections": {
+      "charities_and_support": {
+        "title": "Achats, dons et associations caritatives",
+        "subsections": [
+          {
+            "title": "Distribution alimentaire",
+            "description": "Associations proposant une aide alimentaire aux personnes en difficulté.",
+            "contacts": [
+              {
+                "name": "La Croix Rouge",
+                "phone": "03 22 20 27 27",
+                "address": "19 Avenue Aristide Briand",
+                "schedule": "Distribution colis : Ven 14h-16h, Vêtements : Sam 9h30-13h. Pour 16€/an (8€ enfants), aide alimentaire tous les quinze jours"
+              },
+              {
+                "name": "Les Restos du Coeur",
+                "phone": "03 22 19 12 00",
+                "address": "24 Place Philéas Lebesgue",
+                "schedule": "Mar et Ven 13h-17h. Distribution d'un colis alimentaire par semaine, vestiaire possible"
+              },
+              {
+                "name": "Secours Catholique",
+                "phone": "03 22 28 27 52",
+                "address": "30 rue du Lillier",
+                "schedule": "Distribution : Jeu 14h-16h, Sam 10h-12h. Du lundi au vendredi : 9h-17h30"
+              },
+              {
+                "name": "Secours Populaire",
+                "phone": "03 22 20 41 79",
+                "address": "92 Place Chantal Leblanc",
+                "schedule": "Distribution d'un colis par mois. Participation de 3€ par famille et par mois"
+              }
+            ]
+          },
+          {
+            "title": "Accompagnement et cours",
+            "description": "Services d'accompagnement et de formation.",
+            "contacts": [
+              {
+                "name": "Abbeville Solidaire",
+                "email": "abbevillesolidaire@hotmail.com",
+                "address": "Espace 1901, 5 rue aux Pareurs",
+                "schedule": "Permanence : Mer 15h30-17h30, Cours français : Lun, Mar, Mer, Jeu 10h-12h"
+              },
+              {
+                "name": "AREP",
+                "phone": "03 22 24 19 63",
+                "schedule": "Sur rendez-vous"
+              }
+            ]
+          },
+          {
+            "title": "Magasins d'occasion",
+            "description": "Boutiques de vêtements et articles d'occasion à prix réduits.",
+            "contacts": [
+              {
+                "name": "Association 2e Chance",
+                "phone": "03 22 25 77 84",
+                "address": "213 Boulevard Voltaire",
+                "email": "association2emechance@orange.fr",
+                "schedule": "Mer-Jeu 14h-17h30, Ven-Sam 10h-12h et 14h-17h30"
+              },
+              {
+                "name": "Ding-Fring",
+                "phone": "03 22 20 13 37",
+                "address": "66 Rue du Maréchal Foch",
+                "schedule": "Lun-Sam 10h-18h45"
+              },
+              {
+                "name": "Récup'73",
+                "address": "181 côte de la Justice",
+                "schedule": "Mar et Ven 14h-17h. Association de récupération pour l'entraide et le partage"
+              }
+            ]
+          }
+        ]
+      },
+      "medical_care": {
+        "title": "Aides et soins médicaux gratuits",
+        "subsections": [
+          {
+            "title": "Soins médicaux gratuits",
+            "description": "Consultations médicales gratuites et services d'urgence.",
+            "contacts": [
+              {
+                "name": "Hôpital d'Abbeville",
+                "phone": "15",
+                "address": "43 rue de l'Isle",
+                "schedule": "Urgences 24h/24"
+              },
+              {
+                "name": "SOMEDE",
+                "phone": "03 22 71 31 61",
+                "address": "3 Rue Jules Lardière Amiens (Locaux du Secours Catholique)",
+                "schedule": "Consultation médicale gratuite et sans rendez-vous le mercredi matin"
+              }
+            ]
+          },
+          {
+            "title": "Centre de santé sexuelle",
+            "description": "Consultations gynécologiques et planning familial.",
+            "details": [
+              "Informations, prescriptions, dépistages, suivis gynécologiques, tests de grossesse",
+              "Pose de stérilet, frottis, implants, aide concernant les difficultés conjugales",
+              "Consultation pré-IVG sur rendez-vous",
+              "Confidentialité des entretiens et examens. Gratuit pour les mineurs"
+            ],
+            "contacts": [
+              {
+                "name": "Centre de santé sexuelle",
+                "phone": "03 60 03 41 60",
+                "address": "Centre Hospitalier",
+                "schedule": "Lun 8h-16h, Mar 9h-17h (sur rdv), Mer 8h-17h, Jeu 8h-17h, Ven 8h-13h. Sans rdv et gratuit pour mineurs"
+              }
+            ]
+          },
+          {
+            "title": "PMI et autres aides",
+            "description": "Protection maternelle et infantile, soutien aux familles.",
+            "contacts": [
+              {
+                "name": "PMI Centre Hôtel-Dieu",
+                "phone": "03 22 25 52 00",
+                "address": "1, rue de l'Hôtel-Dieu",
+                "schedule": "Protection maternelle et infantile"
+              },
+              {
+                "name": "PMI Centre Jean Moulin",
+                "phone": "03 60 03 41 60",
+                "address": "107 rue Jean Moulin",
+                "schedule": "Protection maternelle et infantile"
+              },
+              {
+                "name": "CIDFF",
+                "phone": "03 22 25 52 86",
+                "address": "6 rue du Chevalier de la Barre",
+                "email": "contact@cidff-somme.fr",
+                "schedule": "Mer, Jeu, Ven 9h-12h30 et 13h30-16h30. Information gratuite, aide juridique, soutien victimes violences"
+              },
+              {
+                "name": "Maison des Ados",
+                "phone": "03 60 03 41 40",
+                "address": "9 avenue du Général Leclerc",
+                "email": "mda-abbeville@somme.fr",
+                "schedule": "Mar-Ven 12h45-17h30. Accompagnement jeunes 11-21 ans et parents"
+              }
+            ]
+          },
+          {
+            "title": "MDSI - Maison Départementale des Solidarités",
+            "description": "Insertion, accompagnement social et aides diverses.",
+            "details": [
+              "Insertion et retour à l'emploi",
+              "Accompagnement parents/enfants",
+              "Aides handicap et personnes âgées",
+              "Démarches informatiques"
+            ],
+            "contacts": [
+              {
+                "name": "MDSI Abbeville Centre",
+                "phone": "03 22 22 01 94",
+                "address": "17 Rue Charlet",
+                "schedule": "Lun-Ven 9h-12h30 et 13h30-16h30"
+              },
+              {
+                "name": "MDSI Les Provinces",
+                "phone": "03 60 03 90 50",
+                "address": "107 Rue Jean Moulin",
+                "schedule": "Lun-Ven 9h-12h30 et 13h30-16h30"
+              }
+            ]
+          }
+        ]
+      },
+      "transport": {
+        "title": "Transports",
+        "subsections": [
+          {
+            "title": "Transport ferroviaire",
+            "description": "Gare SNCF et liaisons ferroviaires.",
+            "contacts": [
+              {
+                "name": "Gare SNCF Abbeville",
+                "phone": "36 35",
+                "address": "Place de la Gare",
+                "schedule": "Guichet : Lun-Ven 6h-19h45, Sam 6h-18h20, Dim 7h50-18h20 (hors jours fériés)"
+              }
+            ]
+          },
+          {
+            "title": "Transport en commun",
+            "description": "Réseau de transport urbain et interurbain.",
+            "contacts": [
+              {
+                "name": "Trans80 vers Amiens",
+                "address": "Gare SNCF Abbeville 7h25 → Cité scolaire 7h40 → Gare Amiens 9h00",
+                "schedule": "ALLER : Départ Abbeville 7h25, RETOUR : Départ Amiens 16h25, Arrivée Abbeville 17h50. Tarif 1€, infos sur www.trans80.hautsdefrance.fr"
+              },
+              {
+                "name": "Boutique BAAG",
+                "phone": "03 22 24 84 84",
+                "address": "16, Chaussée Du Bois",
+                "schedule": "Abonnements scolaires 10€ avec pièce d'identité et justificatif de domicile à Abbeville"
+              }
+            ]
+          }
+        ]
+      },
+      "schools": {
+        "title": "Établissements scolaires",
+        "note": "Inscriptions via Communauté d'agglomération Baie de Somme"
+      }
+    }
+  },
+  "contact": {
+    "page_title": "Nous Contacter",
+    "permanences_section": {
+      "title": "Permanences",
+      "description": "Les permanences sont ouvertes et elles sont l'occasion de venir discuter avec un de nos bénévoles."
+    },
+    "contact_details": {
+      "address": {
+        "label": "Adresse",
+        "value": "5, rue aux Pareurs, 80100 Abbeville"
+      },
+      "email": {
+        "label": "Email",
+        "value": "abbevillesolidaire@hotmail.com"
+      },
+      "phone": {
+        "label": "Téléphone",
+        "note": "Rotation hebdomadaire des numéros (après 18h, en semaine)",
+        "contacts": [
+          { "name": "Xavier", "number": "06 78 38 87 85" },
+          { "name": "Stéphanie", "number": "06 52 17 38 52" },
+          { "name": "Valérie", "number": "06 87 49 39 97" },
+          { "name": "Sylvaine", "number": "06 09 93 88 49" },
+          { "name": "Brigitte", "number": "06 70 56 00 09" }
+        ]
+      }
+    },
+    "contact_form": {
+      "title": "Envoyez-nous un message",
+      "fields": ["firstName", "lastName", "email", "message"],
+      "submission_method": "EmailJS"
+    }
+  },
+  "adhesion": {
+    "page_title": "Adhésion",
+    "main_heading": "Vous aimez les valeurs d'Abbeville Solidaire et ses actions ? Rejoignez-nous :",
+    "cta_button": {
+      "text": "Bulletin d'adhésion",
+      "link": "/7- Adhérer/Bulletin d'adhésion 2024.pdf",
+      "file_name": "Bulletin_Adhesion_2024_Abbeville_Solidaire.pdf"
+    },
+    "why_join_section": {
+      "title": "Pourquoi adhérer ?",
+      "reasons": [
+        {
+          "title": "Soutenir les exilés",
+          "description": "Votre adhésion contribue directement à l'accompagnement et au soutien des personnes migrantes dans leurs démarches et leur intégration."
+        },
+        {
+          "title": "Soutenir nos actions",
+          "description": "Votre adhésion nous permet de continuer à accompagner les personnes en situation de précarité."
+        },
+        {
+          "title": "Participer à la vie associative",
+          "description": "En tant qu'adhérent, vous pouvez participer aux décisions importantes de l'association."
+        },
+        {
+          "title": "Rejoindre une communauté solidaire",
+          "description": "Rencontrez d'autres personnes qui partagent vos valeurs de solidarité et d'entraide."
+        }
+      ]
+    }
+  },
+  "partenaires": {
+    "page_title": "Nos partenaires et soutiens",
+    "intro_description": "Nos actions ne seraient pas possibles sans l'appui ou le soutien financier de différents partenaires institutionnels ou associatifs :",
+    "partners": [
+      {
+        "name": "La Mairie d'Abbeville",
+        "logo": "/images/logo-mairie-abbeville.png",
+        "type": "institutionnel"
+      },
+      {
+        "name": "La LDH d'Abbeville et du Crotoy",
+        "logo": "/images/logo-ldh-abbeville.jpeg",
+        "type": "associatif"
+      },
+      {
+        "name": "La Ludothèque Prélude",
+        "logo": "/images/logo-ludotheque-prelude.jpg",
+        "type": "culturel"
+      },
+      {
+        "name": "L'APAP",
+        "logo": "/images/logo-apap.jpg",
+        "type": "associatif"
+      },
+      {
+        "name": "La fondation afnic",
+        "logo": "/images/logo-afnic.jpg",
+        "type": "institutionnel"
+      },
+      {
+        "name": "Les apprentis d'Auteuil",
+        "logo": "/images/logo-apprentis-auteuil.jpg",
+        "type": "associatif"
+      },
+      {
+        "name": "Le Secours populaire",
+        "logo": "/images/logo-secours-populaire.png",
+        "type": "associatif"
+      },
+      {
+        "name": "Les Restos du cœur",
+        "logo": "/images/logo-restos-du-coeur.png",
+        "type": "associatif"
+      },
+      {
+        "name": "Le Secours catholique",
+        "logo": "/images/logo-secours-catholique.jpg",
+        "type": "associatif"
+      },
+      {
+        "name": "Seconde Chance",
+        "logo": "/images/chance.png",
+        "type": "associatif"
+      },
+      {
+        "name": "Les Beaux-Arts de la CABS",
+        "logo": "/images/arts.png",
+        "type": "culturel"
+      },
+      {
+        "name": "Triopaline",
+        "logo": "/images/triopaline.jpg",
+        "type": "associatif"
+      }
+    ],
+    "partners_from_markdown": {
+      "ldh": {
+        "name": "Ligue des Droits de l'Homme",
+        "type": "associatif",
+        "order": 1,
+        "active": true,
+        "url": "https://www.ldh-france.org/",
+        "description": "Association fondatrice et partenaire historique",
+        "content": "La Ligue des Droits de l'Homme est notre association mère. C'est de la section d'Abbeville de la LDH qu'est née Abbeville Solidaire, dans la continuité de nos valeurs communes de défense des droits humains."
+      },
+      "ville_abbeville": {
+        "name": "Ville d'Abbeville",
+        "type": "institutionnel",
+        "order": 2,
+        "active": true,
+        "url": "https://www.ville-abbeville.fr/",
+        "description": "Partenaire institutionnel local",
+        "content": "La Ville d'Abbeville nous soutient dans nos actions et met à disposition l'Espace 1901 pour nos permanences et activités. Cette collaboration permet un ancrage territorial fort de nos actions."
+      }
+    }
+  },
+  "ressources": {
+    "page_title": "Documentation et Sites",
+    "subtitle": "Guides pratiques, documents administratifs et informations utiles pour les bénévoles et les personnes accompagnées par Abbeville Solidaire.",
+    "tabs": [
+      {
+        "id": "general",
+        "name": "Informations généralistes"
+      },
+      {
+        "id": "themes",
+        "name": "Informations par thèmes"
+      },
+      {
+        "id": "document",
+        "name": "Documents écrits de référence"
+      },
+      {
+        "id": "video",
+        "name": "Documents vidéos"
+      }
+    ],
+    "theme_labels": {
+      "ada": "l'ADA",
+      "cada": "Les CADA",
+      "ceseda": "CESEDA Code de l'entrée et du séjour des étrangers et du droit d'asile",
+      "cra": "Les CRA",
+      "demande_asile": "Demande d'asile",
+      "sante": "Santé",
+      "titre_sejour": "Titres de séjour dans la Somme",
+      "regul_travail": "Régularisation par le travail",
+      "mineurs": "Mineurs étrangers isolés",
+      "angleterre": "Départs vers l'Angleterre",
+      "expulsions": "Observatoire des expulsions"
+    },
+    "help_section": {
+      "title": "Besoin d'aide ?",
+      "description": "Vous ne trouvez pas l'information que vous cherchez ? Nos bénévoles sont là pour vous aider à naviguer dans ces ressources et vous accompagner dans vos démarches.",
+      "cta_link": "/contact",
+      "cta_text": "Contactez-nous"
+    },
+    "note": "Les documentations sont chargées depuis Strapi et filtrées par catégorie et thème"
+  },
+  "values": {
+    "core_values": [
+      {
+        "title": "Notre conception de l'humanité",
+        "content": "Nous croyons en la dignité de chaque être humain, quelle que soit son origine, et en sa capacité à contribuer positivement à notre société. Chaque personne mérite respect et accompagnement dans son parcours.",
+        "order": 1
+      },
+      {
+        "title": "Nous sommes convaincus que",
+        "content": "La diversité est une richesse qui nous permet de grandir ensemble et de construire un monde plus solidaire et plus juste. L'échange et la rencontre entre les cultures enrichissent notre communauté.",
+        "order": 2
+      },
+      {
+        "title": "Notre force est notre diversité",
+        "content": "Bénévoles et exilés, nous apprenons les uns des autres dans un esprit de réciprocité et d'échange mutuel. Cette richesse humaine fait la force de notre association.",
+        "order": 3
+      }
+    ]
+  },
+  "projects_and_achievements": {
+    "realizations": [
+      {
+        "title": "Atelier cuisine interculturelle - Spécialités africaines",
+        "date": "2024-05-12",
+        "type": "Atelier",
+        "theme": "ateliers",
+        "location": "Cuisine municipale",
+        "participants": 12,
+        "duration": "3h00",
+        "image": "/images/cuisine-africaine.jpg",
+        "published": true,
+        "order": 1,
+        "description": "Atelier cuisine dédié à la découverte des spécialités culinaires d'Afrique de l'Ouest.",
+        "recipes": [
+          "Thieboudienne : plat national sénégalais (riz au poisson)",
+          "Attiéké : semoule de manioc ivoirienne",
+          "Sauce arachide : accompagnement traditionnel",
+          "Bissap : boisson à l'hibiscus"
+        ],
+        "sharing_moment": "Échanges autour des traditions culinaires, histoires personnelles liées aux recettes, dégustation collective dans la convivialité, remise des recettes écrites aux participants",
+        "results": {
+          "satisfaction_rate": "100%",
+          "key_outcomes": [
+            "des participants satisfaits",
+            "Demandes de nouveaux ateliers similaires",
+            "Création de liens entre les communautés",
+            "Découverte de nouvelles saveurs pour tous"
+          ]
+        },
+        "conclusion": "Un moment riche en découvertes et en partage interculturel."
+      },
+      {
+        "title": "Atelier numérique : Démarches CAF",
+        "date": "2024-04-10",
+        "type": "Formation",
+        "location": "Espace 1901",
+        "participants": 8,
+        "duration": "2h30",
+        "image": "/images/atelier-numerique-caf.jpg",
+        "published": true,
+        "order": 2,
+        "description": "Atelier pratique pour accompagner les personnes dans leurs démarches CAF en ligne.",
+        "objectives": [
+          "Créer et gérer son compte CAF en ligne",
+          "Déclarer ses revenus trimestriels",
+          "Comprendre ses droits et prestations",
+          "Télécharger et imprimer ses documents"
+        ],
+        "schedule": [
+          "30 min : Présentation du site CAF.fr",
+          "90 min : Création de comptes individuels",
+          "30 min : Questions/réponses et aide personnalisée"
+        ],
+        "participant_profiles": [
+          "Demandeurs d'asile",
+          "Réfugiés statutaires",
+          "Ressortissants européens",
+          "Personnes en situation de précarité"
+        ],
+        "follow_up": {
+          "accounts_created": "100%",
+          "immediate_action": "6 personnes ont immédiatement fait leurs démarches",
+          "individual_support": "2 personnes accompagnées individuellement après l'atelier"
+        },
+        "conclusion": "L'autonomie numérique, un enjeu majeur pour l'intégration."
+      },
+      {
+        "title": "Fête Maracajou 2024",
+        "date": "2024-06-15",
+        "type": "Événement festif",
+        "location": "Centre-ville d'Abbeville",
+        "participants": 150,
+        "partners": [
+          "Mairie d'Abbeville",
+          "Centre social",
+          "Associations locales"
+        ],
+        "image": "public/carousel/1.jpg",
+        "published": true,
+        "order": 1,
+        "description": "Participation remarquée à la fête interculturelle Maracajou avec un stand d'information et des animations.",
+        "our_participation": {
+          "information_stand": [
+            "Présentation de nos actions",
+            "Distribution de flyers multilingues",
+            "Rencontres avec le public",
+            "Recueil de témoignages"
+          ],
+          "animations": [
+            "Atelier mini-cours de français : Initiation ludique",
+            "Exposition photos : Parcours de exilés",
+            "Coin lecture : Livres en plusieurs langues",
+            "Espace enfants : Jeux interculturels"
+          ]
+        },
+        "results": {
+          "people_informed": 150,
+          "new_contacts": 12,
+          "new_volunteers": 3,
+          "feedback": "Excellent retour des participants"
+        },
+        "conclusion": "Un événement qui renforce notre ancrage territorial et notre visibilité."
+      },
+      {
+        "title": "Marche silencieuse pour les droits des exilés",
+        "date": "2024-03-18",
+        "type": "Action militante",
+        "theme": "actions",
+        "location": "Centre-ville d'Abbeville",
+        "participants": 80,
+        "duration": "2h00",
+        "image": "/images/marche-droits-exilés.jpg",
+        "published": true,
+        "order": 1,
+        "description": "Mobilisation citoyenne pour sensibiliser aux conditions d'accueil des demandeurs d'asile.",
+        "organization": {
+          "coordination": "5 associations locales",
+          "authorization": "Obtenue auprès de la préfecture",
+          "communication": "Via réseaux sociaux et affichage",
+          "materials": "Banderoles et pancartes préparées collectivement"
+        },
+        "march_schedule": [
+          "14h00 : Rassemblement Place de la République",
+          "14h30 : Prise de parole des organisateurs",
+          "15h00-16h00 : Marche silencieuse dans le centre-ville",
+          "16h00 : Temps d'échanges et témoignages"
+        ],
+        "messages_conveyed": [
+          "Dignité et droits fondamentaux des exilés",
+          "Amélioration des conditions d'hébergement",
+          "Accélération des procédures administratives",
+          "Sensibilisation aux parcours de migration"
+        ],
+        "outcomes": {
+          "media_coverage": "Couverture médiatique locale et régionale",
+          "petition": "200 signataires supplémentaires",
+          "dialogue": "Dialogue initié avec les élus locaux",
+          "public_awareness": "Sensibilisation accrue du grand public"
+        },
+        "conclusion": "Une action forte qui a porté notre voix pour plus de justice sociale."
+      },
+      {
+        "title": "Sortie découverte à la Baie de Somme",
+        "date": "2024-07-20",
+        "type": "Sortie culturelle",
+        "theme": "sorties",
+        "location": "Baie de Somme",
+        "participants": 25,
+        "duration": "Journée complète",
+        "image": "/images/baie-somme.jpg",
+        "published": true,
+        "order": 1,
+        "description": "Magnifique journée de découverte de la Baie de Somme avec les familles accompagnées.",
+        "program": {
+          "morning": {
+            "title": "Découverte nature",
+            "schedule": [
+              "09h00 : Départ en car depuis Abbeville",
+              "10h00 : Arrivée au Parc du Marquenterre",
+              "10h30-12h00 : Visite guidée et observation des oiseaux",
+              "12h00 : Pique-nique sur la plage"
+            ]
+          },
+          "afternoon": {
+            "title": "Activités ludiques",
+            "schedule": [
+              "14h00 : Balade à pied dans les mollières",
+              "15h30 : Jeux de plage pour les enfants",
+              "16h30 : Temps libre et photos souvenir",
+              "17h30 : Retour vers Abbeville"
+            ]
+          }
+        },
+        "highlights": [
+          "Observation de phoques veaux-marins",
+          "Découverte de la pêche à pied traditionnelle",
+          "Échanges interculturels pendant les repas",
+          "Émerveillement des enfants devant la nature"
+        ],
+        "impact": {
+          "participants": "25 personnes de 8 nationalités différentes",
+          "first_outings": "Première sortie en famille pour plusieurs participants",
+          "community": "Renforcement des liens communautaires",
+          "discovery": "Découverte du patrimoine naturel local"
+        },
+        "conclusion": "Une journée inoubliable qui a créé de beaux souvenirs pour tous."
+      }
+    ]
+  }
+}

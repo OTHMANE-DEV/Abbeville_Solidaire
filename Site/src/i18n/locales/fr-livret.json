@@ -1,0 +1,910 @@
+{
+  "lang": "fr",
+  "langName": "Français",
+  "langNativeName": "Français",
+  "dir": "ltr",
+  "source": "Livret Professionnel Abbeville Solidaire 2025",
+
+  "welcome": {
+    "pageTitle": "Bienvenue à Abbeville",
+    "mainTitle": "Bienvenue à Abbeville",
+    "introduction": "Des citoyen·es, des syndicalistes, des humanistes, des militant·es de la Ligue des droits de l'Homme ont créé \"Abbeville solidaire\" pour accueillir et accompagner celles et ceux qui débarquent dans notre ville sans repères ni réseaux, avec peu de moyens, voire aucun.",
+    "bookletIntro": "Ce livret, créé en 2025, est un outil pour se repérer. Il recense les services d'urgence et de soutien social, les lieux où acquérir une alimentation à moindre coût, les associations caritatives, les structures et services publics, ainsi que les associations de loisirs ou de sport.",
+    "disclaimer": "Il n'est pas exhaustif mais propose quelques points de repères, pour les nouveaux et nouvelles venu·es, d'où qu'elles/ils viennent."
+  },
+
+  "emergencyNumbers": {
+    "title": "Numéros d'urgence",
+    "shelter": {
+      "number": "115",
+      "name": "Mise à l'abri d'urgence",
+      "description": "Pour les personnes sans solution d'hébergement"
+    },
+    "samu": {
+      "number": "15",
+      "name": "SAMU",
+      "description": "Urgence médicale"
+    },
+    "fire": {
+      "number": "18",
+      "name": "Pompiers",
+      "description": "Situation dangereuse: accident, incendie..."
+    },
+    "police": {
+      "number": "17",
+      "name": "Police",
+      "description": "Agression, vol"
+    },
+    "childProtection": {
+      "number": "119",
+      "alternativeNumber": "03 22 97 22 97",
+      "name": "Enfance en danger",
+      "description": "Pour les enfants et adolescents victimes de violences (psychologiques, physiques et sexuelles) et les personnes préoccupées par une situation d'enfant en danger ou risquant de l'être, au sein de la famille ou en institution."
+    },
+    "violenceWomen": {
+      "number": "39 19",
+      "name": "Violence Femmes Info Écoute",
+      "description": "Écoute, informe et oriente les victimes et les témoins de violences."
+    },
+    "emergencySMS": {
+      "number": "114",
+      "name": "Urgence SMS",
+      "website": "www.urgence114.fr",
+      "description": "Pour les sourds, malentendants ou pour qui ne peut pas téléphoner (femme victime de violence par exemple) pour alerter les services de secours 24h/24 et 7j/7 par SMS, tchat, vidéoconférence."
+    }
+  },
+
+  "charities": {
+    "title": "Achats, dons et associations caritatives",
+    "redCross": {
+      "name": "La Croix Rouge",
+      "address": "19 Avenue Aristide Briand",
+      "phone": "03 22 20 27 27",
+      "services": [
+        {
+          "name": "Distribution de colis",
+          "schedule": "Vendredi : 14h - 16h"
+        },
+        {
+          "name": "Vêtements",
+          "schedule": "Samedi : 9h30 - 13h"
+        }
+      ],
+      "pricing": "Pour 16 euros par an (8 euros pour les enfants), une aide alimentaire sera attribuée tous les quinze jours."
+    },
+    "restosDuCoeur": {
+      "name": "Les Restos du Cœur",
+      "address": "24 Place Philéas Lebesgue",
+      "phone": "03 22 19 12 00",
+      "schedule": "Mardi et vendredi : 13h - 17h",
+      "services": "Distribution d'un colis alimentaire par semaine, vestiaire possible."
+    },
+    "secourssCatholique": {
+      "name": "Le Secours Catholique",
+      "address": "30 rue du Lillier",
+      "phone": "03 22 28 27 52",
+      "schedule": [
+        "Jeudi : 14h - 16h",
+        "Samedi : 10h - 12h",
+        "Du lundi au vendredi : 9h - 17h30"
+      ]
+    },
+    "secoursPopulaire": {
+      "name": "Le Secours Populaire",
+      "address": "92 Place Chantal Leblanc",
+      "phone": "03 22 20 41 79",
+      "services": "Distribution d'un colis par mois",
+      "pricing": "Participation de 3 euros par famille et par mois."
+    },
+    "abbevilleSolidaire": {
+      "name": "Abbeville Solidaire",
+      "address": "Espace 1901, 5 rue aux Pareurs",
+      "email": "abbevillesolidaire@hotmail.com",
+      "phone": "03 22 20 27 27",
+      "schedule": [
+        {
+          "name": "Permanence",
+          "day": "Mercredi",
+          "time": "15h30 - 17h30"
+        },
+        {
+          "name": "Cours de français",
+          "days": "Lundi, mardi, mercredi, jeudi",
+          "time": "10h - 12h"
+        }
+      ]
+    },
+    "arep": {
+      "name": "AREP",
+      "phone": "03 22 24 19 63"
+    },
+    "association2eChance": {
+      "name": "Association 2E Chance",
+      "address": "213 Boulevard Voltaire",
+      "email": "association2emechance@orange.fr",
+      "phone": "03 22 25 77 84",
+      "schedule": [
+        "Mercredi et jeudi : 14h - 17h30",
+        "Vendredi et samedi : 10h - 12h et 14h - 17h30"
+      ]
+    },
+    "dingFring": {
+      "name": "Ding-Fring",
+      "address": "66 Rue du Maréchal Foch",
+      "phone": "03 22 20 13 37",
+      "schedule": "Lundi à samedi : 10h - 18h45",
+      "services": "Magasin d'occasion: Vêtements et divers"
+    },
+    "recoveryAssociation": {
+      "name": "Association de récupération pour l'entraide et le partage",
+      "address": "181 côte de la Justice",
+      "schedule": "Mardi et vendredi : 14h - 17h"
+    }
+  },
+
+  "medicalHelp": {
+    "title": "Aides et soins médicaux gratuits",
+    "hospital": {
+      "name": "Hôpital d'Abbeville",
+      "address": "43 rue de l'Isle"
+    },
+    "somede": {
+      "name": "SOMEDE (Centre de santé)",
+      "address": "3 Rue Jules Lardière Amiens (Locaux du Secours Catholique)",
+      "services": "Consultation médicale gratuite et sans rendez-vous",
+      "schedule": "Mercredi matin"
+    },
+    "sexualHealthCenter": {
+      "name": "Centre de santé sexuelle",
+      "location": "Centre Hospitalier",
+      "availability": "Toute l'année avec ou sans rendez-vous",
+      "schedule": [
+        "Lundi : 8h - 16h",
+        "Mardi : 9h - 17h (sur rdv)",
+        "Mercredi : 8h - 17h",
+        "Jeudi : 8h - 17h",
+        "Vendredi : 8h - 13h"
+      ],
+      "services": "Informations, prescriptions, dépistages, suivis gynécologiques, tests de grossesse, pose de stérilet, frottis, implants, aide concernant les difficultés conjugales",
+      "details": "Confidentialité des entretiens et des examens. Sans rdv et gratuit pour les mineurs. Consultation pré-IVG sur rendez-vous : prévoir la matinée."
+    },
+    "dentalEmergency": {
+      "name": "Urgences dentaires",
+      "availability": "Uniquement le weekend"
+    },
+    "pmi": {
+      "name": "PMI (Protection Maternelle et Infantile)",
+      "phone": "03 22 25 52 00",
+      "locations": [
+        {
+          "name": "Centre médico-social Hôtel-Dieu",
+          "address": "1, rue de l'Hôtel-Dieu",
+          "phone": "03 60 03 41 60"
+        },
+        {
+          "name": "Centre médico-social Jean Moulin",
+          "address": "107 rue Jean Moulin",
+          "phone": "03 60 03 41 40"
+        }
+      ]
+    },
+    "cidff": {
+      "name": "CIDFF - Centre d'Information sur les Droits des Femmes et des Familles",
+      "address": "6 rue du Chevalier de la Barre",
+      "email": "contact@cidff-somme.fr",
+      "phone": "03 22 25 52 86",
+      "schedule": "Mercredi, jeudi et vendredi : 9h - 12h30 et 13h30 - 16h30",
+      "services": "Information gratuite, anonyme et confidentielle, accueil de jour des femmes victimes de violence, soutien psychologique, aide juridique"
+    },
+    "houseTeeenagers": {
+      "name": "Maison des Ados",
+      "address": "9 avenue du Général Leclerc",
+      "email": "mda-abbeville@somme.fr",
+      "schedule": "Accueil public du mardi au vendredi : 12h45 - 17h30",
+      "services": "Accompagnement autour de l'adolescent, pour jeunes de 11 à 21 ans, et leurs parents."
+    },
+    "mdsiCentre": {
+      "name": "MDSI Abbeville \"Centre\" (Maison Départementale des Solidarités et de l'Insertion)",
+      "address": "17 Rue Charlet",
+      "phone": "03 22 22 01 94",
+      "schedule": "Lundi à vendredi : 9h - 12h30 et 13h30 - 16h30",
+      "services": ["Insertion et retour à l'emploi", "Accompagnement parents/enfants", "Aides / handicap", "Aides / Personnes âgées", "Démarches informatiques"]
+    },
+    "mdsiProvinces": {
+      "name": "MDSI Abbeville \"Les Provinces\"",
+      "address": "107 Rue Jean Moulin",
+      "phone": "03 60 03 90 50",
+      "schedule": "Lundi à vendredi : 9h - 12h30 et 13h30 - 16h30"
+    }
+  },
+
+  "publicServices": {
+    "title": "Services publics",
+    "franceTravail": {
+      "name": "France Travail",
+      "address": "11 Rue Paul Vimereu",
+      "phone": "03 22 25 43 43",
+      "schedule": [
+        "Du lundi au vendredi : 8h30 - 12h30 (sans rendez-vous)",
+        "Du lundi au jeudi : 12h30 - 16h15 (sur rendez-vous)"
+      ]
+    },
+    "caf": {
+      "name": "CAF (Caisses d'Allocations Familiales)",
+      "address": "5 rue Jean de Ponthieu",
+      "phone": "03 22 24 05 68",
+      "schedule": "Lundi, mardi, jeudi et vendredi : 9h - 12h30 et 13h30 - 16h30"
+    },
+    "townHall": {
+      "name": "Mairie",
+      "address": "1 Place Max Lejeune",
+      "phone": "03 22 97 80 80",
+      "schedule": [
+        "Du lundi au jeudi : 8h30 - 12h00",
+        "Vendredi : 13h30 - 17h00"
+      ]
+    },
+    "subprefecture": {
+      "name": "Sous-Préfecture",
+      "address": "19 rue des Minimes",
+      "phone": "03 22 20 26 80",
+      "schedule": [
+        "Du lundi au mercredi : 8h30 - 11h45 et 13h30 - 16h30",
+        "Jeudi : 13h30 - 16h30",
+        "Vendredi : 8h30 - 11h45"
+      ]
+    },
+    "baySommeCommunity": {
+      "name": "Communauté d'Agglomération de la Baie de Somme",
+      "address": "Garopole, Place de la Gare",
+      "phone": "36 46",
+      "schedule": [
+        "Du lundi au vendredi : 8h30 - 18h00",
+        "Samedi : 8h30 - 12h"
+      ]
+    },
+    "postOffice": {
+      "name": "Poste",
+      "address": "29 Place Clemenceau (Dans la galerie commerciale d'Hyper U)",
+      "phone": "39 49",
+      "schedule": [
+        "Du lundi au vendredi : 9h - 12h et 14h - 16h30",
+        "Samedi : 9h - 12h"
+      ]
+    },
+    "cpam": {
+      "name": "CPAM (Caisse Primaire d'Assurance Maladie)",
+      "addresses": [
+        "25 rue Notre-Dame",
+        "5 rue Jean de Ponthieu"
+      ],
+      "schedule": "Tous les après-midis, sur rendez-vous : 13h30 - 17h"
+    },
+    "municipalPolice": {
+      "name": "Police Municipale",
+      "address": "Place de la Libération",
+      "schedule": [
+        "Du lundi au vendredi : 8h00 - 12h00 et 13h30 - 17h15",
+        "Le samedi, permanence téléphonique : 8h30 - 18h"
+      ]
+    },
+    "gendarmerie": {
+      "name": "Gendarmerie Nationale",
+      "address": "31, avenue du général Leclerc"
+    },
+    "lostAndFound": {
+      "name": "Objets trouvés",
+      "address": "Place de la Libération"
+    },
+    "policeStation": {
+      "name": "Commissariat de Police",
+      "address": "36, rue Boucher de Perthes"
+    },
+    "localMission": {
+      "name": "Mission Locale",
+      "description": "La Mission Locale permet aux jeunes de 16 à 25 ans de surmonter les difficultés d'insertion professionnelle et sociale.",
+      "address": "82 rue saint Gilles",
+      "phone": "03 22 20 14 14",
+      "schedule": "Du lundi au vendredi : 8h30 - 12h15 et 13h30 - 16h45",
+      "email": "mlpm@mlpm.org"
+    },
+    "ccas": {
+      "name": "CCAS d'Abbeville",
+      "address": "6 Rue du Champ de Mars",
+      "phone": "03 22 25 43 38",
+      "schedule": [
+        "Lundi et mercredi : 10h - 12h et 13h30 - 17h",
+        "Mardi, jeudi et vendredi : 9h - 12h et 13h30 - 17h"
+      ],
+      "services": "Le CCAS propose l'accès à des douches gratuites et kits d'hygiène. Il accorde le tarif solidaire à la cantine pour les enfants des familles en cours de demande d'asile. Les familles déboutées de leur demande d'asile ont la gratuité de cantine pour leurs enfants."
+    }
+  },
+
+  "schools": {
+    "title": "Établissements scolaires",
+    "nurseriesInfo": "Pour les inscriptions à l'école maternelle et élémentaire, à la cantine ou à l'accueil du matin et du soir, il faut s'adresser à la communauté d'agglomération de la Baie de Somme – Service des Affaires Scolaires, 10 Rue de l'Isle",
+    "nurserySchools": [
+      {"name": "Thuison", "phone": "03 22 24 34 41"},
+      {"name": "Chaussée d'Hoquet"},
+      {"name": "Beffroi"},
+      {"name": "Jean Zay Nattiers"},
+      {"name": "Champ de Mars"},
+      {"name": "Soleil Levant"},
+      {"name": "Picardie"},
+      {"name": "Les Platanes"},
+      {"name": "Jean Moulin"}
+    ],
+    "elementarySchools": [
+      {"name": "Dany Pruvot", "phone": "03 22 53 14 80"},
+      {"name": "Poulies"},
+      {"name": "Pilori"},
+      {"name": "Jean Zay", "note": "Accueille une classe UPE2A : élèves du CP au CM2 pour apprendre le français"},
+      {"name": "Champ de Mars", "phone": "03 22 25 41 00"},
+      {"name": "Alain Détré"},
+      {"name": "Picardie"},
+      {"name": "Les Platanes"},
+      {"name": "Cardamines"}
+    ],
+    "middleSchools": [
+      {
+        "name": "Collège de Ponthieu",
+        "address": "1 Avenue du Président René Coty",
+        "phone": "03 22 40 30 93"
+      },
+      {
+        "name": "Collège Millevoye",
+        "address": "21 rue du lieutenant Caron",
+        "phone": "03 22 25 64 90"
+      }
+    ],
+    "highSchools": [
+      {
+        "name": "Lycée Boucher de Perthes + GRETA (Formations adultes)",
+        "address": "38 Boulevard Vauban"
+      },
+      {
+        "name": "Lycée Professionnel Agricole de la Baie de Somme",
+        "address": "1 Rue Paul Delique"
+      }
+    ],
+    "nursing": {
+      "name": "IFSI - Institut de Formation en Soins Infirmiers",
+      "address": "25 rue Victor Hugo",
+      "phone": "03 75 62 00 50"
+    }
+  },
+
+  "transport": {
+    "title": "Transports",
+    "trans80": {
+      "name": "Trans80",
+      "description": "Avec Trans80, il est possible de se rendre à Amiens en bus pour 1€",
+      "website": "www.trans80.hautsdefrance.fr",
+      "schedule": [
+        {
+          "direction": "Aller",
+          "trips": [
+            {
+              "from": "Gare SNCF Abbeville",
+              "time": "7h25"
+            },
+            {
+              "from": "Cité scolaire Abbeville",
+              "time": "7h40"
+            },
+            {
+              "from": "Gare SNCF Amiens",
+              "time": "9h00"
+            }
+          ]
+        },
+        {
+          "direction": "Retour",
+          "trips": [
+            {
+              "from": "Gare SNCF Abbeville",
+              "time": "17h50"
+            },
+            {
+              "from": "Gare SNCF Amiens",
+              "time": "16h25"
+            }
+          ]
+        }
+      ]
+    },
+    "sncf": {
+      "name": "Gare SNCF",
+      "address": "Place de la Gare",
+      "schedule": [
+        "Lundi à vendredi : 6h - 19h45",
+        "Samedi : 6h - 18h20",
+        "Dimanche : 7h50 - 18h20"
+      ],
+      "note": "Guichet ouvert, hors jours fériés"
+    },
+    "busAbbeville": {
+      "name": "Bus d'Abbeville",
+      "shop": {
+        "name": "Boutique BAAG",
+        "address": "16, Chaussée Du Bois – 80100 Abbeville",
+        "phone": "03 22 24 84 84"
+      },
+      "subscriptions": "Les abonnements scolaires coûtent 10€, avec une pièce d'identité et une preuve d'adresse à Abbeville"
+    }
+  },
+
+  "leisure": {
+    "title": "Loisirs - Centres sociaux",
+    "communityHouses": [
+      {
+        "name": "Maison de Quartier Soleil Levant",
+        "address": "14 Place du Soleil Levant",
+        "phone": "03 22 19 10 67",
+        "contact": "karen.schneider@ca-baiedesomme.fr"
+      },
+      {
+        "name": "Maison de Quartier Bouleaux-Platanes",
+        "address": "24 rue de Picardie",
+        "phone": "03 75 62 00 60",
+        "contact": "mathilde.dovergne@ca-baiedesomme.fr"
+      },
+      {
+        "name": "Maison de Quartier Rouvroy",
+        "address": "306 Chaussée de Rouvroy",
+        "schedule": [
+          "Lundi, mardi, jeudi, vendredi : 14h - 18h",
+          "Mercredi : 9h - 12h et 14h - 18h"
+        ]
+      },
+      {
+        "name": "Maison de Quartier Espérance",
+        "address": "1 rue Honoré d'Estienne d'Orves"
+      },
+      {
+        "name": "Maison de Quartier des Argilières",
+        "address": "1 rue des Argilières",
+        "access": "Accès libre de 6 à 99 ans (les moins de 6 ans doivent être accompagnés d'un parent)",
+        "activities": "Activités non payantes (sauf cas exceptionnels)"
+      }
+    ],
+    "recreationCenters": {
+      "name": "Accueils de loisirs",
+      "registration": {
+        "address": "10 rue de l'Isle 1er étage",
+        "schedule": "Du lundi au vendredi 8h30 - 12h et 13h30 - 18h"
+      },
+      "locations": [
+        {
+          "name": "Menchecourt",
+          "address": "Stade Jean Barsol – 88 Rue du Haut",
+          "ageGroup": "3/10 ans",
+          "phone": "06 82 87 48 77"
+        },
+        {
+          "name": "Provinces",
+          "address": "rue de Picardie",
+          "ageGroup": "3/10 ans",
+          "phone": "06 86 73 42 54"
+        },
+        {
+          "name": "Espace jeunes Saint Gilles",
+          "address": "82 Rue Saint Gilles",
+          "ageGroup": "11/17 ans",
+          "phone": "06 75 01 12 70"
+        }
+      ],
+      "note": "ex Centres aérés"
+    },
+    "toyLibrary": {
+      "name": "Ludothèque Prélude",
+      "address": "19 rue de Picardie",
+      "phone": "03 22 31 05 10",
+      "schedule": [
+        "Mardi, jeudi, vendredi : 9h - 12h et 14h - 19h",
+        "Mercredi et Samedi : 9h - 12h et 14h - 18h"
+      ],
+      "services": [
+        "Prêt de jeux à très petits prix",
+        "Temps de loisirs parents/enfants (moins de 3 ans) : mardi et vendredi matin",
+        "Soirée en famille le dernier vendredi de chaque mois",
+        "Accueil de loisirs créatifs à la demi-journée, mercredi et samedi après-midi ou pendant les petites vacances du mardi au samedi",
+        "Pour enfants scolarisés à l'école Picardie ou au collège Ponthieu : Accompagnement à la scolarité deux fois par semaine",
+        "Groupe jeune (11-18 ans), un mercredi et un samedi par mois"
+      ]
+    },
+    "apap": {
+      "name": "APAP (Association)",
+      "address": "147 route de Doullens",
+      "phone": "03 22 24 25 18",
+      "schedule": [
+        "Lundi à jeudi : 9h - 17h",
+        "Mardi au vendredi : 10h - 12h et 14h - 18h"
+      ],
+      "services": {
+        "resourceSpace": {
+          "title": "Espace ressource",
+          "details": "Accueil et accompagnement individuels. Aides aux démarches administratives, recherche d'emploi, santé, logement, précarité alimentaire, scolarité"
+        },
+        "collectiveActions": {
+          "title": "Actions collectives",
+          "details": "Parentalité, cuisine, jardinage, sorties famille pédagogiques et culturelles, groupes de parole pour les parents"
+        }
+      }
+    },
+    "houseForAll": {
+      "name": "Maison pour Tous - Centre Social",
+      "address": "1 Place Saint-Jacques",
+      "phone": "03 22 20 41 56",
+      "socioCulturalPole": "route de Doullens, à partir du 1er trimestre 2025",
+      "schedule": [
+        "Mardi, jeudi, vendredi, samedi : 14h -18h",
+        "Mercredi : 10h - 12h et 13h - 18h"
+      ]
+    },
+    "mediaLibraries": [
+      {
+        "name": "Médiathèque Robert Mallet",
+        "address": "6 rue des Capucins",
+        "phone": "03 22 24 04 69"
+      },
+      {
+        "name": "Médiathèque Jacques Darras",
+        "address": "Dans la galerie commerciale d'Hyper U",
+        "schedule": [
+          "Mercredi, vendredi : 14h - 18h",
+          "Samedi : 10h - 12h"
+        ]
+      }
+    ],
+    "bookBox": {
+      "name": "Boîte à Livres",
+      "address": "1 Place Max Lejeune (devant la mairie)"
+    },
+    "cinema": {
+      "name": "Cinéma Le Rex",
+      "address": "21 place Georges Clémenceau",
+      "phone": "03 22 24 08 49",
+      "website": "https://cinerex-abbeville.fr/",
+      "pricing": "Places entre 3€ et 5€"
+    },
+    "culture": [
+      {
+        "name": "Salle des Fêtes",
+        "address": "15 rue Josse Van Robais Boulevard Vauban"
+      },
+      {
+        "name": "Théâtre Municipal",
+        "address": "Boulevard Vauban"
+      },
+      {
+        "name": "Musée Boucher de Perthes",
+        "address": "24 Rue Gontier Patin",
+        "phone": "03 22 20 26 80",
+        "schedule": "Lundi au samedi : 9h -12h et 14h - 18h"
+      },
+      {
+        "name": "Espace Culturel Saint-André",
+        "address": "58 rue du Moulin Quignon",
+        "note": "Concerts, pièces de théâtre..."
+      }
+    ],
+    "associations": [
+      {
+        "name": "Les Mains Goch'",
+        "address": "305 chaussée de Rouvroy",
+        "phone": "03 22 24 04 69",
+        "email": "mains.goch@gmail.com",
+        "website": "www.lesmainsgoch.com",
+        "facebook": "Mains Goch' Abbeville",
+        "description": "Découverte et perfectionnement aux arts du cirque et de la rue"
+      },
+      {
+        "name": "Échiquier de Picardie Maritime",
+        "address": "École de Thuison",
+        "website": "https://abbeville-echecs-epm.sportsregions.fr",
+        "description": "De l'initiation à la compétition du jeu d'échecs pour tous les âges"
+      },
+      {
+        "name": "Ches Vadrouilleux d'Adville",
+        "phone": "06 70 81 78 21",
+        "email": "randoabbevillecva@laposte.net",
+        "facebook": "ché vadrouilleux d'Adville",
+        "description": "Randonnée pédestre"
+      },
+      {
+        "name": "Le Damier Abbevillois",
+        "phone": "06 95 37 62 20",
+        "description": "Jeux de société, bridge, échecs"
+      }
+    ]
+  },
+
+  "outdoorLeisure": {
+    "title": "Loisirs - Espaces extérieurs",
+    "pool": {
+      "name": "Piscine L'Aqu'Abb",
+      "address": "1 allée du 8 mai 1945",
+      "pricing": [
+        {
+          "category": "Moins de 3 ans",
+          "price": "Gratuit"
+        },
+        {
+          "category": "Moins de 16 ans",
+          "price": "2,70 €"
+        },
+        {
+          "category": "Plus de 16 ans",
+          "price": "4,10 €"
+        }
+      ],
+      "scheduleHolidays": {
+        "label": "Petites vacances",
+        "times": [
+          "Lundi : 13h30 - 19h",
+          "Mardi : 08h - 9h30 et 12h15 - 19h",
+          "Mercredi : 13h30 - 19h",
+          "Jeudi : 08h - 9h30 et 12h15 - 19h",
+          "Vendredi : 13h30 - 20h15",
+          "Samedi : 08h - 12h et 14h - 18h",
+          "Dimanche : 08h30 - 12h45"
+        ]
+      },
+      "scheduleSchool": {
+        "label": "Périodes scolaires",
+        "times": [
+          "Lundi : 16h30 - 19h",
+          "Mardi : 07h30 - 9h15, 12h15 - 14h et 16h30 - 19h",
+          "Mercredi : 14h - 19h",
+          "Jeudi : 07h30 - 9h15, 12h15 - 14h et 16h30 - 19h",
+          "Vendredi : 07h30 - 9h15 et 16h30 - 20h15",
+          "Samedi : 08h à 12h et 14h - 18h",
+          "Dimanche : 08h30 - 12h45"
+        ]
+      }
+    },
+    "parks": [
+      {
+        "name": "Parc d'Émonville",
+        "address": "26 place Georges Clémenceau"
+      },
+      {
+        "name": "Parc de la Bouvaque",
+        "address": "Boulevard de la République entre les n° 68 et 74",
+        "schedule": [
+          "7h30 - 20h du 01/03 au 31/10",
+          "8h - 18h du 01/11 à fin février"
+        ]
+      }
+    ],
+    "sharedGarden": {
+      "name": "Jardin partagé des Platanes",
+      "schedule": "Lundi et jeudi à partir de 14h30",
+      "phone": "03 22 24 05 69",
+      "description": "Initiation au jardinage et apprentissage sur les plantes avec Christine"
+    }
+  },
+
+  "sports": {
+    "title": "Sports",
+    "generalInfo": {
+      "mairie": "Mairie, Service des Sports",
+      "phone": "03 22 20 24 24",
+      "website": "https://www.abbeville.fr/abbeville-au-quotidien/associations/sports.html"
+    },
+    "bowlingBillard": {
+      "name": "Chorus Game",
+      "address": "ZAC des 2 vallées, Rue Macqueron",
+      "website": "https://abbeville.chorus-game.fr",
+      "activities": "Bowling, Billard"
+    },
+    "badminton": {
+      "name": "Abbeville Badminton (Les Plumards Abbevillois)",
+      "location": "Centre sportif Robert Viarre",
+      "email": "clubbadabbeville@gmail.com",
+      "phone": "06 27 33 20 34"
+    },
+    "tableTennis": {
+      "name": "AC Abbeville Tennis de Table",
+      "address": "133 avenue du Rivage",
+      "phone": "07 67 96 52 46"
+    },
+    "fencing": {
+      "name": "Association Abbevilloise d'Escrime",
+      "address": "Salle du rivage, 131 avenue du Rivage",
+      "email": "aaescrime@gmail.com",
+      "facebook": "Escrime Abbeville",
+      "phone": "03 22 31 77 36",
+      "note": "Centre de préformation fédéral"
+    },
+    "football": {
+      "name": "AS Menchecourt Thuison la Bouvaque",
+      "address": "88 rue du Haut",
+      "phone": "03 22 25 84 55",
+      "description": "Club de football de 5 ans à sénior"
+    },
+    "aspiral": {
+      "name": "Aspiral",
+      "address": "42 rue Ringois",
+      "phone": "06 31 08 12 80",
+      "email": "clubaspiral80@gmail.com",
+      "description": "Club réservé aux plus de 50 ans : randonnée, marche nordique, gym, danse"
+    },
+    "handball": {
+      "name": "EAL Abbeville Hand Ball",
+      "location": "Centre omnisport, 19 rue Josse Van Robais",
+      "phone": "06 09 83 67 14"
+    },
+    "running": {
+      "name": "Courir à Abbeville",
+      "email": "couriraabbeville@orange.fr",
+      "phone": "03 22 23 32 69"
+    },
+    "cycling": {
+      "name": "Cyclo Sport Abbevillois",
+      "location": "Centre sportif Robert Viarre",
+      "email": "csa.velo@orange.fr",
+      "facebook": "Cyclo Abbevillois"
+    },
+    "archery": {
+      "name": "Compagnie d'Arc d'Abbeville",
+      "address": "182 chemin des postes",
+      "website": "https://sites.google.com/site/compagniearcabbeville/accueil",
+      "phone": "03 22 31 42 74",
+      "description": "Tir à l'arc à partir de 7 ans. Salle, extérieur, parcours..."
+    },
+    "boxing": {
+      "name": "Club de Boxe Abbevilloise",
+      "address": "76 Boulevard Vauban",
+      "phone": "06 32 40 48 23"
+    },
+    "heartHealth": {
+      "name": "Cœur et Santé",
+      "phone": "03 22 24 24 46",
+      "email": "coeursanteabbeville@gmail.com",
+      "description": "Gym, marche"
+    },
+    "handisport": {
+      "name": "Handisport Abbeville",
+      "address": "85 chemin des canotiers",
+      "phone": "06 86 56 16 80",
+      "email": "handisportabbeville@gmail.com",
+      "description": "Sport et handisport"
+    },
+    "shooting": {
+      "name": "Entente de Tir Abbevilloise",
+      "address": "310 chaussée de Rouvroy",
+      "website": "abbevilletir.sportsregions.fr",
+      "phone": "06 18 09 77 83",
+      "description": "Tir sportif, sarbacane, carabine pistolet, carabine laser, arbalète. Sarbacane à partir de 3 ans"
+    },
+    "etoileCycliste": {
+      "name": "Étoile Cycliste Abbevilloise",
+      "address": "82 rue St Gilles",
+      "email": "eca.80100abbeville@gmail.com",
+      "phone": "06 20 19 85 04",
+      "description": "Découverte et pratique du cyclisme sur route pour les adultes et les jeunes, débutants et confirmés"
+    },
+    "judo": {
+      "name": "École de Judo Abbevilloise",
+      "address": "37 rue Ledien",
+      "phone": "06 40 93 12 98"
+    },
+    "karate": {
+      "name": "Ippon Karaté Abbeville",
+      "address": "Avenue du président René Coty",
+      "website": "ipponkarateabbeville.sportsregions.fr",
+      "phone": "06 66 02 38 37",
+      "description": "Club de karaté pour enfants et adultes. Pratique du karaté, self défense, body karaté"
+    },
+    "gymnastics": {
+      "name": "G.E.A. Gymnastique Entretien Adulte",
+      "address": "5, rue aux pareurs, bureau n° 8",
+      "email": "gea@gym-abbeville.com",
+      "phone": "06 61 97 50 13"
+    },
+    "basketball": {
+      "name": "EAL Basketball Abbeville",
+      "website": "eal-abbeville-basketball.fr",
+      "phone": "06 35 45 00 52",
+      "description": "Compétition au niveau départemental et régional. Gymnases : Robert Viarre, collège Ponthieu, Champ de Mars"
+    },
+    "swimming": {
+      "name": "SC Abbeville Natation Triathlon",
+      "address": "Allée du 8 mai 1945",
+      "phone": "03 22 24 97 96",
+      "email": "scanat@wanadoo.fr",
+      "website": "https://www.abbevilletriathlon.fr",
+      "activities": "Natation artistique, water polo, triathlon, run bike, raid"
+    },
+    "fitnessCrossfit": {
+      "name": "Punch'Fit Academy - CrossFit Abbeville",
+      "address": "46 rue Ventôse",
+      "activities": "Boxe, Musculation, Cardio, Fitness"
+    },
+    "runningClub": {
+      "name": "Running Club Abbevillois",
+      "address": "49 rue du haut",
+      "phone": "03 22 24 42 26",
+      "email": "hubertsanty78@gmail.com",
+      "schedule": [
+        "Course à pied : mardi, jeudi et dimanche",
+        "Marche nordique : samedi matin"
+      ]
+    },
+    "petanque": {
+      "name": "La Pétanque Abbevilloise",
+      "address": "ZAC 50 rue de Thermidor",
+      "phone": "06 01 43 00 42"
+    },
+    "judoClub": {
+      "name": "Judo Club Abbevillois Centre Omnisports",
+      "address": "19 rue Josse Van Robais",
+      "phone": "03 22 24 97 96",
+      "email": "judoclubabbevillois80100@gmail.com"
+    },
+    "bowls": {
+      "name": "La Boule Abbevilloise",
+      "address": "Cité des cheminots – rue Pierre Semard",
+      "phone": "06 83 31 80 66",
+      "email": "bthorel@wanadoo.fr",
+      "description": "Sport de boules lyonnaises"
+    },
+    "waterSports": {
+      "name": "Sport Nautique Abbevillois",
+      "address": "85 chemin des canotiers",
+      "phone": "06 62 45 24 85",
+      "email": "rcabbeville@gmail.com",
+      "website": "https://sites.google.com/view/abbeville-aviron"
+    },
+    "billards": {
+      "name": "Sporting Club Billard Abbevillois",
+      "address": "135 avenue du rivage",
+      "phone": "03 22 31 73 99",
+      "description": "Billard français (carambole) ; loisir et compétition"
+    },
+    "tennis": {
+      "name": "TCCABS Tennis",
+      "address": "46 chemin des postes",
+      "phone": "03 22 24 28 28",
+      "email": "tcabs@fft.fr",
+      "description": "Tennis, loisir et compéttion pour jeunes et adultes. Cours collectifs et individuels"
+    },
+    "cycling2": {
+      "name": "Vélo Club Ponthieu Vimeu",
+      "address": "14 rue Jean Jaurès",
+      "phone": "06 16 35 07 68",
+      "description": "Cyclisme sur route"
+    },
+    "sportingClub": {
+      "name": "Sporting Club Abbevillois – Football Côte Picarde",
+      "address": "Rue Paul Delique",
+      "phone": "03 22 31 74 00",
+      "email": "secrétariat.sca@orange.fr",
+      "description": "Football pour les jeunes (à partir de 5 ans) et adultes ; loisir et compétition"
+    },
+    "horseRiding": {
+      "name": "Société Hippique d'Abbeville",
+      "address": "82 rue St Gilles",
+      "phone": "03 22 24 48 59",
+      "email": "sh.abbeville@wanadoo.fr",
+      "description": "Enseignement de l'équitation du baby au galop 7. Loisir et compétition"
+    },
+    "volleyball": {
+      "name": "Volley Ball Club Abbevillois",
+      "address": "Gymnase du Ponthieu, Avenue du Président René Coty",
+      "phone": "06 77 67 28 22",
+      "email": "vbcabbeville@gmail.com",
+      "schedule": [
+        "Uniquement le samedi",
+        "De 10h30 à 11h45 (débutants)",
+        "De 11h30 à 13h (confirmés)"
+      ]
+    }
+  },
+
+  "footer": {
+    "creditsText": "Ce livret a été rédigé par l'association Abbeville Solidaire, avec le soutien financier de la FDVA."
+  }
+}

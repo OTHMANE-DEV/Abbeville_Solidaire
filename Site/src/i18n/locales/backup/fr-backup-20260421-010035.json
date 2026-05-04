@@ -1,0 +1,966 @@
+{
+  "lang": "fr",
+  "langName": "Français",
+  "langNativeName": "Français",
+  "dir": "ltr",
+  "dateFormat": "DD/MM/YYYY",
+  "timeFormat": "HH:mm",
+
+  "global": {
+    "appName": "Abbeville Solidaire",
+    "appDescription": "Association d'aide aux migrants et personnes en difficulté",
+    "appLogo": "/logo.png",
+    "appUrl": "https://abbeville-solidaire.fr",
+    "copyright": "© 2024 Abbeville Solidaire. Tous droits réservés.",
+    "version": "1.0.0",
+    "lastUpdate": "Dernière mise à jour",
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue",
+    "success": "Succès",
+    "warning": "Attention",
+    "info": "Information",
+    "close": "Fermer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "save": "Enregistrer",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "submit": "Soumettre",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "sort": "Trier",
+    "print": "Imprimer",
+    "download": "Télécharger",
+    "share": "Partager",
+    "language": "Langue",
+    "selectLanguage": "Choisir la langue",
+    "yes": "Oui",
+    "no": "Non",
+    "confirm": "Confirmer",
+    "clearAll": "Effacer tout",
+    "resetFilters": "Réinitialiser les filtres",
+    "noResults": "Aucun résultat",
+    "noData": "Aucune donnée disponible",
+    "readMore": "Lire la suite",
+    "readLess": "Lire moins",
+    "seeMore": "Voir plus",
+    "seeLess": "Voir moins",
+    "showAll": "Tout afficher",
+    "hideAll": "Tout masquer",
+    "learnMore": "En savoir plus",
+    "moreInfo": "Plus d'informations",
+    "seeAll": "Voir tous",
+    "viewAll": "Voir tout",
+    "goToTop": "Aller au début",
+    "viewDetails": "Voir les détails",
+    "expandAll": "Développer tout",
+    "collapseAll": "Réduire tout"
+  },
+
+  "nav": {
+    "home": "Accueil",
+    "about": "Qui sommes-nous ?",
+    "activities": "Nos activités",
+    "welcome": "Bienvenue à Abbeville",
+    "resources": "Documentation",
+    "partners": "Nos partenaires",
+    "contact": "Nous contacter",
+    "membership": "Adhérer",
+    "values": "Nos valeurs",
+    "team": "Notre équipe",
+    "news": "Actualités",
+    "blog": "Blog",
+    "events": "Événements",
+    "volunteers": "Bénévoles",
+    "donate": "Faire un don",
+    "sitemap": "Plan du site",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "mainNavigation": "Navigation principale",
+    "secondaryNavigation": "Navigation secondaire",
+    "footerNavigation": "Navigation pied de page"
+  },
+
+  "header": {
+    "skipToContent": "Aller au contenu principal",
+    "searchPlaceholder": "Rechercher sur le site...",
+    "searchButton": "Rechercher",
+    "mobileMenuButton": "Menu",
+    "languageSelector": "Sélecteur de langue",
+    "accessibilityInfo": "Informations d'accessibilité"
+  },
+
+  "footer": {
+    "contactInfo": "Nos coordonnées",
+    "address": "1 rue de la République, 80100 Abbeville",
+    "phone": "Téléphone: +33 (0)3 22 31 50 04",
+    "email": "E-mail: abbevillesolidaire@hotmail.com",
+    "hours": "Horaires d'ouverture",
+    "followUs": "Nous suivre",
+    "socialMedia": "Réseaux sociaux",
+    "facebook": "Facebook",
+    "twitter": "Twitter",
+    "instagram": "Instagram",
+    "linkedin": "LinkedIn",
+    "youtube": "YouTube",
+    "newsletter": "Infolettre",
+    "subscribeNewsletter": "S'abonner à notre infolettre",
+    "unsubscribe": "Se désabonner",
+    "privacyPolicy": "Politique de confidentialité",
+    "termsOfUse": "Conditions d'utilisation",
+    "accessibility": "Accessibilité",
+    "sitemap": "Plan du site",
+    "links": "Liens utiles",
+    "partnership": "Partenariats",
+    "legal": "Mentions légales",
+    "credits": "Crédits",
+    "design": "Conception",
+    "development": "Développement",
+    "hosting": "Hébergement",
+    "backToTop": "Retour au début"
+  },
+
+  "home": {
+    "heroTitle": "Abbeville Solidaire",
+    "heroSubtitle": "Association d'aide aux migrants et personnes en difficulté",
+    "heroDescription": "Nous œuvrons pour l'intégration, l'accueil et l'accompagnement des migrants et des personnes en difficulté à Abbeville",
+    "heroQuote": "Nous pensons que la migration est un droit fondamental de l'humanité",
+    "heroButton": "En savoir plus",
+    "heroButtonSecondary": "Nous soutenir",
+    "heroBackgroundAlt": "Image de bannière Abbeville Solidaire",
+
+    "welcomeSection": {
+      "title": "Bienvenue chez Abbeville Solidaire",
+      "subtitle": "Ensemble pour une Abbeville solidaire et accueillante",
+      "description": "Découvrez notre association, nos valeurs et nos actions en faveur de l'intégration et de la solidarité.",
+      "text1": "L'association Abbeville Solidaire a été créée pour accompagner et soutenir les migrants, les demandeurs d'asile et toutes les personnes en situation précaire.",
+      "text2": "Nous proposons des cours de français, des ateliers, des permanences d'accueil et bien d'autres services pour faciliter l'intégration.",
+      "text3": "Notre force réside dans nos bénévoles mobilisés et dans la diversité de nos partenaires institutionnels et associatifs."
+    },
+
+    "valuesSection": {
+      "title": "Nos valeurs",
+      "subtitle": "Les principes qui nous guident",
+      "value1Title": "Humanité",
+      "value1Description": "Nous croyons en la dignité de chaque être humain, quelle que soit son origine",
+      "value2Title": "Solidarité",
+      "value2Description": "Nous agissons ensemble pour soutenir ceux qui en ont besoin",
+      "value3Title": "Inclusion",
+      "value3Description": "Nous créons un cadre accueillant et sans discrimination",
+      "value4Title": "Respect",
+      "value4Description": "Nous respectons les différences et les droits de chacun",
+      "value5Title": "Autonomie",
+      "value5Description": "Nous accompagnons vers l'autonomie et l'indépendance",
+      "value6Title": "Bienveillance",
+      "value6Description": "Nous accueillons avec chaleur et compréhension"
+    },
+
+    "newsSection": {
+      "title": "Actualités",
+      "subtitle": "Suivez nos dernières news et événements",
+      "newsTitle1": "Journée Portes Ouvertes",
+      "newsDate1": "29 mars 2025",
+      "newsExcerpt1": "Venez découvrir nos activités et rencontrer notre équipe lors de notre journée portes ouvertes !",
+      "newsTitle2": "Formation Bénévoles Février",
+      "newsDate2": "24 février 2025",
+      "newsExcerpt2": "Rejoignez notre formation destinée aux bénévoles pour mieux accompagner nos bénéficiaires.",
+      "newsTitle3": "Reprise à la Rentrée 2025",
+      "newsDate3": "septembre 2025",
+      "newsExcerpt3": "Découvrez le programme complet de nos activités pour la rentrée 2025.",
+      "viewAllNews": "Voir toutes les actualités",
+      "postedOn": "Publié le",
+      "by": "Par",
+      "category": "Catégorie",
+      "categories": "Catégories",
+      "noNews": "Aucune actualité pour le moment"
+    },
+
+    "activitiesSection": {
+      "title": "Nos activités",
+      "subtitle": "Découvrez ce que nous proposons",
+      "activity1": "Cours de français",
+      "activity1Description": "Des cours adaptés à tous les niveaux pour apprendre le français",
+      "activity2": "Ateliers interculturels",
+      "activity2Description": "Ateliers cuisine, numériques, artistiques et autres",
+      "activity3": "Permanences d'accueil",
+      "activity3Description": "Un accompagnement personnalisé dans vos démarches",
+      "activity4": "Événements et sorties",
+      "activity4Description": "Partager ensemble, créer du lien social",
+      "viewActivities": "Voir toutes les activités"
+    },
+
+    "ctaSection": {
+      "title": "Voulez-vous nous aider?",
+      "description": "Plusieurs façons de soutenir Abbeville Solidaire",
+      "cta1Title": "Faire un don",
+      "cta1Description": "Vos dons nous permettent de continuer nos actions",
+      "cta1Button": "Faire un don",
+      "cta2Title": "Devenir bénévole",
+      "cta2Description": "Rejoignez nos équipes et engagez-vous pour la solidarité",
+      "cta2Button": "En savoir plus",
+      "cta3Title": "Adhérer à l'association",
+      "cta3Description": "Devenez membre et participez aux décisions",
+      "cta3Button": "Adhérer"
+    }
+  },
+
+  "about": {
+    "title": "Qui sommes-nous ?",
+    "pageTitle": "À propos d'Abbeville Solidaire",
+    "pageDescription": "En savoir plus sur notre association, ses missions, ses valeurs et ses bénévoles",
+
+    "missionSection": {
+      "title": "Notre mission",
+      "description": "L'association Abbeville Solidaire a pour objectif d'accompagner et de soutenir l'intégration des migrants, des demandeurs d'asile et de toutes les personnes en situation de difficulté à travers l'accueil, l'information, la formation et l'accompagnement."
+    },
+
+    "historySection": {
+      "title": "Notre histoire",
+      "text": "Fondée en 2019, Abbeville Solidaire est née de la volonté de citoyens engagés de créer un espace d'accueil, de solidarité et d'intégration pour les personnes migrantes et en difficulté. Au fil des années, l'association s'est développée en mettant en place diverses activités et en tissant des partenariats solides avec d'autres structures locales."
+    },
+
+    "valuesTitle": "Nos valeurs fondamentales",
+    "value1": "Humanité - Nous croyons en la dignité de chaque être humain",
+    "value2": "Solidarité - Nous agissons ensemble pour soutenir ceux qui en ont besoin",
+    "value3": "Inclusion - Nous créons un cadre accueillant et sans discrimination",
+    "value4": "Respect - Nous respectons les différences et les droits de chacun",
+    "value5": "Autonomie - Nous accompagnons vers l'indépendance",
+
+    "teamSection": {
+      "title": "Notre équipe",
+      "subtitle": "Les bénévoles qui animent Abbeville Solidaire",
+      "noTeam": "Aucun membre d'équipe trouvé"
+    },
+
+    "statisticsSection": {
+      "title": "En chiffres",
+      "stat1Label": "Bénévoles",
+      "stat1Value": "25+",
+      "stat2Label": "Personnes aidées",
+      "stat2Value": "500+",
+      "stat3Label": "Années d'engagement",
+      "stat3Value": "5+",
+      "stat4Label": "Partenaires",
+      "stat4Value": "15+"
+    },
+
+    "volunteersTitle": "Nos bénévoles",
+    "volunteersSubtitle": "Des personnes engagées pour la solidarité",
+
+    "activitiesTitle": "Nos activités",
+    "activitiesSubtitle": "Découvrez ce que nous proposons"
+  },
+
+  "activities": {
+    "pageTitle": "Nos activités",
+    "pageDescription": "Découvrez toutes nos activités, cours, ateliers et événements",
+
+    "title": "Nos activités",
+    "subtitle": "Un large éventail d'actions pour favoriser l'intégration et la solidarité",
+    "description": "Abbeville Solidaire propose diverse activités régulières, événements ponctuels et réalisations dont tous les membres peuvent bénéficier.",
+
+    "tabs": {
+      "all": "Tous",
+      "regular": "Activités régulières",
+      "upcoming": "À venir",
+      "past": "Réalisations",
+      "workshops": "Ateliers"
+    },
+
+    "permanences": {
+      "title": "Permanences d'accueil",
+      "icon": "door-icon",
+      "shortDescription": "Accueil, information et accompagnement",
+      "fullDescription": "Nos bénévoles vous accueillent pour vous accompagner dans vos démarches administratives et vous orienter vers les services compétents.",
+      "schedule": "Horaires réguliers",
+      "monday": "Lundi",
+      "tuesday": "Mardi",
+      "wednesday": "Mercredi",
+      "thursday": "Jeudi",
+      "friday": "Vendredi",
+      "saturday": "Samedi",
+      "sunday": "Dimanche",
+      "location": "1 rue de la République, 80100 Abbeville",
+      "contact": "Nous contacter pour plus de détails",
+      "alert": "Accompagnement personnalisé et bienveillant dans un cadre convivial",
+      "details": "Un espace d'accueil dédié à l'écoute et au partage"
+    },
+
+    "frenchCourses": {
+      "title": "Cours de français",
+      "icon": "book-icon",
+      "shortDescription": "Apprentissage du français pour tous les niveaux",
+      "fullDescription": "Des cours adaptés à votre niveau pour maîtriser le français dans un cadre bienveillant et progressif.",
+      "levels": "Niveaux proposés",
+      "beginnerLevel": "Débutant / A1",
+      "elementaryLevel": "Élémentaire / A2",
+      "intermediateLevel": "Intermédiaire / B1",
+      "advancedLevel": "Avancé / B2",
+      "schedule": "Horaires",
+      "location": "Lieu des cours",
+      "instructor": "Formateur",
+      "duration": "Durée",
+      "maxParticipants": "Nombre de places",
+      "registration": "Inscription",
+      "registerButton": "S'inscrire",
+      "alert": "Cours gratuits pour tous",
+      "details": "Progression pédagogique adaptée à chaque apprenant"
+    },
+
+    "workshops": {
+      "title": "Ateliers",
+      "cookingWorkshop": {
+        "title": "Ateliers cuisine interculturelle",
+        "icon": "utensils-icon",
+        "shortDescription": "Partage de recettes et culture culinaire du monde",
+        "fullDescription": "Venez découvrir et partager les saveurs du monde lors de nos ateliers cuisine interculturelle. Un moment convivial d'échange et de découverte.",
+        "schedule": "Premier samedi du mois",
+        "day": "Samedi",
+        "time": "16h00 - 19h00",
+        "location": "Cuisine municipale, Centre social",
+        "address": "Place du marché, Abbeville",
+        "alert": "Inscription obligatoire - Places limitées à 12 personnes",
+        "recipes": "Prochaines recettes",
+        "february": "Février - Spécialités du Maghreb",
+        "march": "Mars - Cuisine d'Afrique de l'Ouest",
+        "april": "Avril - Plats traditionnels d'Europe de l'Est",
+        "agenda": "15h30 - Accueil",
+        "agenda1": "16h00 - Présentation des recettes",
+        "agenda2": "16h30 - Préparation collective",
+        "agenda3": "18h30 - Dégustation et échanges",
+        "takeAway": "Chaque participant repart avec les recettes du jour !"
+      },
+      "digitalWorkshop": {
+        "title": "Ateliers numériques",
+        "icon": "laptop-icon",
+        "shortDescription": "Initiation à l'informatique et internet",
+        "fullDescription": "Découvrez les bases de l'informatique, internet et comment utiliser les outils numériques au quotidien.",
+        "topics": "Thèmes abordés",
+        "topic1": "Les bases de l'ordinateur",
+        "topic2": "Navigation internet et moteurs de recherche",
+        "topic3": "E-mail et communication",
+        "topic4": "Réseaux sociaux",
+        "topic5": "Sécurité et protection des données",
+        "schedule": "Horaires à définir",
+        "contact": "Nous contacter pour les dates"
+      },
+      "culturalWorkshop": {
+        "title": "Ateliers culturels et artistiques",
+        "icon": "palette-icon",
+        "shortDescription": "Expression créative et découverte artistique",
+        "fullDescription": "Exprimez-vous à travers différentes formes d'art et découvrez des cultures variées.",
+        "activities": "Activités proposées",
+        "activity1": "Peinture et dessin",
+        "activity2": "Danse et expression corporelle",
+        "activity3": "Théâtre et jeux de rôle",
+        "activity4": "Musique et chants",
+        "schedule": "À définir selon demandes"
+      }
+    },
+
+    "noUpcoming": "Aucun événement à venir pour le moment",
+    "noPast": "Aucune réalisation archivée pour le moment",
+    "noActivities": "Aucune activité disponible",
+    "moreInfo": "Plus d'informations",
+    "registerNow": "S'inscrire maintenant",
+    "viewDetails": "Voir les détails",
+    "eventDate": "Date",
+    "eventTime": "Heure",
+    "eventLocation": "Lieu",
+    "eventDescription": "Description",
+    "eventCapacity": "Capacité",
+    "eventStatus": "Statut",
+    "eventRegisterButton": "S'inscrire",
+    "eventFull": "Complet",
+    "eventCancelled": "Annulé",
+    "eventExpanded": "Consulter les places disponibles",
+    "free": "Gratuit"
+  },
+
+  "welcome": {
+    "pageTitle": "Bienvenue à Abbeville",
+    "pageDescription": "Guide pratique pour les nouveaux arrivants - ressources et services utiles",
+
+    "title": "Bienvenue à Abbeville",
+    "subtitle": "Guide pratique pour les nouveaux arrivants",
+    "introduction": "Vous venez d'arriver à Abbeville? Voici les informations et ressources essentielles pour vous aider dans vos premiers pas.",
+
+    "categories": {
+      "foodAssistance": {
+        "title": "Aide alimentaire & associations caritatives",
+        "icon": "plate-icon",
+        "description": "Ressources pour l'aide alimentaire"
+      },
+      "medical": {
+        "title": "Soins médicaux",
+        "icon": "medical-icon",
+        "description": "Accès aux services de santé"
+      },
+      "education": {
+        "title": "Éducation & formation",
+        "icon": "graduation-cap-icon",
+        "description": "Apprentissage et formation professionnelle"
+      },
+      "housing": {
+        "title": "Logement & services",
+        "icon": "house-icon",
+        "description": "Accès au logement et services associés"
+      },
+      "legal": {
+        "title": "Aide juridique",
+        "icon": "scale-icon",
+        "description": "Accompagnement juridique et administratif"
+      },
+      "transport": {
+        "title": "Transports",
+        "icon": "bus-icon",
+        "description": "Moyens de transport à Abbeville"
+      },
+      "employment": {
+        "title": "Emploi & formation",
+        "icon": "briefcase-icon",
+        "description": "Recherche d'emploi et formation professionnelle"
+      },
+      "language": {
+        "title": "Cours de langue",
+        "icon": "comment-icon",
+        "description": "Apprentissage du français"
+      },
+      "integration": {
+        "title": "Intégration & culture",
+        "icon": "globe-icon",
+        "description": "Découvrir la culture et s'intégrer"
+      }
+    },
+
+    "mapTitle": "Carte des lieux utiles",
+    "mapDescription": "Repérez les principaux services et ressources utiles à Abbeville",
+    "locationDetails": "Détails du lieu",
+    "phone": "Téléphone",
+    "address": "Adresse",
+    "email": "Email",
+    "hours": "Horaires",
+    "website": "Site web",
+    "details": "Détails",
+    "showOnMap": "Voir sur la carte",
+    "directions": "Itinéraire",
+    "call": "Appeler",
+    "sendEmail": "Envoyer un e-mail",
+    "visit": "Visiter le site",
+
+    "services": {
+      "foodAssistance": [
+        {
+          "name": "Restos du Cœur",
+          "address": "Centre social, Abbeville",
+          "phone": "+33 (0)3 22 31 50 04",
+          "hours": "Lundi-vendredi 10h-16h"
+        },
+        {
+          "name": "Secours catholique",
+          "address": "Place de l'église, Abbeville",
+          "phone": "+33 (0)3 22 31 50 04",
+          "hours": "Mercredi-samedi 14h-18h"
+        }
+      ],
+      "medical": [
+        {
+          "name": "Centre médical d'Abbeville",
+          "address": "Rue du Dr Béchade, Abbeville",
+          "phone": "+33 (0)3 22 31 50 04",
+          "hours": "Sur rendez-vous"
+        },
+        {
+          "name": "Urgences - Hôpital",
+          "address": "Avenue du Général Leclerc, Abbeville",
+          "phone": "15 (SAMU) ou 112",
+          "hours": "24h/24"
+        }
+      ]
+    }
+  },
+
+  "resources": {
+    "pageTitle": "Documentation & Ressources",
+    "pageDescription": "Accédez à tous nos documents, guides et ressources d'information",
+
+    "title": "Documentation",
+    "subtitle": "Ressources d'information et documents pratiques",
+    "introduction": "Consultez nos documents, guides, vidéos et ressources pour facilitez votre accès à l'information.",
+
+    "tabs": {
+      "all": "Tous",
+      "general": "Informations générales",
+      "themes": "Par thèmes",
+      "documents": "Documents écrits",
+      "videos": "Vidéos",
+      "weblinks": "Liens web"
+    },
+
+    "categories": {
+      "integration": "Intégration",
+      "housing": "Logement",
+      "employment": "Emploi",
+      "legal": "Juridique",
+      "health": "Santé",
+      "education": "Éducation",
+      "administration": "Administration",
+      "culture": "Culture",
+      "french": "Français"
+    },
+
+    "filters": {
+      "filterByCategory": "Filtrer par catégorie",
+      "filterByType": "Filtrer par type",
+      "filterByLanguage": "Filtrer par langue",
+      "allCategories": "Toutes les catégories",
+      "allTypes": "Tous les types",
+      "allLanguages": "Toutes les langues"
+    },
+
+    "resource": {
+      "download": "Télécharger",
+      "watchVideo": "Voir la vidéo",
+      "visitLink": "Consulter",
+      "openDocument": "Ouvrir le document",
+      "publishedOn": "Publié le",
+      "updatedOn": "Mise à jour le",
+      "author": "Auteur",
+      "source": "Source",
+      "language": "Langue",
+      "fileSize": "Taille",
+      "duration": "Durée",
+      "viewCount": "Vues",
+      "downloadCount": "Téléchargements",
+      "externalResource": "Lien externe",
+      "noDocuments": "Aucun document disponible pour cette catégorie"
+    }
+  },
+
+  "partners": {
+    "pageTitle": "Nos partenaires",
+    "pageDescription": "Découvrez les organisations qui travaillent avec nous",
+
+    "title": "Nos partenaires",
+    "subtitle": "Ensemble pour une meilleure intégration",
+    "introduction": "Abbeville Solidaire collabore avec de nombreux partenaires institutionnels, associatifs, culturels et commerciaux pour mieux servir nos bénéficiaires.",
+
+    "categories": {
+      "institutional": "Partenaires institutionnels",
+      "institutional_description": "Collectivités, services publics et organismes d'État",
+      "associative": "Partenaires associatifs",
+      "associative_description": "Associations et organisations à but non lucratif",
+      "cultural": "Partenaires culturels",
+      "cultural_description": "Structures culturelles et artistiques",
+      "business": "Partenaires commerciaux",
+      "business_description": "Entreprises et commerces locaux"
+    },
+
+    "partners_list": {
+      "partner1": {
+        "name": "Ville d'Abbeville",
+        "logo": "/images/partners/ville-abbeville.png",
+        "description": "Collectivité locale partenaire",
+        "website": "https://www.abbeville.fr",
+        "category": "institutional"
+      },
+      "partner2": {
+        "name": "Ligue des Droits de l'Homme",
+        "logo": "/images/partners/ldh.png",
+        "description": "Organisation pour la défense des droits",
+        "website": "https://www.ldh-france.org",
+        "category": "associative"
+      }
+    },
+
+    "partnershipOffer": "Intéressé pour un partenariat?",
+    "partnershipDescription": "Nous recherchons des partenaires motivés pour nous soutenir.",
+    "contactForPartnership": "Nous contacter",
+    "viewAllPartners": "Voir tous les partenaires"
+  },
+
+  "values": {
+    "pageTitle": "Nos valeurs",
+    "pageDescription": "Découvrez les principes qui guident nos actions",
+
+    "title": "Nos valeurs fondamentales",
+    "subtitle": "Les principes qui guident nos actions",
+    "introduction": "Ces valeurs forment le cœur de tout ce que nous faisons chez Abbeville Solidaire.",
+
+    "humanityValue": {
+      "title": "Humanité",
+      "shortDescription": "Respect de la dignité humaine",
+      "fullDescription": "Nous croyons en la dignité de chaque être humain, quelle que soit son origine, son statut ou ses circonstances. Chaque personne mérite respect, compassion et accompagnement dans son parcours.",
+      "icon": "heart-icon"
+    },
+
+    "solidarityValue": {
+      "title": "Solidarité",
+      "shortDescription": "Ensemble pour soutenir",
+      "fullDescription": "La solidarité est au cœur de notre engagement. Nous croyons que nous sommes plus forts ensemble et que chacun d'entre nous peut contribuer à améliorer la situation des personnes en difficulté.",
+      "icon": "handshake-icon"
+    },
+
+    "inclusionValue": {
+      "title": "Inclusion",
+      "shortDescription": "Un cadre sans discrimination",
+      "fullDescription": "Nous créons un environnement accueillant et inclusif où chacun a sa place, indépendamment de son origine, sa couleur, sa religion ou ses croyances. L'inclusion est un processus permanent d'apprentissage et adaptation.",
+      "icon": "globe-icon"
+    },
+
+    "respectValue": {
+      "title": "Respect",
+      "shortDescription": "Reconnaissance des différences",
+      "fullDescription": "Le respect des différences, des croyances, des cultures et des droits de chacun est fondamental dans nos relations. Nous voyons la diversité comme une richesse plutôt qu'une barrière.",
+      "icon": "hands-praying-icon"
+    },
+
+    "autonomyValue": {
+      "title": "Autonomie",
+      "shortDescription": "Vers l'indépendance",
+      "fullDescription": "Nous accompagnons les personnes vers leur autonomie et leur indépendance, plutôt que de créer une dépendance à long terme. Notre objectif est de leur donner les outils et la confiance pour gérer leur propre vie.",
+      "icon": "muscle-icon"
+    },
+
+    "kindnessValue": {
+      "title": "Bienveillance",
+      "shortDescription": "Accueil chaleureux",
+      "fullDescription": "Nous accueillons tous les bénéficiaires, bénévoles et partenaires avec chaleur, compréhension et empathie. La bienveillance guide chacune de nos interactions.",
+      "icon": "smile-icon"
+    },
+
+    "diversityValue": {
+      "title": "Force de la diversité",
+      "shortDescription": "Richesse multiculturelle",
+      "fullDescription": "La diversité des origines, des expériences et des perspectives est une force. Elle enrichit nos actions, nos réflexions et crée des occasions de découvertes et de croissance mutuelles.",
+      "icon": "rainbow-icon"
+    }
+  },
+
+  "contact": {
+    "pageTitle": "Nous contacter",
+    "pageDescription": "Laissez-nous un message ou appelez-nous",
+
+    "title": "Nous contacter",
+    "subtitle": "Nous sommes à l'écoute",
+    "introduction": "Avez-vous des questions? Besoin d'informations? N'hésitez pas à nous contacter!",
+
+    "contactForm": {
+      "title": "Formulaire de contact",
+      "nameLabel": "Votre nom",
+      "namePlaceholder": "Entrez votre nom complet",
+      "emailLabel": "Votre email",
+      "emailPlaceholder": "vous@exemple.com",
+      "phoneLabel": "Votre téléphone",
+      "phonePlaceholder": "+33 (0)3 22 31 50 04",
+      "subjectLabel": "Sujet",
+      "subjectPlaceholder": "Quel est le sujet de votre demande?",
+      "subjectOptions": [
+        "Information générale",
+        "Demande d'adhésion",
+        "Inscription à une activité",
+        "Partenariat",
+        "Bénévolat",
+        "Autre"
+      ],
+      "messageLabel": "Votre message",
+      "messagePlaceholder": "Décrivez votre demande...",
+      "privacyCheckbox": "J'accepte que mes données soient traitées selon notre politique de confidentialité",
+      "sendButton": "Envoyer",
+      "sending": "Envoi en cours...",
+      "sent": "Message envoyé",
+      "successMessage": "Votre message a bien été envoyé! Nous vous recontacterons sous peu.",
+      "errorMessage": "Une erreur est survenue. Veuillez réessayer.",
+      "requiredField": "Ce champ est obligatoire",
+      "invalidEmail": "Veuillez entrer une adresse email valide",
+      "thankYou": "Merci de votre message!"
+    },
+
+    "contactInfo": {
+      "title": "Nos coordonnées",
+      "address": "Adresse",
+      "fullAddress": "1 rue de la République, 80100 Abbeville",
+      "phone": "Téléphone",
+      "phoneNumber": "+33 (0)3 22 31 50 04",
+      "email": "Email",
+      "emailAddress": "abbevillesolidaire@hotmail.com",
+      "website": "Site web",
+      "websiteUrl": "https://www.abbeville-solidaire.fr"
+    },
+
+    "hoursTitle": "Horaires d'ouverture",
+    "mondayToFriday": "Lundi-Vendredi",
+    "hours1": "09h00 - 12h00",
+    "hours2": "14h00 - 17h00",
+    "saturday": "Samedi",
+    "hours3": "09h00 - 12h00",
+    "sunday": "Dimanche",
+    "closed": "Fermée",
+    "hoursDescription": "Permanences d'accueil",
+
+    "locationMap": {
+      "title": "Notre localisation",
+      "description": "Trouvez-nous facilement",
+      "accessibilityInfo": "Locaux accessibles aux personnes en situation de handicap"
+    },
+
+    "directions": "Itinéraire",
+    "call": "Appeler",
+    "sendEmail": "Envoyer un email"
+  },
+
+  "membership": {
+    "pageTitle": "Adhérer",
+    "pageDescription": "Rejoignez Abbeville Solidaire et devenez membre",
+
+    "title": "Adhérer à l'association",
+    "subtitle": "Devenez membre d'Abbeville Solidaire",
+    "introduction": "En adhérant à Abbeville Solidaire, vous soutenez nos actions et participez à nos décisions! Voici comment intégrer notre communauté.",
+
+    "whyJoinSection": {
+      "title": "Pourquoi adhérer?",
+      "subtitle": "Les avantages de l'adhésion",
+      "reason1": "Soutenir nos actions en faveur de l'intégration et de la solidarité",
+      "reason2": "Participer aux assemblées générales et aux décisions",
+      "reason3": "Recevoir nos actualités et événements",
+      "reason4": "Créer du lien avec d'autres membres",
+      "reason5": "Contribuer à une Abbeville plus solidaire"
+    },
+
+    "membersSection": {
+      "title": "Catégories de membres",
+      "individual": "Adhérent individuel",
+      "individual_description": "Personne physique soutenant l'association",
+      "student": "Adhérent étudiant",
+      "student_description": "Étudiants à tarif réduit",
+      "senior": "Adhérent senior",
+      "senior_description": "Seniors à tarif préférentiel",
+      "family": "Adhésion familiale",
+      "family_description": "Famille entière (jusqu'à 4 personnes)",
+      "organization": "Adhésion organisationnelle",
+      "organization_description": "Entreprises, associations et organismes"
+    },
+
+    "feesSection": {
+      "title": "Cotisations",
+      "single": "Adhésion simple",
+      "singlePrice": "10€ / an",
+      "student": "Étudiant",
+      "studentPrice": "5€ / an",
+      "senior": "Senior",
+      "seniorPrice": "5€ / an",
+      "family": "Famille",
+      "familyPrice": "15€ / an",
+      "organization": "Organisation",
+      "organizationPrice": "50€ / an",
+      "freeOption": "Adhésion gratuite pour les personnes en difficulté"
+    },
+
+    "processSection": {
+      "title": "Comment adhérer?",
+      "step1": "Téléchargez le bulletin d'adhésion",
+      "step2": "Complétez vos informations personnelles",
+      "step3": "Renvoyez le formulaire et votre cotisation",
+      "step4": "Bienvenue à Abbeville Solidaire!"
+    },
+
+    "downloadForm": "Télécharger le bulletin d'adhésion",
+    "downloadButton": "Télécharger",
+    "benefits": "Avantages",
+    "benefitsDescription": "Voici les avantages réservés aux adhérents",
+    "benefit1": "Accès à tous nos événements",
+    "benefit2": "Droit de vote aux assemblées générales",
+    "benefit3": "Recevoir la newsletter de l'association",
+    "benefit4": "Participation aux décisions collectives",
+    "contactForMore": "Pour plus de détails sur l'adhésion, n'hésitez pas à nous contacter!"
+  },
+
+  "news": {
+    "pageTitle": "Actualités",
+    "pageDescription": "Suivez nos dernières actualités et annonces",
+
+    "title": "Actualités",
+    "subtitle": "Suivez la vie de l'association",
+    "introduction": "Découvrez nos derniers événements, formations et informations importantes.",
+
+    "categories": {
+      "all": "Tous",
+      "news": "Nouvelles",
+      "events": "Événements",
+      "announcements": "Annonces",
+      "activities": "Activités"
+    },
+
+    "filters": {
+      "filterByCategory": "Filtrer par catégorie",
+      "filterByMonth": "Filtrer par mois",
+      "filterByYear": "Filtrer par année"
+    },
+
+    "article": {
+      "postedOn": "Publié le",
+      "postedBy": "Par",
+      "updatedOn": "Mise à jour le",
+      "category": "Catégorie",
+      "share": "Partager",
+      "readMore": "Lire la suite",
+      "relatedArticles": "Articles liés",
+      "noArticles": "Aucun article trouvé"
+    },
+
+    "news_items": {
+      "news1": {
+        "title": "Journée Portes Ouvertes",
+        "date": "29 mars 2025",
+        "category": "Événement",
+        "excerpt": "Venez découvrir nos activités et rencontrer notre équipe lors de notre journée portes ouvertes !",
+        "description": "Journée spéciale où vous pourrez visiter nos locaux, rencontrer nos bénévoles et découvrir toutes nos activités.",
+        "event_time": "10h00 - 16h00",
+        "event_location": "Espace 1901, Abbeville"
+      },
+      "news2": {
+        "title": "Formation Bénévoles Février",
+        "date": "24 février 2025",
+        "category": "Formation",
+        "excerpt": "Rejoignez notre formation destinée aux bénévoles pour mieux accompagner nos bénéficiaires.",
+        "description": "Formation continue pour les bénévoles couvrant les meilleures pratiques d'accompagnement."
+      },
+      "news3": {
+        "title": "Reprise à la Rentrée 2025",
+        "date": "septembre 2025",
+        "category": "Annonce",
+        "excerpt": "Découvrez le programme complet de nos activités pour la rentrée 2025.",
+        "description": "Tous nos cours et ateliers reprennent pour la rentrée de septembre."
+      }
+    }
+  },
+
+  "team": {
+    "title": "Notre équipe",
+    "subtitle": "Les bénévoles d'Abbeville Solidaire",
+    "description": "Nos bénévoles sont le cœur de l'association. Animés par des valeurs de solidarité et d'humanité, ils investissent leur temps et leur énergie.",
+
+    "volunteers": {
+      "christophe": {
+        "firstName": "Christophe",
+        "lastName": "Vandenbergh",
+        "role": "Responsable communication",
+        "description": "Gestion du site web et de la communication de l'association",
+        "email": "abbevillesolidaire@hotmail.com"
+      },
+      "lylia": {
+        "firstName": "Lylia",
+        "lastName": "Belloul",
+        "role": "Coordinatrice activités",
+        "description": "Organisation et coordination des activités"
+      },
+      "xavier": {
+        "firstName": "Xavier",
+        "lastName": "Xavier",
+        "role": "Bénévole",
+        "description": "Implication dans les activités"
+      }
+    },
+
+    "joinUs": "Vous souhaitez rejoindre notre équipe?",
+    "joinDescription": "Nous cherchons toujours des bénévoles motivés!",
+    "joinButton": "En savoir plus sur le bénévolat"
+  },
+
+  "errors": {
+    "title": "Erreur",
+    "error404": {
+      "title": "Page non trouvée",
+      "message": "La page que vous recherchez n'existe pas ou a été déplacée.",
+      "suggestion": "Retour à l'accueil"
+    },
+    "error500": {
+      "title": "Erreur serveur",
+      "message": "Une erreur interne s'est produite. Veuillez réessayer plus tard.",
+      "suggestion": "Retour à l'accueil"
+    },
+    "error503": {
+      "title": "Service indisponible",
+      "message": "Le site est temporairement indisponible. Veuillez réessayer plus tard.",
+      "suggestion": "Retour à l'accueil"
+    },
+    "pageNotFound": "La page que vous recherchez n'existe pas",
+    "goHome": "Retour à l'accueil",
+    "tryAgain": "Réessayer"
+  },
+
+  "forms": {
+    "validation": {
+      "required": "Ce champ est obligatoire",
+      "invalidEmail": "Veuillez entrer une adresse email valide",
+      "invalidPhone": "Veuillez entrer un numéro de téléphone valide",
+      "passwordTooShort": "Le mot de passe doit contenir au moins 8 caractères",
+      "passwordMismatch": "Les mots de passe ne correspondent pas",
+      "invalidURL": "Veuillez entrer une URL valide",
+      "minLength": "Doit contenir au moins {min} caractères",
+      "maxLength": "Doit contenir au maximum {max} caractères",
+      "min": "Doit être au minimum {min}",
+      "max": "Doit être au maximum {max}"
+    },
+    "success": {
+      "formSubmitted": "Formulaire envoyé avec succès",
+      "recordCreated": "Enregistrement créé avec succès",
+      "recordUpdated": "Enregistrement mis à jour avec succès",
+      "recordDeleted": "Enregistrement supprimé avec succès"
+    }
+  },
+
+  "cms": {
+    "dashboard": "Tableau de bord",
+    "manage": "Gérer",
+    "create": "Créer",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "publish": "Publier",
+    "unpublish": "Dépublier",
+    "draft": "Brouillon",
+    "published": "Publié",
+    "scheduled": "Planifié",
+    "archive": "Archiver",
+    "restore": "Restaurer"
+  },
+
+  "accessibility": {
+    "skipContent": "Aller au contenu principal",
+    "skipMenu": "Ignorer la navigation",
+    "increaseTextSize": "Augmenter la taille du texte",
+    "decreaseTextSize": "Diminuer la taille du texte",
+    "highContrast": "Contraste élevé",
+    "normalContrast": "Contraste normal",
+    "accessibilityOptions": "Options d'accessibilité",
+    "keyboardNavigation": "Navigation au clavier",
+    "screenReaderOptimized": "Optimisé pour lecteur d'écran"
+  },
+
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue",
+    "retry": "Réessayer",
+    "close": "Fermer",
+    "cancel": "Annuler",
+    "submit": "Soumettre",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "search": "Rechercher",
+    "noSearch": "Aucun résultat pour votre recherche",
+    "copyright": "© 2024 Abbeville Solidaire. Tous droits réservés.",
+    "language": "Langue",
+    "selectLanguage": "Choisir la langue",
+    "lastUpdated": "Dernière mise à jour",
+    "createdOn": "Créé le",
+    "updatedOn": "Mis à jour le",
+    "viewMore": "Voir plus",
+    "showLess": "Montrer moins",
+    "loading": "Chargement..."
+  }
+}
+
+

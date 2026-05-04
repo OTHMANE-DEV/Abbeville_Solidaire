@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://abbeville-solidaire.fr/sitemap.xml
+
+# Block admin areas (if any)
+Disallow: /admin/
+Disallow: /api/
+
+# Allow all content to be crawled
+Allow: /
+Allow: /qui-sommes-nous
+Allow: /activites
+Allow: /contact
+Allow: /ressources
+Allow: /partenaires
+Allow: /adhesion

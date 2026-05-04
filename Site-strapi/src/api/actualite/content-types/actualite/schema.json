@@ -1,0 +1,60 @@
+{
+  "kind": "collectionType",
+  "collectionName": "actualites",
+  "info": {
+    "singularName": "actualite",
+    "pluralName": "actualites",
+    "displayName": "Actualité"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Titre": {
+      "type": "string"
+    },
+    "Description": {
+      "type": "text"
+    },
+    "Photos": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Date": {
+      "type": "date"
+    },
+    "Categorie": {
+      "type": "enumeration",
+      "enum": [
+        "A venir",
+        "Journée Festive",
+        "Sortie",
+        "Atelier",
+        "Action Militante"
+      ]
+    },
+    "accueil": {
+      "type": "boolean"
+    },
+    "Titre_en":  { "type": "string" },
+    "Titre_es":  { "type": "string" },
+    "Titre_ar":  { "type": "string" },
+    "Titre_pt":  { "type": "string" },
+    "Titre_ti":  { "type": "string" },
+    "Titre_ps":  { "type": "string" },
+    "Description_en": { "type": "text" },
+    "Description_es": { "type": "text" },
+    "Description_ar": { "type": "text" },
+    "Description_pt": { "type": "text" },
+    "Description_ti": { "type": "text" },
+    "Description_ps": { "type": "text" },
+    "translations_done": { "type": "boolean" }
+  }
+}

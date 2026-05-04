@@ -1,0 +1,1270 @@
+{
+  "lang": "en",
+  "langName": "English",
+  "langNativeName": "English",
+  "dir": "ltr",
+  "dateFormat": "DD/MM/YYYY",
+  "timeFormat": "HH:mm",
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "activities": "Our Activities",
+    "welcome": "Welcome",
+    "contact": "Contact Us",
+    "membership": "Membership",
+    "partners": "Our Partners",
+    "resources": "Resources"
+  },
+  "common": {
+    "address": "5, rue aux Pareurs, 80100 Abbeville",
+    "email": "abbevillesolidaire@hotmail.com",
+    "phone": "Phone",
+    "schedule": "Schedule",
+    "location": "Location",
+    "description": "Description",
+    "title": "Title",
+    "more_info": "More Information",
+    "contact_us": "Contact Us",
+    "read_more": "Read More",
+    "download": "Download",
+    "submit": "Submit",
+    "all": "All",
+    "selectLanguage": "Select Language",
+    "copyright": "Abbeville Solidaire. All rights reserved.",
+    "loading": "Loading...",
+    "openMenu": "Open Menu",
+    "closeMenu": "Close Menu"
+  },
+  "home": {
+    "hero": {
+      "title": "Abbeville Solidarity",
+      "quote": "\"No one leaves their country at the risk of their life without extremely serious reasons\"",
+      "image_alt": "Abbeville Solidarity Home Page"
+    },
+    "values": {
+      "section_title": "Our Values",
+      "solidarity": {
+        "title": "Solidarity",
+        "description": "We don't want to leave anyone, regardless of where they come from, stranded on the roadside."
+      },
+      "humanity": {
+        "title": "Human Sensitivity",
+        "description": "Our conception of humanity makes us sensitive to the distress of our fellow human beings."
+      },
+      "dignity": {
+        "title": "Respect for Dignity",
+        "description": "We believe that every human being has the right to respect for their dignity."
+      }
+    },
+    "news": {
+      "section_title": "Our News",
+      "loading": "Loading News..."
+    }
+  },
+  "about": {
+    "page_title": "About Us",
+    "origin": {
+      "title": "Our Origin",
+      "content": "Abbeville Solidarity is an association that originated from a collective created on November 10, 2016, at the initiative of the League for Human Rights when the Calais Jungle was dismantled. The association was born from the will of women and men from different philosophical backgrounds and diverse horizons, a diversity that constitutes true wealth.",
+      "additional": "All these women and men share humanistic values and above all the value of hospitality."
+    },
+    "mission": {
+      "title": "Our Mission",
+      "content": "Our association aims to help people in exile fleeing war, persecution and poverty who are often in situations of great social and health hardship. Abbeville Solidarity works for their integration into the city and its surroundings, regardless of political or religious considerations."
+    },
+    "values": {
+      "title": "Our Values",
+      "hospitality": {
+        "title": "Hospitality as a Natural Right",
+        "description": "We uphold the value of hospitality as part of natural law."
+      },
+      "sensitivity": {
+        "title": "Sensitivity to Human Distress",
+        "description": "Our conception of humanity makes us sensitive to the distress of our fellow human beings."
+      },
+      "respect": {
+        "title": "Respect for Dignity",
+        "description": "We believe that every human being deserves respect for their dignity."
+      },
+      "diversity": {
+        "title": "Diversity as Wealth",
+        "description": "Our association brings together people from diverse backgrounds, a diversity that represents true wealth."
+      }
+    },
+    "activities_images": {
+      "title": "Our Activities in Pictures",
+      "description": "Discover our various activities: French classes, cooking workshops, office hours, festive events and solidarity actions."
+    },
+    "actions": {
+      "title": "Our Actions",
+      "intro": "We strive to give people in exile the means to integrate into French society, through:",
+      "french_learning": {
+        "title": "French Learning",
+        "description": "Classes take place several times per week"
+      },
+      "social_link": {
+        "title": "Creating Social Bonds",
+        "description": "Discovery and exchange through friendly and cultural events bringing together exiles and citizens"
+      },
+      "material_help": {
+        "title": "Material Support",
+        "description": "Improving comfort through in-kind or financial donations"
+      },
+      "admin_support": {
+        "title": "Administrative Support",
+        "description": "Assistance with procedures at OFPRA, OFII, CNDA and the Prefecture"
+      },
+      "children": {
+        "title": "Children's Development",
+        "description": "Support in schooling, sports, cultural activities and internship searches"
+      },
+      "awareness": {
+        "title": "Awareness Raising",
+        "description": "Learn about and raise awareness of the situation of people in exile"
+      }
+    },
+    "governance": {
+      "title": "How We Work",
+      "ca": "We have a Board of Directors that meets monthly and has elected a collegiate body to share missions and responsibilities.",
+      "volunteers": "About twenty regular volunteers lead our actions.",
+      "funding": "We are funded primarily by donations from our members and support from local authorities.",
+      "statutes_download": "Download our Statutes (PDF)"
+    },
+    "partnership": {
+      "title": "Our Partners",
+      "content": "In the interest of people in exile, our volunteers maintain frequent relations with social workers from associations that house and support them (Coallia-Apremis-Udaus...).",
+      "partners_list": "We work with our partners: The LDH, The Red Cross, The Restos du Cœur, Secours Populaire, Trade Unions and Solidarity Citizens..."
+    },
+    "team": {
+      "title": "Our Team",
+      "some_volunteers": "Some of our volunteers",
+      "description": "Our association runs thanks to our volunteers. Their commitment varies according to each person's availability and skills.",
+      "cta": "Everyone can contribute in their own way. Don't hesitate, join us!",
+      "join": "Join the association",
+      "previous": "← Previous",
+      "next": "Next →"
+    },
+    "actions_list": {
+      "french_bold": "learning French",
+      "french_rest": ": classes take place several times a week,",
+      "social_bold": "creating social bonds",
+      "social_rest": ", through discovery and exchanges at friendly and cultural events bringing together exiles and citizens,",
+      "material_bold": "material support",
+      "material_rest": " by trying to improve their comfort (in-kind or financial donations),",
+      "support_bold": "supporting and accompanying families",
+      "support_rest": " in their everyday and administrative procedures with OFPRA, OFII, CNDA and the Prefecture, without ever seeking to replace the associations mandated by the State for these missions,",
+      "children_bold": "contributing to children's development",
+      "children_rest": ", by ensuring their schooling runs smoothly, accompanying them in sports or cultural activities, and helping teenagers find internships,",
+      "awareness_bold": "raising awareness of the situation of people in exile and spreading it",
+      "awareness_rest": "."
+    }
+  },
+  "activities": {
+    "page_title": "Our Activities",
+    "hero_description": "Discover all our activities, past achievements and upcoming events. Abbeville Solidaire offers diverse support to meet everyone's needs in a spirit of solidarity and mutual aid.",
+    "planning_title": "Weekly Schedule",
+    "closed": "Closed",
+    "locate": "Locate",
+    "see_pdf": "📄 View PDF",
+    "click_enlarge": "Click to enlarge",
+    "loading": "Loading news...",
+    "error_prefix": "Error",
+    "no_items": "No news in this category at the moment.",
+    "upcoming_intro": "Discover our upcoming events and activities.",
+    "no_upcoming": "No upcoming events at the moment.",
+    "captions": {
+      "french_courses": "French Classes",
+      "espace_1901": "Espace 1901",
+      "kiosque": "Kiosk",
+      "interior_view": "Interior view",
+      "exterior_view": "Exterior view",
+      "espace_interior": "Espace 1901 - Interior",
+      "kiosque_exterior": "Kiosk - Exterior"
+    },
+    "days": {
+      "monday": "Monday",
+      "tuesday": "Tuesday",
+      "wednesday": "Wednesday",
+      "thursday": "Thursday",
+      "friday": "Friday",
+      "saturday": "Saturday",
+      "sunday": "Sunday"
+    },
+    "tabs": {
+      "permanences": "Office Hours",
+      "francais": "French Workshops",
+      "main_regulieres": "Regular Activities",
+      "main_realisations": "Our Past Actions",
+      "main_actualites": "Upcoming News",
+      "festives": "Festive Days",
+      "sorties": "Outings",
+      "ateliers": "Workshops",
+      "divers": "Various"
+    },
+    "permanences_desc": "Our volunteers welcome you to assist with your administrative procedures and direct you to appropriate services. Personalized and caring support in a friendly environment.",
+    "french_desc": "Learning French as a Foreign Language for beginners and intermediate levels. Classes adapted to adults with a supportive teaching approach.",
+    "realisations": {
+      "festives_intro": "Several times a year, Abbeville Solidaire organizes celebrations. These events allow everyone to come together, express their talents as cooks, dancers, or singers.",
+      "sorties_intro": "Various outings are organized occasionally, especially during school holidays.",
+      "militantes_intro": "Abbeville Solidaire sometimes supports migrants whose situation is particularly critical, usually through meetings with authorities. Sometimes through support demonstrations.",
+      "ateliers_intro": "Cooking workshops were organized with APAP. Relaxation through music workshops were organized by Myriam Oger."
+    },
+    "permanences": {
+      "title": "Office Hours",
+      "description": "Reception office hours",
+      "long_description": "Our volunteers welcome you to assist with your administrative procedures and direct you to appropriate services. Personalized and caring support in a friendly environment.",
+      "location": "1 rue de la République, 80100 Abbeville",
+      "monday": "2:00 PM - 5:00 PM",
+      "wednesday": "2:00 PM - 5:00 PM",
+      "friday": "9:00 AM - 12:00 PM"
+    },
+    "french_courses": {
+      "title": "French Classes",
+      "description": "French as a Foreign Language (FFL)",
+      "long_description": "Learning French as a Foreign Language for beginners and intermediate levels. Classes adapted to adults with a supportive teaching approach."
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "description": "Contact Abbeville Solidarity",
+    "send_message": "Send us a message",
+    "first_name": "First name",
+    "last_name": "Last name",
+    "message": "Message",
+    "message_placeholder": "Describe your request, your questions, or how we can help you...",
+    "sending": "Sending...",
+    "send": "Send message",
+    "success": "Message sent successfully! We will get back to you as soon as possible.",
+    "error": "Error sending message. Please try again or contact us directly.",
+    "phone_note": "(after 6pm, on weekdays)",
+    "help": {
+      "title": "Need Help?",
+      "description": "Can't find what you're looking for? Our volunteers are here to help you navigate these resources and support you with your procedures."
+    }
+  },
+  "membership": {
+    "headline": "Do you share the values of Abbeville Solidaire and support our actions? Join us:",
+    "download_form": "Membership form",
+    "why_join": "Why join?",
+    "benefit1_title": "Supporting exiles",
+    "benefit1_desc": "Your membership directly contributes to supporting migrants through their administrative procedures and integration.",
+    "benefit2_title": "Supporting our actions",
+    "benefit2_desc": "Your membership allows us to continue supporting people in precarious situations.",
+    "benefit3_title": "Participating in association life",
+    "benefit3_desc": "As a member, you can take part in the important decisions of the association.",
+    "benefit4_title": "Joining a solidarity community",
+    "benefit4_desc": "Meet other people who share your values of solidarity and mutual aid."
+  },
+  "partners": {
+    "subtitle": "Our actions would not be possible without the support or financial backing of various institutional and voluntary partners:",
+    "names": {
+      "mairie": "Abbeville Town Hall",
+      "ldh": "The LDH of Abbeville and Le Crotoy",
+      "ludotheque": "Prélude Toy Library",
+      "apap": "APAP",
+      "afnic": "The Afnic Foundation",
+      "apprentis": "The Apprentices of Auteuil",
+      "secours_populaire": "Secours Populaire",
+      "restos": "The Restos du Cœur",
+      "secours_catholique": "Catholic Relief",
+      "seconde_chance": "Seconde Chance",
+      "beaux_arts": "The Fine Arts of CABS",
+      "triopaline": "Triopaline"
+    }
+  },
+  "resources": {
+    "page_title": "Documentation and Resources",
+    "subtitle": "Practical guides, administrative documents and useful information for volunteers and people supported by Abbeville Solidarity.",
+    "select_theme": "Select a theme:",
+    "no_themes": "No themes available at the moment.",
+    "need_help": "Need Help?",
+    "no_resources": "No resources available in this category at the moment.",
+    "loading": "Loading resources...",
+    "retry": "Retry",
+    "error_loading": "Error loading resources",
+    "tab_general": "General information",
+    "tab_themes": "Information by theme",
+    "tab_document": "Reference documents",
+    "tab_video": "Video documents",
+    "view": "View",
+    "consult": "Consult",
+    "help": {
+      "title": "Need Help?",
+      "description": "Can't find what you're looking for? Our volunteers are here to guide you through these resources and support you with your procedures.",
+      "cta": "Contact Us"
+    }
+  },
+  "bienvenue": {
+    "title": "Welcome to Abbeville",
+    "subtitle": "Discover all the services, associations and establishments that can help you in your daily life.",
+    "map_location": "Location of places",
+    "map_click": "Click on a location to zoom in on the map:",
+    "cta": {
+      "title": "Need help?",
+      "text": "Don't hesitate to contact us or come to our drop-in sessions. We are here to support you in all your needs.",
+      "contact": "Contact us",
+      "see_activities": "See our activities"
+    },
+    "sections": {
+      "shopping": {
+        "titre": "Purchases, donations and charities",
+        "food": {
+          "titre": "Food distribution",
+          "description": "Associations offering food assistance to people in need.",
+          "details": [
+            "THE RED CROSS - Parcel distribution Friday 2pm-4pm. Clothing Saturday 9:30am-1pm",
+            "THE RESTOS DU COEUR - Distribution of one food parcel per week, cloakroom possible. Tuesday and Friday 1pm-5pm",
+            "CATHOLIC RELIEF - Thursday 2pm-4pm, Saturday 10am-12pm. Monday to Friday 9am-5:30pm",
+            "SECOURS POPULAIRE - Distribution of one package per month. Participation of 3 euros per family and per month"
+          ],
+          "contacts": [
+            {
+              "nom": "The Red Cross",
+              "telephone": "03 22 20 27 27",
+              "adresse": "19 Avenue Aristide Briand",
+              "horaires": "Parcel distribution: Friday 2pm-4pm. Clothing: Saturday 9:30am-1pm. For 16 euros per year (8 euros for children), food aid every two weeks."
+            },
+            {
+              "nom": "The Restos du Cœur",
+              "telephone": "03 22 19 12 00",
+              "adresse": "24 Place Philéas Lebesgue",
+              "horaires": "Tuesday and Friday: 1pm-5pm. Distribution of one food parcel per week, cloakroom possible."
+            },
+            {
+              "nom": "Catholic Relief",
+              "telephone": "03 22 28 27 52",
+              "adresse": "30 rue du Lillier",
+              "horaires": "Thursday: 2pm-4pm. Saturday: 10am-12pm. Monday to Friday: 9am-5:30pm"
+            },
+            {
+              "nom": "Secours Populaire",
+              "telephone": "03 22 20 41 79",
+              "adresse": "92 Place Chantal Leblanc",
+              "horaires": "Distribution of one package per month. Participation of 3 euros per family and per month."
+            }
+          ]
+        },
+        "support": {
+          "titre": "Support and courses",
+          "description": "Support and training services.",
+          "details": [
+            "ABBEVILLE SOLIDAIRE - Office hours Wednesday 3:30pm-5:30pm",
+            "French classes Monday, Tuesday, Wednesday, Thursday 10am-12pm",
+            "AREP - Social support"
+          ],
+          "contacts": [
+            {
+              "nom": "Abbeville Solidaire",
+              "telephone": "",
+              "email": "abbevillesolidaire@hotmail.com",
+              "adresse": "Espace 1901, 5 rue aux Pareurs",
+              "horaires": "Office hours: Wednesday 3:30pm-5:30pm. French classes: Monday, Tuesday, Wednesday, Thursday 10am-12pm"
+            },
+            {
+              "nom": "AREP",
+              "telephone": "03 22 24 19 63",
+              "horaires": "By appointment"
+            }
+          ]
+        },
+        "secondhand": {
+          "titre": "Second-hand stores – clothing and miscellaneous",
+          "description": "Second-hand clothing and goods at reduced prices.",
+          "details": [
+            "RECYCLING ASSOCIATION 2E CHANCE - Wednesday and Thursday 2pm-5:30pm, Friday and Saturday 10am-12pm and 2pm-5:30pm",
+            "DING-FRING - Monday to Saturday 10am-6:45pm",
+            "RÉCUP'73 - Tuesday and Friday 2pm-5pm. Association of recovery for mutual aid and sharing"
+          ],
+          "contacts": [
+            {
+              "nom": "Recycling Association 2e Chance",
+              "telephone": "03 22 25 77 84",
+              "adresse": "213 Boulevard Voltaire",
+              "email": "association2emechance@orange.fr",
+              "horaires": "Wednesday and Thursday: 2pm-5:30pm. Friday and Saturday: 10am-12pm and 2pm-5:30pm"
+            },
+            {
+              "nom": "Ding-Fring",
+              "telephone": "03 22 20 13 37",
+              "adresse": "66 Rue du Maréchal Foch",
+              "horaires": "Monday to Saturday: 10am-6:45pm"
+            },
+            {
+              "nom": "Récup'73",
+              "telephone": "",
+              "adresse": "181 côte de la Justice",
+              "horaires": "Tuesday and Friday: 2pm-5pm. Association of recovery for mutual aid and sharing."
+            }
+          ]
+        }
+      },
+      "medical": {
+        "titre": "Free medical assistance and care",
+        "free_care": {
+          "titre": "Free medical care",
+          "description": "Free medical consultations and emergency services.",
+          "details": [
+            "ABBEVILLE HOSPITAL - Emergency services",
+            "SOMEDE - Free medical consultation without appointment on Wednesday morning",
+            "DENTAL EMERGENCIES - Only the weekend"
+          ],
+          "contacts": [
+            {
+              "nom": "Abbeville Hospital",
+              "telephone": "03 22 25 52 00",
+              "adresse": "43 rue de l'Isle",
+              "horaires": "Emergency 24/7"
+            },
+            {
+              "nom": "SOMEDE (Health Center)",
+              "telephone": "03 22 71 31 61",
+              "adresse": "3 Rue Jules Lardière Amiens (Premises of Catholic Aid)",
+              "horaires": "Free medical consultation without appointment on Wednesday morning"
+            },
+            {
+              "nom": "Dental Emergencies",
+              "telephone": "15",
+              "horaires": "Only the weekend"
+            }
+          ]
+        },
+        "sexual_health": {
+          "titre": "Sexual health centre",
+          "description": "Gynaecological consultations and family planning.",
+          "details": [
+            "Information, prescriptions, screenings, gynecological monitoring, pregnancy tests",
+            "IUD fitting, smears, implants, help with marital difficulties",
+            "Confidentiality of interviews and examinations. Without appointment and free for minors.",
+            "Pre-abortion consultation by appointment: plan the morning"
+          ],
+          "contacts": [
+            {
+              "nom": "Sexual Health Center",
+              "telephone": "03 22 25 52 86",
+              "adresse": "Hospital Center",
+              "horaires": "All year with or without appointment. Monday: 8am-4pm, Tuesday: 9am-5pm (by appointment), Wednesday 8am-5pm, Thursday 8am-5pm, Friday 8am-1pm"
+            }
+          ]
+        },
+        "pmi": {
+          "titre": "MCP (Maternal and Child Protection) and other support",
+          "description": "Maternal and child health protection, family support.",
+          "details": [
+            "MCP - Maternal and Child Protection",
+            "CIDFF - Information Center on the Rights of Women and Families",
+            "TEENAGERS' HOUSE - Support for adolescents and young people aged 11-21"
+          ],
+          "contacts": [
+            {
+              "nom": "MCP Centre Hôtel-Dieu",
+              "telephone": "03 60 03 41 60",
+              "adresse": "Centre médico-social Hôtel-Dieu - 1, rue de l'Hôtel-Dieu",
+              "horaires": "Maternal and child protection"
+            },
+            {
+              "nom": "MCP Centre Jean Moulin",
+              "telephone": "03 60 03 41 40",
+              "adresse": "Centre médico-social Jean Moulin - 107 rue Jean Moulin",
+              "horaires": "Maternal and child protection"
+            },
+            {
+              "nom": "CIDFF - Information Center on the Rights of Women and Families",
+              "telephone": "03 22 25 52 86",
+              "adresse": "6 rue du Chevalier de la Barre",
+              "email": "contact@cidff-somme.fr",
+              "horaires": "Wednesday, Thursday and Friday: 9am-12:30pm and 1:30pm-4:30pm. Free, anonymous and confidential information. Day centre for women victims of violence, psychological support, legal aid."
+            },
+            {
+              "nom": "Teenagers' House",
+              "telephone": "03 60 03 41 40",
+              "adresse": "9 avenue du Général Leclerc",
+              "email": "mda-abbeville@somme.fr",
+              "horaires": "Public reception Tuesday to Friday: 12:45pm-5:30pm. Support for adolescents, for young people aged 11 to 21, and their parents."
+            }
+          ]
+        },
+        "mdsi": {
+          "titre": "MDSI - Departmental House of Solidarity and Integration",
+          "description": "Integration, social support and various assistance.",
+          "details": [
+            "Integration and return to work",
+            "Support parents/children",
+            "Help/Disability",
+            "Help/Elderly people",
+            "IT procedures"
+          ],
+          "contacts": [
+            {
+              "nom": "MDSI Abbeville Centre",
+              "telephone": "03 22 22 01 94",
+              "adresse": "17 Rue Charlet",
+              "horaires": "Monday to Friday: 9am-12:30pm and 1:30pm-4:30pm"
+            },
+            {
+              "nom": "MDSI Les Provinces",
+              "telephone": "03 60 03 90 50",
+              "adresse": "107 Rue Jean Moulin",
+              "horaires": "Monday to Friday: 9am-12:30pm and 1:30pm-4:30pm"
+            }
+          ]
+        }
+      },
+      "transport": {
+        "titre": "Transport",
+        "train": {
+          "titre": "Rail transport",
+          "description": "Train station and rail connections.",
+          "details": [
+            "SNCF STATION - Regional and national rail connections",
+            "Ticket office open at variable times"
+          ],
+          "contacts": [
+            {
+              "nom": "Abbeville Train Station",
+              "telephone": "36 35",
+              "adresse": "Place de la Gare",
+              "horaires": "Ticket office: Monday to Friday: 6am-7:45pm. Saturday: 6am-6:20pm. Sunday: 7:50am-6:20pm (excluding public holidays)"
+            }
+          ]
+        },
+        "bus": {
+          "titre": "Public transport",
+          "description": "Urban and intercity transport network.",
+          "details": [
+            "TRANS80 - Transport to Amiens for €1",
+            "BUS D'ABBEVILLE (BAAG) - Local urban transport",
+            "School season tickets available"
+          ],
+          "contacts": [
+            {
+              "nom": "Trans80 to Amiens",
+              "telephone": "",
+              "adresse": "SNCF station Abbeville 7:25am → Secondary school 7:40am → Amiens station 9:00am",
+              "horaires": "OUTWARD: Departure Abbeville 7:25am, RETURN: Departure Amiens 4:25pm, Arrival Abbeville 5:50pm. Fare €1, info at www.trans80.hautsdefrance.fr"
+            },
+            {
+              "nom": "Boutique BAAG",
+              "telephone": "03 22 24 84 84",
+              "adresse": "16, Chaussée Du Bois",
+              "horaires": "School season tickets €10 with ID and proof of address in Abbeville"
+            }
+          ]
+        }
+      },
+      "schools": {
+        "titre": "Schools",
+        "maternelle": {
+          "titre": "Nursery schools",
+          "description": "Public nursery education establishments.",
+          "details": [
+            "1 Thuison  2 Chaussée d'Hoquet  3 Beffroi",
+            "4 Jean Zay Nattiers  5 Champ de Mars  6 Soleil Levant",
+            "7 Picardie  8 Les Platanes  9 Jean Moulin"
+          ],
+          "contacts": [
+            {
+              "nom": "Somme Bay Urban Community - Schools Affairs Department",
+              "telephone": "03 22 20 26 80",
+              "adresse": "10 Rue de l'Isle",
+              "horaires": "For registrations for nursery and elementary school, the canteen or morning and evening reception"
+            }
+          ]
+        },
+        "elementaire": {
+          "titre": "Elementary schools",
+          "description": "Public primary education establishments.",
+          "details": [
+            "1 Dany Pruvot  2 Poulies  3 Pilori  4 Jean Zay  5 Champ de Mars",
+            "6 Alain Détré  7 Picardie  8 Les Platanes  9 Cardamines",
+            "The Jean Zay school welcomes a UPE2A (educational unit for arriving allophone students) class: students from preparatory course to 2nd year middle course, to learn French"
+          ],
+          "contacts": []
+        },
+        "secondaire": {
+          "titre": "Middle schools, secondary schools and college",
+          "description": "Secondary education establishments and training.",
+          "details": [
+            "PONTHIEU MIDDLE SCHOOL - 1 Avenue du Président René Coty",
+            "MILLEVOYE MIDDLE SCHOOL - 38 Boulevard Vauban",
+            "BOUCHER DE PERTHES SECONDARY SCHOOL + GRETA (Adult Training) - 1 Rue Paul Delique",
+            "AGRICULTURAL VOCATIONAL HIGH SCHOOL OF THE BAY OF SOMME - 21 rue du lieutenant Caron",
+            "IFSI - NURSING TRAINING INSTITUTE - 25 rue Victor Hugo"
+          ],
+          "contacts": [
+            {
+              "nom": "Ponthieu Middle School",
+              "telephone": "03 22 24 34 41",
+              "adresse": "1 Avenue du Président René Coty",
+              "horaires": "Public secondary education"
+            },
+            {
+              "nom": "Millevoye Middle School",
+              "telephone": "03 22 53 14 80",
+              "adresse": "38 Boulevard Vauban",
+              "horaires": "Secondary education"
+            },
+            {
+              "nom": "Boucher de Perthes Secondary School + GRETA",
+              "telephone": "03 22 25 41 00",
+              "adresse": "1 Rue Paul Delique",
+              "horaires": "General, technological education and adult training (GRETA)"
+            },
+            {
+              "nom": "Agricultural Vocational High School of the Bay of Somme",
+              "telephone": "03 22 40 30 93",
+              "adresse": "21 rue du lieutenant Caron",
+              "horaires": "Agricultural vocational high school"
+            },
+            {
+              "nom": "IFSI - Nursing Training Institute",
+              "telephone": "03 22 25 64 90",
+              "adresse": "25 rue Victor Hugo",
+              "horaires": "Nursing Training Institute"
+            }
+          ]
+        }
+      },
+      "public_services": {
+        "titre": "Public services",
+        "mairie": {
+          "titre": "Town hall and municipal services",
+          "description": "Municipal administration and citizen services.",
+          "details": [
+            "MAIRIE D'ABBEVILLE - Administrative services",
+            "MUNICIPAL POLICE - Safety and public order",
+            "CCAS - Municipal Social Action Centre"
+          ],
+          "contacts": [
+            {
+              "nom": "Town Hall",
+              "telephone": "03 22 25 43 43",
+              "adresse": "1 Place Max Lejeune",
+              "horaires": "Monday to Thursday: 8:30am-12:00pm. Friday: 1:30pm-5:00pm"
+            },
+            {
+              "nom": "Municipal Police",
+              "telephone": "03 22 20 24 00",
+              "adresse": "Place de la Libération",
+              "horaires": "Monday to Friday: 8:00am-12:00pm and 1:30pm-5:15pm. Telephone hotline: 8:30am-6:00pm on Saturday"
+            },
+            {
+              "nom": "CCAS d'Abbeville",
+              "telephone": "03 22 24 29 90",
+              "adresse": "6 Rue du Champ de Mars",
+              "horaires": "Monday and Wednesday: 10am-12pm and 1:30pm-5pm. Tuesday, Thursday, Friday: 9am-12pm and 1:30pm-5pm. Free showers and hygiene kits. Solidarity canteen rate for asylum-seeking families; free canteen for families whose asylum applications are rejected."
+            }
+          ]
+        },
+        "prefecture": {
+          "titre": "Prefecture and law enforcement",
+          "description": "State services and public security.",
+          "details": [
+            "SOUS-PRÉFECTURE D'ABBEVILLE - Residence permit, naturalisation",
+            "POLICE STATION - Public safety",
+            "NATIONAL GENDARMERIE - Law enforcement"
+          ],
+          "contacts": [
+            {
+              "nom": "Sub-Préfecture",
+              "telephone": "03 22 20 14 14",
+              "adresse": "19 rue des Minimes",
+              "horaires": "Monday to Wednesday: 8:30am-11:45am and 1:30pm-4:30pm. Thursday: 1:30pm-4:30pm. Friday: 8:30am-11:45am"
+            },
+            {
+              "nom": "Police Station",
+              "telephone": "03 22 25 43 38",
+              "adresse": "36, rue Boucher de Perthes",
+              "horaires": "Police services"
+            },
+            {
+              "nom": "National Gendarmerie",
+              "telephone": "03 22 25 28 20",
+              "adresse": "31, avenue du général Leclerc",
+              "horaires": "Gendarmerie services"
+            }
+          ]
+        },
+        "emploi": {
+          "titre": "Employment and social benefits",
+          "description": "Employment services and social assistance.",
+          "details": [
+            "FRANCE TRAVAIL - Job search, unemployment benefits",
+            "CAF - Family Allowance Fund",
+            "MISSION LOCALE - Support for young people aged 16-25"
+          ],
+          "contacts": [
+            {
+              "nom": "France Travail",
+              "telephone": "39 49",
+              "adresse": "11 Rue Paul Vimereu",
+              "horaires": "Monday to Friday: 8:30am-12:30pm, no appointment required. Monday to Thursday: 12:30pm-4:15pm, by appointment"
+            },
+            {
+              "nom": "CAF",
+              "telephone": "36 46",
+              "adresse": "5 rue Jean de Ponthieu",
+              "horaires": "Monday, Tuesday, Thursday, Friday: 9am-12:30pm and 1:30pm-4:30pm"
+            },
+            {
+              "nom": "The Local Mission",
+              "telephone": "03 22 25 43 43",
+              "adresse": "82 rue saint Gilles",
+              "email": "mlpm@mlpm.org",
+              "horaires": "Monday to Friday: 8:30am-12:15pm and 1:30pm-4:45pm. The Local Mission enables young people aged 16 to 25 to overcome the difficulties of professional and social integration."
+            }
+          ]
+        },
+        "autres": {
+          "titre": "Other public services",
+          "description": "Postal services, health and local authorities.",
+          "details": [
+            "POST OFFICE - Postal and banking services",
+            "CPAM - Health insurance",
+            "COMMUNAUTÉ D'AGGLOMÉRATION - Intermunicipal services"
+          ],
+          "contacts": [
+            {
+              "nom": "Post Office",
+              "telephone": "36 31",
+              "adresse": "29 Place Clemenceau",
+              "horaires": "Monday to Friday: 9am-12pm and 2pm-4:30pm. Saturday: 9am-12pm"
+            },
+            {
+              "nom": "CPAM (Primary Health Insurance Fund)",
+              "telephone": "36 46",
+              "adresse": "25 rue Notre-Dame et 5 rue Jean de Ponthieu",
+              "horaires": "Every afternoon by appointment: 1:30pm-5:00pm"
+            },
+            {
+              "nom": "Somme Bay Urban Community",
+              "telephone": "03 22 20 26 80",
+              "adresse": "Garopole, Place de la Gare",
+              "horaires": "Monday to Friday: 8:30am-6:00pm. Saturday: 8:30am-12:00pm"
+            }
+          ]
+        }
+      },
+      "leisure": {
+        "titre": "Leisure - social centres",
+        "quartier": {
+          "titre": "Neighbourhood centres",
+          "description": "Social spaces and local community activities.",
+          "details": [
+            "COMMUNITY CENTRE SOLEIL LEVANT BOULEAUX PLATANES - Free access ages 6-99",
+            "COMMUNITY CENTRE DES PROVINCES",
+            "COMMUNITY CENTRE ROUVROY, ESPÉRANCE, ARGILIÈRES",
+            "Activities free of charge (with rare exceptions)"
+          ],
+          "contacts": [
+            {
+              "nom": "MQ Soleil Levant Bouleaux-Platanes",
+              "telephone": "06 82 87 48 77",
+              "adresse": "14 Place du Soleil Levant",
+              "horaires": "Monday, Tuesday, Thursday, Friday: 2pm-6pm. Wednesday: 9am-12pm and 2pm-6pm. Free access from 6 to 99 years old (those under 6 must be accompanied by a parent). Free activities (except in exceptional cases)."
+            },
+            {
+              "nom": "MQ des Provinces",
+              "telephone": "06 75 01 12 70",
+              "adresse": "24 rue de Picardie",
+              "horaires": "Neighbourhood activities"
+            },
+            {
+              "nom": "MQ Rouvroy",
+              "telephone": "03 22 19 10 67",
+              "adresse": "306 Chaussée de Rouvroy",
+              "horaires": "Neighbourhood activities"
+            },
+            {
+              "nom": "MQ Espérance",
+              "telephone": "03 22 31 05 10",
+              "adresse": "1 rue Honoré d'Estienne d'Orves",
+              "horaires": "Neighbourhood activities"
+            },
+            {
+              "nom": "MQ des Argilières",
+              "telephone": "03 22 24 25 18",
+              "adresse": "1 rue des Argilières",
+              "horaires": "Neighbourhood activities"
+            }
+          ]
+        },
+        "loisirs": {
+          "titre": "Leisure centres and youth spaces",
+          "description": "Leisure centres and activities for children and young people.",
+          "details": [
+            "LEISURE CENTRES (formerly holiday clubs) ages 3-10 and 11-17",
+            "ESPACE JEUNES SAINT GILLES",
+            "Enrolments and information at the Communauté d'Agglomération"
+          ],
+          "contacts": [
+            {
+              "nom": "Accueil Loisirs Menchecourt",
+              "telephone": "03 22 20 41 56",
+              "adresse": "Stade Jean Barsol – 88 Rue du Haut",
+              "horaires": "Ages 3-10, enrolments 10 rue de l'Isle 1st floor"
+            },
+            {
+              "nom": "Accueil Loisirs Provinces",
+              "telephone": "03 22 24 35 02",
+              "adresse": "rue de Picardie",
+              "horaires": "Ages 3-10, enrolments 10 rue de l'Isle 1st floor"
+            },
+            {
+              "nom": "Espace jeunes Saint Gilles",
+              "telephone": "03 75 62 00 50",
+              "adresse": "82 Rue Saint Gilles",
+              "email": "mathilde.dovergne@ca-baiedesomme.fr",
+              "horaires": "Ages 11-17"
+            },
+            {
+              "nom": "Leisure Enrolments",
+              "telephone": "03 22 19 10 67",
+              "adresse": "10 rue de l'Isle 1st floor",
+              "email": "karen.schneider@ca-baiedesomme.fr",
+              "horaires": "Monday to Friday: 8:30am-12pm and 1:30pm-6pm"
+            }
+          ]
+        },
+        "ludotheque": {
+          "titre": "Toy library and social centres",
+          "description": "Play spaces, social and cultural support.",
+          "details": [
+            "LUDOTHÈQUE PRÉLUDE - Toy library, parent-child activities",
+            "APAP - Social and family support",
+            "MAISON POUR TOUS - Community centre"
+          ],
+          "contacts": [
+            {
+              "nom": "Prélude Toy Library",
+              "telephone": "03 22 24 04 69",
+              "adresse": "19 rue de Picardie",
+              "horaires": "Tuesday, Thursday, Friday: 9am-12pm and 2pm-7pm. Wednesday and Saturday: 9am-12pm and 2pm-6pm. Loan of games at very low prices. Leisure time for parents/children (under 3 years old): Tuesday and Friday morning, family evening on the last Friday of each month. Creative leisure activities for half a day, Wednesday and Saturday afternoon or during short holidays from Tuesday to Saturday. School support twice a week for children from Picardie school or Ponthieu middle school. Youth group (11-18 years old), one Wednesday and one Saturday per month."
+            },
+            {
+              "nom": "APAP (Association)",
+              "telephone": "03 22 24 08 49",
+              "adresse": "147 route de Doullens",
+              "horaires": "Monday to Thursday: 9am-5pm. Resource space: Individual reception and support. Help with administrative procedures, job search, health, housing, food insecurity, schooling. Collective actions: parenting, cooking, gardening, educational and cultural family outings, discussion groups for parents."
+            },
+            {
+              "nom": "Home for All Social Center",
+              "telephone": "03 22 20 26 80",
+              "adresse": "1 Place Saint-Jacques (Pôle socio-culturel route de Doullens from 2025)",
+              "horaires": "Tuesday, Thursday, Friday, Saturday: 2pm-6pm. Wednesday: 10am-12pm and 1pm-6pm."
+            }
+          ]
+        },
+        "bibliotheques": {
+          "titre": "Libraries and culture",
+          "description": "Cultural spaces, reading and cinema.",
+          "details": [
+            "MÉDIATHÈQUE ROBERT MALLET - Free loan of books, CDs, DVDs",
+            "MÉDIATHÈQUE JACQUES DARRAS - In Hyper U gallery",
+            "CINÉMA LE REX - Tickets €3-5",
+            "LITTLE FREE LIBRARY - Free book exchange"
+          ],
+          "contacts": [
+            {
+              "nom": "Médiathèque Robert Mallet",
+              "telephone": "",
+              "adresse": "6 rue des Capucins",
+              "horaires": "Monday to Saturday: 9am-12pm and 2pm-6pm. Free loan of books, CDs, DVDs"
+            },
+            {
+              "nom": "Médiathèque Jacques Darras",
+              "telephone": "",
+              "adresse": "Galerie commerciale Hyper U",
+              "horaires": "Wednesday, Friday: 2pm-6pm. Saturday: 10am-12pm"
+            },
+            {
+              "nom": "Cinéma Le Rex",
+              "telephone": "08 90 40 12 78",
+              "adresse": "21 place Georges Clémenceau",
+              "horaires": "Tickets €3-5. https://cinerex-abbeville.fr/"
+            },
+            {
+              "nom": "Book Box",
+              "telephone": "",
+              "adresse": "1 Place Max Lejeune (in front of the town hall)",
+              "horaires": "24/7 - Free book exchange"
+            }
+          ]
+        },
+        "asso": {
+          "titre": "Cultural and leisure associations",
+          "description": "Clubs and associations for creative and recreational activities.",
+          "details": [
+            "LES MAINS GOCH' - Circus and street arts",
+            "ÉCHIQUIER DE PICARDIE MARITIME - Chess club all ages",
+            "CHE VADROUILLEUX D'ADVILLE - Hiking",
+            "LE DAMIER ABBEVILLOIS - Board games, bridge, chess"
+          ],
+          "contacts": [
+            {
+              "nom": "Les Mains Goch'",
+              "telephone": "06 70 81 78 21",
+              "adresse": "305 chaussée de Rouvroy",
+              "email": "mains.goch@gmail.com",
+              "horaires": "École de Thuison. Discovery and improvement in circus and street arts. www.lesmainsgoch.com. Facebook: Mains Goch' Abbeville"
+            },
+            {
+              "nom": "Maritime Picardy Chessboard",
+              "telephone": "06 95 37 62 20",
+              "adresse": "École de Thuison",
+              "horaires": "From initiation to competition in chess for all ages. https://abbeville-echecs-epm.sportsregions.fr"
+            },
+            {
+              "nom": "Che Vadrouilleux d'Adville",
+              "telephone": "06 31 70 02 16",
+              "adresse": "Hiking",
+              "email": "randoabbevillecva@laposte.net",
+              "horaires": "Facebook: ché vadrouilleux d'Adville"
+            },
+            {
+              "nom": "The Abbeville Checkerboard",
+              "telephone": "",
+              "adresse": "To be confirmed",
+              "horaires": "Board games, bridge, chess"
+            }
+          ]
+        }
+      },
+      "sports": {
+        "titre": "Sports",
+        "equipements": {
+          "titre": "Sports facilities",
+          "description": "Public sports facilities and leisure activities.",
+          "details": [
+            "SWIMMING POOL L'AQU'ABB - Swimming, variable hours",
+            "SHARED GARDEN DES PLATANES - Gardening with Christine",
+            "PARC D'ÉMONVILLE and PARC DE LA BOUVAQUE - Green spaces",
+            "CHORUS GAME - Bowling, Billiards"
+          ],
+          "contacts": [
+            {
+              "nom": "Piscine L'Aqu'Abb",
+              "telephone": "03 22 20 24 24",
+              "adresse": "1 allée du 8 mai 1945",
+              "horaires": "Rates: under 3 free, under 16 €2.70, over 16 €4.10. Short vacation: Mon 1:30pm-7pm, Tue 8am-9:30am and 12:15pm-7pm, Wed 1:30pm-7pm, Thu 8am-9:30am and 12:15pm-7pm, Fri 1:30pm-8:15pm, Sat 8am-12pm and 2pm-6pm, Sun 8:30am-12:45pm. School period: Mon 4:30pm-7pm, Tue 7:30am-9:15am/12:15pm-2pm/4:30pm-7pm, Wed 2pm-7pm, Thu 7:30am-9:15am/12:15pm-2pm/4:30pm-7pm, Fri 7:30am-9:15am and 4:30pm-8:15pm, Sat 8am-12pm and 2pm-6pm, Sun 8:30am-12:45pm."
+            },
+            {
+              "nom": "Shared Garden Platanes",
+              "telephone": "03 22 24 05 69",
+              "adresse": "Quartier des Platanes",
+              "horaires": "Monday and Thursday from 2:30pm. Introduction to gardening and learning about plants with Christine."
+            },
+            {
+              "nom": "Parc d'Émonville",
+              "telephone": "",
+              "adresse": "26 place Georges Clémenceau",
+              "horaires": "Public green space"
+            },
+            {
+              "nom": "Parc de la Bouvaque",
+              "telephone": "",
+              "adresse": "Boulevard de la République between n°68 and 74",
+              "horaires": "7:30am-8pm (01/03 to 31/10), 8am-6pm (01/11 to end of February)"
+            },
+            {
+              "nom": "Chorus Game",
+              "telephone": "",
+              "adresse": "ZAC des 2 vallées, Rue Macqueron",
+              "horaires": "Bowling, Billiards. https://abbeville.chorus-game.fr"
+            }
+          ]
+        },
+        "collectifs": {
+          "titre": "Team sports and main clubs",
+          "description": "Team sports clubs and sports associations.",
+          "details": [
+            "SPORTING CLUB ABBEVILLOIS - Football for youth and adults",
+            "EAL ABBEVILLE HAND BALL - Handball",
+            "EAL BASKETBALL ABBEVILLE - Basketball",
+            "ABBEVILLE BADMINTON (LES PLUMARDS) - Badminton",
+            "VOLLEY BALL CLUB ABBEVILLOIS - Volleyball"
+          ],
+          "contacts": [
+            {
+              "nom": "Sporting Club Abbevillois – Football Côte Picarde",
+              "telephone": "03 22 31 73 99",
+              "adresse": "Rue Paul Delique",
+              "email": "secrétariat.sca@orange.fr",
+              "horaires": "Football for young people (from 5 years old) and adults. Leisure and competition."
+            },
+            {
+              "nom": "EAL Abbeville Hand Ball",
+              "telephone": "06 27 33 20 34",
+              "adresse": "Centre omnisport, 19 rue Josse Van Robais",
+              "horaires": "Handball"
+            },
+            {
+              "nom": "EAL Basketball",
+              "telephone": "06 89 20 06 47",
+              "adresse": "Gymnases : Robert Viarre, collège Ponthieu, Champ de Mars",
+              "horaires": "Departmental and regional competition. eal-abbeville-basketball.fr"
+            },
+            {
+              "nom": "Abbeville Badminton (Les Plumards Abbevillois)",
+              "telephone": "07 67 96 52 46",
+              "adresse": "Centre sportif Robert Viarre",
+              "email": "clubbadabbeville@gmail.com",
+              "horaires": "Badminton"
+            },
+            {
+              "nom": "Volley Ball Club",
+              "telephone": "03 22 24 48 59",
+              "adresse": "Gymnase du Ponthieu, Avenue du Président René Coty",
+              "email": "vbcabbeville@gmail.com",
+              "horaires": "Volleyball"
+            }
+          ]
+        },
+        "combat": {
+          "titre": "Combat sports and martial arts",
+          "description": "Combat sports clubs, martial arts and self-defence.",
+          "details": [
+            "ÉCOLE DE JUDO ABBEVILLOISE and JUDO CLUB ABBEVILLOIS",
+            "IPPON KARATÉ ABBEVILLE - Karate for children and adults",
+            "ASSOCIATION ABBEVILLOISE D'ESCRIME - Pre-training centre",
+            "CLUB DE BOXE ABBEVILLOISE - Boxing club"
+          ],
+          "contacts": [
+            {
+              "nom": "Abbeville Judo School",
+              "telephone": "06 80 33 09 09",
+              "adresse": "37 rue Ledien",
+              "horaires": "Judo"
+            },
+            {
+              "nom": "Judo Club Abbevillois",
+              "telephone": "03 22 24 97 96",
+              "adresse": "Centre omnisports, 19 rue Josse Van Robais",
+              "email": "judoclubabbevillois80100@gmail.com",
+              "horaires": "Judo"
+            },
+            {
+              "nom": "Ippon Karaté Abbeville",
+              "telephone": "06 20 19 85 04",
+              "adresse": "Avenue du président René Coty",
+              "horaires": "Karate club for children and adults. Karate practice, self defence, body karate. ipponkarateabbeville.sportsregions.fr"
+            },
+            {
+              "nom": "Abbeville Fencing Association",
+              "telephone": "03 22 31 77 36",
+              "adresse": "Salle du rivage, 131 avenue du Rivage",
+              "email": "aaescrime@gmail.com",
+              "horaires": "Federal pre-training centre. Facebook/Instagram: Escrime Abbeville"
+            },
+            {
+              "nom": "Abbeville Boxing Club",
+              "telephone": "06 32 40 48 23",
+              "adresse": "Pont rue du Champ de Mars",
+              "horaires": "Boxing"
+            }
+          ]
+        },
+        "nautiques": {
+          "titre": "Water sports and cycling",
+          "description": "Water sports, cycling and outdoor activities.",
+          "details": [
+            "SC ABBEVILLE NATATION TRIATHLON - Swimming, water polo, triathlon",
+            "SPORT NAUTIQUE ABBEVILLOIS - Rowing",
+            "CYCLO SPORT ABBEVILLOIS and ÉTOILE CYCLISTE - Cycling",
+            "VÉLO CLUB PONTHIEU VIMEU - Road cycling"
+          ],
+          "contacts": [
+            {
+              "nom": "SC Natation Triathlon",
+              "telephone": "03 22 24 42 26",
+              "adresse": "Allée du 8 mai 1945",
+              "email": "scanat@wanadoo.fr",
+              "horaires": "Artistic swimming, water polo. Triathlon, Run Bike, Raid."
+            },
+            {
+              "nom": "Sport Nautique Abbevillois",
+              "telephone": "06 83 31 80 66",
+              "adresse": "85 chemin des canotiers",
+              "email": "snabbeville@free.fr",
+              "horaires": "Rowing. https://sites.google.com/view/abbeville-aviron"
+            },
+            {
+              "nom": "Cyclo Sport Abbevillois",
+              "telephone": "06 87 44 89 25",
+              "adresse": "Centre sportif Robert Viarre",
+              "email": "csa.velo@orange.fr",
+              "horaires": "Competitive cycling, road, MTB, cyclocross. Facebook: Cyclo Abbevillois"
+            },
+            {
+              "nom": "Étoile Cycliste",
+              "telephone": "06 40 93 12 98",
+              "adresse": "82 rue St Gilles",
+              "email": "eca.80100abbeville@gmail.com",
+              "horaires": "Discovery and practice of road cycling for adults and young people, beginners and experienced"
+            },
+            {
+              "nom": "Vélo Club Ponthieu Vimeu",
+              "telephone": "06 16 35 07 68",
+              "adresse": "14 rue Jean Jaurès",
+              "email": "dany.roussel@neuf.fr",
+              "horaires": "Road cycling"
+            }
+          ]
+        },
+        "tir": {
+          "titre": "Shooting and precision sports",
+          "description": "Sports shooting clubs, archery and precision sports.",
+          "details": [
+            "COMPAGNIE D'ARC D'ABBEVILLE - Archery from age 7",
+            "ENTENTE DE TIR ABBEVILLOISE - Sport shooting, blowpipe",
+            "LA PÉTANQUE ABBEVILLOISE - Pétanque",
+            "LA BOULE ABBEVILLOISE - French bowling",
+            "SPORTING CLUB BILLARD - French billiards"
+          ],
+          "contacts": [
+            {
+              "nom": "Abbeville Arc Company",
+              "telephone": "06 19 32 00 53",
+              "adresse": "182 chemin des postes",
+              "horaires": "Archery from 7 years old. Indoor, outdoor, course. https://sites.google.com/site/compagniearcabbeville"
+            },
+            {
+              "nom": "Abbeville Shooting Agreement",
+              "telephone": "03 22 31 42 74",
+              "adresse": "310 chaussée de Rouvroy",
+              "horaires": "Short shooting, blowgun, rifle, pistol, laser rifle, crossbow. Blowgun from 3 years old. abbevilletir.sportsregions.fr"
+            },
+            {
+              "nom": "Abbeville Petanque",
+              "telephone": "07 86 54 83 21",
+              "adresse": "ZAC 50 rue de Thermidor",
+              "horaires": "Pétanque"
+            },
+            {
+              "nom": "Abbeville Bowl",
+              "telephone": "03 22 24 24 46",
+              "adresse": "Cité des cheminots – rue Pierre Semard",
+              "email": "bthorel@wanadoo.fr",
+              "horaires": "Lyonnaise bowls sport"
+            },
+            {
+              "nom": "SC Billard Abbevillois",
+              "telephone": "03 22 31 74 00",
+              "adresse": "135 avenue du rivage",
+              "email": "scbillard.abbeville@wanadoo.fr",
+              "horaires": "French billiards (carom), recreational and competitive"
+            }
+          ]
+        },
+        "raquette": {
+          "titre": "Racket sports and fitness",
+          "description": "Tennis, table tennis and fitness activities.",
+          "details": [
+            "TCCABS TENNIS - Recreational and competitive tennis",
+            "AC ABBEVILLE TENNIS DE TABLE - Table tennis",
+            "PUNCH'FIT ACADEMY - CrossFit, boxing, weight training, fitness",
+            "Activities for all ages and levels"
+          ],
+          "contacts": [
+            {
+              "nom": "TCCABS Tennis",
+              "telephone": "03 22 24 28 28",
+              "adresse": "46 chemin des postes",
+              "email": "tcabs@fft.fr",
+              "horaires": "Tennis, leisure and competition for young people and adults, group and individual lessons"
+            },
+            {
+              "nom": "AC Tennis de Table",
+              "telephone": "03 22 25 84 55",
+              "adresse": "133 avenue du Rivage",
+              "horaires": "Table tennis"
+            },
+            {
+              "nom": "Punch'Fit Academy",
+              "telephone": "06 01 43 00 42",
+              "adresse": "46 rue Ventôse",
+              "horaires": "CrossFit, boxing, weight training, cardio, fitness"
+            }
+          ]
+        },
+        "seniors": {
+          "titre": "Senior sports and adapted activities",
+          "description": "Clubs and activities specially adapted for seniors and parasports.",
+          "details": [
+            "ASPIRAL - Club 50+: hiking, Nordic walking, gym, dance",
+            "COURIR À ABBEVILLE - Running, Nordic walking",
+            "RUNNING CLUB ABBEVILLOIS - Running, Nordic walking",
+            "HANDISPORT ABBEVILLE - Sport and disability sport",
+            "CŒUR ET SANTÉ - Gym, walking for health"
+          ],
+          "contacts": [
+            {
+              "nom": "ASPIRAL",
+              "telephone": "06 31 08 12 80",
+              "adresse": "42 rue Ringois",
+              "email": "clubaspiral80@gmail.com",
+              "horaires": "Club reserved for the over 50s: hiking, Nordic walking, gym, dance"
+            },
+            {
+              "nom": "Running in Abbeville",
+              "telephone": "06 76 63 56 61",
+              "adresse": "Maison des associations, place du général de Gaulle",
+              "email": "couriraabbeville@orange.fr",
+              "horaires": "Running, walking, Nordic walking"
+            },
+            {
+              "nom": "Running Club Abbevillois",
+              "telephone": "06 62 45 24 85",
+              "adresse": "49 rue du haut",
+              "email": "hubertsanty78@gmail.com",
+              "horaires": "Running: Tuesday, Thursday and Sunday. Nordic walking: Saturday morning."
+            },
+            {
+              "nom": "Handisport Abbeville",
+              "telephone": "06 09 83 67 14",
+              "adresse": "85 chemin des canotiers",
+              "email": "handisportabbeville@gmail.com",
+              "horaires": "Sport and disability sport"
+            },
+            {
+              "nom": "Cœur et Santé",
+              "telephone": "03 22 20 24 27",
+              "adresse": "76 Boulevard Vauban",
+              "email": "coeursanteabbeville@gmail.com",
+              "horaires": "Gym, walking"
+            },
+            {
+              "nom": "GEA Gym Entretien Adulte",
+              "telephone": "06 35 45 00 52",
+              "adresse": "5, rue aux pareurs, bureau n°8",
+              "email": "gea@gym-abbeville.com",
+              "horaires": "Adult fitness gymnastics"
+            }
+          ]
+        },
+        "equestres": {
+          "titre": "Equestrian and other sports",
+          "description": "Horse riding and other specialised sports.",
+          "details": [
+            "SOCIÉTÉ HIPPIQUE D'ABBEVILLE - Horse riding, beginner to advanced",
+            "AS MENCHECOURT THUISON - Football club ages 5 to senior"
+          ],
+          "contacts": [
+            {
+              "nom": "Société Hippique d'Abbeville",
+              "telephone": "06 77 67 28 22",
+              "adresse": "82 rue St Gilles",
+              "email": "sh.abbeville@wanadoo.fr",
+              "horaires": "Only on Saturdays: 10:30am-11:45am (beginners), 11:30am-1pm (confirmed). Teaching horseback riding from baby to gallop 7, leisure and competition."
+            },
+            {
+              "nom": "AS Menchecourt Thuison La Bouvaque",
+              "telephone": "06 86 56 16 80",
+              "adresse": "88 rue du Haut",
+              "horaires": "Football club from 5 years to senior"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

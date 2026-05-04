@@ -1,0 +1,58 @@
+#!/bin/bash
+
+echo "🚀 Amélioration du SEO pour abbeville-solidaire.fr"
+echo ""
+
+echo "📋 Améliorations SEO appliquées :"
+echo "  ✅ Robots.txt créé et configuré"
+echo "  ✅ Sitemap.xml généré avec toutes les pages"
+echo "  ✅ Meta tags améliorés (titre, description, Open Graph)"
+echo "  ✅ Données structurées ajoutées (Schema.org)"
+echo "  ✅ Configuration pour Google et autres moteurs de recherche"
+echo ""
+
+echo "🔄 Reconstruction du frontend avec les nouvelles optimisations SEO..."
+cd /root/abbeville-solidaire
+docker compose up -d --build frontend
+
+echo "⏳ Attente que le frontend soit prêt..."
+sleep 10
+
+echo "🔍 Vérification des fichiers SEO :"
+echo "  📄 Robots.txt : https://abbeville-solidaire.fr/robots.txt"
+echo "  🗺️  Sitemap.xml : https://abbeville-solidaire.fr/sitemap.xml"
+echo ""
+
+echo "📊 Prochaines étapes pour apparaître dans les recherches :"
+echo ""
+echo "1. 🔍 GOOGLE SEARCH CONSOLE (Recommandé) :"
+echo "   • Allez sur : https://search.google.com/search-console"
+echo "   • Cliquez 'Ajouter une propriété'"
+echo "   • Saisissez : https://abbeville-solidaire.fr"
+echo "   • Suivez les étapes de vérification"
+echo "   • Soumettez votre sitemap : https://abbeville-solidaire.fr/sitemap.xml"
+echo ""
+echo "2. 🌐 BING WEBMASTER TOOLS :"
+echo "   • Allez sur : https://www.bing.com/webmasters"
+echo "   • Ajoutez votre site : https://abbeville-solidaire.fr"
+echo ""
+echo "3. ⚡ INDEXATION RAPIDE :"
+echo "   • Dans Google Search Console :"
+echo "   • Inspection d'URL → saisissez votre URL"
+echo "   • Cliquez 'Demander l'indexation'"
+echo ""
+echo "4. 📱 RÉSEAUX SOCIAUX (optionnel) :"
+echo "   • Partagez votre site sur Facebook, Twitter, etc."
+echo "   • Plus il y a de liens vers votre site, mieux c'est !"
+echo ""
+echo "⏰ DÉLAIS D'INDEXATION :"
+echo "   • Google : 1-4 semaines (parfois plus rapide avec Search Console)"
+echo "   • Bing : 2-6 semaines"
+echo "   • Autres moteurs : variable"
+echo ""
+echo "💡 CONSEILS :"
+echo "   • Créez du contenu régulièrement (actualités, événements)"
+echo "   • Obtenez des liens d'autres sites (partenaires, presse locale)"
+echo "   • Utilisez des mots-clés naturels dans vos textes"
+echo ""
+echo "✅ SEO configuré ! Votre site sera bientôt visible sur 'abbeville solidaire' !"

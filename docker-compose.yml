@@ -1,0 +1,115 @@
+services:
+  strapi:
+    build: 
+      context: ./Site-strapi
+      dockerfile: Dockerfile
+    container_name: abbeville-strapi
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      DATABASE_CLIENT: sqlite
+      DATABASE_FILENAME: .tmp/data.db
+      HOST: 0.0.0.0
+      PORT: 1337
+      APP_KEYS: toBeModified1,toBeModified2
+      API_TOKEN_SALT: toBeModified
+      ADMIN_JWT_SECRET: toBeModified
+      TRANSFER_TOKEN_SALT: toBeModified
+      JWT_SECRET: toBeModified
+      DEFAULT_ADMIN_EMAIL: admin@abbevillesolidaire.fr
+      DEFAULT_ADMIN_PASSWORD: AdminAbbeville2025!
+      DEFAULT_ADMIN_USERNAME: admin
+      DEFAULT_ADMIN_FIRSTNAME: Admin
+      DEFAULT_ADMIN_LASTNAME: Abbeville
+      PUBLIC_URL: https://abbeville-solidaire.fr
+      IS_PROXIED: true
+    volumes:
+      - ./Site-strapi/.tmp:/app/.tmp
+      - ./Site-strapi/public/uploads:/app/public/uploads
+    networks:
+      - abbeville-network
+
+  frontend:
+    build: 
+      context: ./Site
+      dockerfile: Dockerfile
+    container_name: abbeville-frontend
+    restart: unless-stopped
+    environment:
+      NEXT_PUBLIC_STRAPI_URL: https://abbeville-solidaire.fr
+      NEXT_PUBLIC_STRAPI_UPLOADS_URL: https://abbeville-solidaire.fr/uploads
+    depends_on:
+      - strapi
+    networks:
+      - abbeville-network
+
+  nginx:
+    image: nginx:alpine
+    container_name: abbeville-nginx
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+      - certbot-etc:/etc/letsencrypt
+      - certbot-var:/var/lib/letsencrypt
+      - certbot-web:/var/www/certbot
+      - nginx-cache:/var/cache/nginx
+    depends_on:
+      - frontend
+      - strapi
+    networks:
+      - abbeville-network
+
+  certbot:
+    image: certbot/certbot
+    container_name: abbeville-certbot
+    volumes:
+      - certbot-etc:/etc/letsencrypt
+      - certbot-var:/var/lib/letsencrypt
+      - certbot-web:/var/www/certbot
+    command: certonly --webroot --webroot-path=/var/www/certbot --email admin@abbeville-solidaire.fr --agree-tos --no-eff-email -d abbeville-solidaire.fr -d www.abbeville-solidaire.fr -d vault.abbeville-solidaire.fr
+
+  vaultwarden:
+    image: vaultwarden/server:latest
+    container_name: abbeville-vaultwarden
+    restart: unless-stopped
+    environment:
+      # Server settings
+      DOMAIN: "https://vault.abbeville-solidaire.fr"
+      WEBSOCKET_ENABLED: "true"
+      WEBSOCKET_ADDRESS: "0.0.0.0"
+      WEBSOCKET_PORT: 3012
+      
+      # Database
+      DATABASE_URL: "/data/db.sqlite3"
+      
+      # Security settings
+      ADMIN_TOKEN: "${VAULTWARDEN_ADMIN_TOKEN}"
+      SIGNUPS_ALLOWED: "true"
+      INVITATIONS_ALLOWED: "true"
+      INVITATION_ORG_NAME: "Abbeville Solidaire"
+      
+      # Logging
+      LOG_LEVEL: "warn"
+      EXTENDED_LOGGING: "true"
+      
+      # Security headers
+      IP_HEADER: "X-Forwarded-For"
+      
+    volumes:
+      - vw-data:/data
+    networks:
+      - abbeville-network
+
+volumes:
+  certbot-etc:
+  certbot-var:
+  certbot-web:
+  nginx-cache:
+  vw-data:
+
+networks:
+  abbeville-network:
+    driver: bridge

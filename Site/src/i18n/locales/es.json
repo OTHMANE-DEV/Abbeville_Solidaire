@@ -1,0 +1,163 @@
+{
+  "lang": "es",
+  "langName": "Español",
+  "dir": "ltr",
+
+  "nav": {
+    "about": "¿Quiénes somos?",
+    "activities": "Nuestras actividades",
+    "welcome": "Bienvenido a Abbeville",
+    "resources": "Documentación",
+    "partners": "Nuestros socios",
+    "contact": "Contáctenos",
+    "membership": "Únete",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú"
+  },
+
+  "home": {
+    "hero": {
+      "title": "Abbeville Solidaire",
+      "quote": "\"Nadie abandona su país arriesgando su vida sin razones extremadamente graves\"",
+      "image_alt": "Página de inicio Abbeville Solidaire"
+    },
+    "values": {
+      "section_title": "Nuestros valores",
+      "solidarity": {
+        "title": "Solidaridad",
+        "description": "No queremos dejar a nadie, de donde sea, al lado del camino."
+      },
+      "humanity": {
+        "title": "Sensibilidad humana",
+        "description": "Nuestra concepción de la humanidad nos hace sensibles al sufrimiento de nuestros semejantes."
+      },
+      "dignity": {
+        "title": "Respeto de la dignidad",
+        "description": "Estamos convencidos de que todo ser humano tiene derecho al respeto de su dignidad."
+      }
+    },
+    "news": {
+      "section_title": "Nuestras noticias",
+      "loading": "Cargando noticias..."
+    }
+  },
+
+  "about": {
+    "title": "¿Quiénes somos?",
+    "volunteersTitle": "Nuestros voluntarios",
+    "activitiesTitle": "Nuestras actividades",
+    "teamTitle": "Nuestro equipo"
+  },
+
+  "activities": {
+    "title": "Nuestras actividades",
+    "regularTab": "Actividades regulares",
+    "upcomingTab": "Próximamente",
+    "pastTab": "Eventos pasados",
+    "permanences": "Sesiones de acogida",
+    "frenchCourses": "Cursos de francés",
+    "workshops": "Talleres",
+    "schedule": "Horarios",
+    "location": "Lugar",
+    "noUpcoming": "No hay eventos próximos por el momento",
+    "alertCours": "Información de cursos",
+    "alertPermanence": "Información de acogida"
+  },
+
+  "welcome": {
+    "title": "Bienvenido a Abbeville",
+    "subtitle": "Guía práctica para los recién llegados",
+    "foodAssistance": "Ayuda alimentaria y organizaciones benéficas",
+    "medical": "Atención médica",
+    "education": "Educación y formación",
+    "housing": "Vivienda y servicios",
+    "legal": "Asistencia legal",
+    "transport": "Transporte",
+    "mapTitle": "Mapa de lugares útiles",
+    "phone": "Teléfono",
+    "address": "Dirección",
+    "hours": "Horarios",
+    "email": "Correo electrónico",
+    "details": "Detalles",
+    "showOnMap": "Ver en el mapa"
+  },
+
+  "resources": {
+    "title": "Documentación",
+    "generalTab": "Información general",
+    "themesTab": "Por temas",
+    "documentsTab": "Documentos escritos",
+    "videosTab": "Videos",
+    "download": "Descargar",
+    "watchVideo": "Ver video",
+    "visitLink": "Visitar enlace",
+    "noDocuments": "No hay documentos disponibles"
+  },
+
+  "partners": {
+    "title": "Nuestros socios",
+    "institutional": "Institucional",
+    "associative": "Asociativo",
+    "cultural": "Cultural",
+    "business": "Empresa"
+  },
+
+  "contact": {
+    "title": "Contáctenos",
+    "nameLabel": "Su nombre",
+    "emailLabel": "Su correo electrónico",
+    "subjectLabel": "Asunto",
+    "messageLabel": "Su mensaje",
+    "sendButton": "Enviar",
+    "sending": "Enviando...",
+    "successMessage": "¡Su mensaje ha sido enviado!",
+    "errorMessage": "Ha ocurrido un error. Por favor, inténtelo de nuevo.",
+    "addressTitle": "Nuestra dirección",
+    "hoursTitle": "Horarios de apertura",
+    "send_message": "Envíanos un mensaje",
+    "first_name": "Nombre",
+    "last_name": "Apellido",
+    "message": "Mensaje",
+    "message_placeholder": "Describe tu solicitud, tus preguntas o cómo podemos ayudarte...",
+    "send": "Enviar mensaje",
+    "success": "¡Mensaje enviado con éxito! Te responderemos lo antes posible.",
+    "error": "Error al enviar el mensaje. Por favor, inténtalo de nuevo o contáctanos directamente.",
+    "phone_note": "(después de las 18h, entre semana)",
+    "help": {
+      "title": "¿Necesitas ayuda?",
+      "description": "¿No encuentras lo que buscas? Nuestros voluntarios están aquí para ayudarte a navegar por estos recursos."
+    }
+  },
+
+  "membership": {
+    "title": "Únete a la asociación",
+    "whyJoin": "¿Por qué unirse?",
+    "downloadForm": "Descargar formulario de adhesión",
+    "benefits": "Beneficios",
+    "headline": "¿Comparte los valores de Abbeville Solidaire y apoya sus acciones? Únete a nosotros:",
+    "download_form": "Boletín de adhesión",
+    "why_join": "¿Por qué unirse?",
+    "benefit1_title": "Apoyar a los exiliados",
+    "benefit1_desc": "Tu adhesión contribuye directamente al apoyo de los migrantes en sus trámites e integración.",
+    "benefit2_title": "Apoyar nuestras acciones",
+    "benefit2_desc": "Tu adhesión nos permite seguir apoyando a las personas en situación de precariedad.",
+    "benefit3_title": "Participar en la vida asociativa",
+    "benefit3_desc": "Como miembro, puedes participar en las decisiones importantes de la asociación.",
+    "benefit4_title": "Unirse a una comunidad solidaria",
+    "benefit4_desc": "Conoce a otras personas que comparten tus valores de solidaridad y ayuda mutua."
+  },
+
+  "common": {
+    "loading": "Cargando...",
+    "error": "Ha ocurrido un error",
+    "retry": "Reintentar",
+    "close": "Cerrar",
+    "back": "Volver",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "search": "Buscar",
+    "copyright": "Abbeville Solidaire",
+    "language": "Idioma",
+    "selectLanguage": "Elegir idioma"
+  }
+}
